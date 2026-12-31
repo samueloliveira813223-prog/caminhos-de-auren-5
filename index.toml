@@ -251,11 +251,6 @@ hash = "abfe79685d4d74888072befedc60b4d19c641c8cf32b48f1b332f11d0aba9a6e"
 preserve = true
 
 [[files]]
-file = "config/almostunified/debug.json"
-hash = "435ad46870d033c8652097d64c6ec592907e5ab6f1877240532a6a1743d4fca5"
-preserve = true
-
-[[files]]
 file = "config/almostunified/duplicates.json"
 hash = "b70f57eadf6eec0ce43acd4c441f08feac1432826e04cb8e2736a73997c20c08"
 preserve = true
@@ -287,7 +282,7 @@ preserve = true
 
 [[files]]
 file = "config/auren-camera.txt"
-hash = "e38e216cb55bf07f1b4188684ef9d47945ad0247c1bb6314fe03f2b99a0c7145"
+hash = "9f29a130438b81170b92a42650f9a94291ecad60bd47af2a3886e75f7f728725"
 preserve = true
 
 [[files]]
@@ -2028,7 +2023,7 @@ metafile = true
 
 [[files]]
 file = "mods/buildcraft-community-edition-8-0-35-1-21-1-neoforge.pw.toml"
-hash = "08fcadc503d0d67a86e3b00323457538d64c0baa12c45af593b1f1b60b949db2"
+hash = "c63d2e0d9c4dfc95e7238abea63d6ea3589ddd13f4e9cc744d54316da7f0cdfd"
 metafile = true
 
 [[files]]
@@ -2063,7 +2058,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-neoforge-1-8-4-1-21-1.pw.toml"
-hash = "86cb399d911905fcdf912e4209ec9327110eb0695b992621b8d944512807395f"
+hash = "ffa1db97f531362c1db7c7ba85f5fdd3f5af5159c69115e4dbcd7abc51789783"
 metafile = true
 
 [[files]]
@@ -2093,7 +2088,7 @@ metafile = true
 
 [[files]]
 file = "mods/ctm-1-21-1-2-1-3.pw.toml"
-hash = "9893aaf8ca00dfc8d077dbcc46226a464a97888f3edca5bac2b24046c0f83054"
+hash = "8823c041dee19d245d43635b9f6707e5ea97d02711b02cff3ce7fb5f99596a93"
 metafile = true
 
 [[files]]
@@ -2103,7 +2098,7 @@ metafile = true
 
 [[files]]
 file = "mods/curios-neoforge-9-6-1-1-21-1.pw.toml"
-hash = "d3fb5180d7cf2fa686686e02525951ea1646aa92bf02cb00149320e84c7d9367"
+hash = "b499ee84edf33840cefa146805ad608054934f47b635e13d00607a86e75391a0"
 metafile = true
 
 [[files]]
@@ -2278,7 +2273,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast-neoforge-1-6-16-1-21-1.pw.toml"
-hash = "8ff3f862791f63751ae265028839bd42511734e3e10d88c9c6e392beefec0fc9"
+hash = "e41e7ca896cbe9946285dc581dd900f05f3cf4a5b2a681002c9292edae914d11"
 metafile = true
 
 [[files]]
@@ -2298,7 +2293,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris-neoforge-1-8-14-beta-1-mc1-21-1.pw.toml"
-hash = "491570a789054adc88178568d9a4dc92bdc5050fc2913793b60baddf2bf1c31c"
+hash = "0b4b728601183368235321d3538e8d23561f2d650b38fc46a996c8f7d6160a21"
 metafile = true
 
 [[files]]
@@ -2343,7 +2338,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithium-neoforge-0-15-4-mc1-21-1.pw.toml"
-hash = "fdb0d0ddda8476ca31a389215ee270bb9d2b382325619b2499ea850022132cbb"
+hash = "ee35f073651618752f03259c50034dcc0594c3659b91a4a183e118ee59f5700b"
 metafile = true
 
 [[files]]
@@ -2398,7 +2393,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-neoforge-5-29-2-mc1-21-1.pw.toml"
-hash = "65d637d8a87fe095dc4cfa5bf1183f8b486ffea8793c949f54a100183c1ca8a3"
+hash = "936a2eb584d733e07d6f3ddcf531b9634b07c35e9c129f1c874d70d3a2630633"
 metafile = true
 
 [[files]]
@@ -2428,7 +2423,7 @@ metafile = true
 
 [[files]]
 file = "mods/noisium-neoforge-2-3-0-mc1-21-1-21-1.pw.toml"
-hash = "b183748f087e3d1fbd4f6838707d8d7181f6e4c982892af5c9be449956afbb05"
+hash = "0a2ceb60d87e8ca61715761440c443ae953cd69ac204d048a8c1e315cf8c03b4"
 metafile = true
 
 [[files]]
@@ -2438,7 +2433,7 @@ metafile = true
 
 [[files]]
 file = "mods/owo-lib-neoforge-0-12-15-6-beta-1-1-21.pw.toml"
-hash = "5fd72325598e3a09968b44f0ce2e634e0eba8221c223ce955d7db5c53ad05b77"
+hash = "e0bbb8eb1009ff0bf3180907d98260d2532f3ac66b60e9ca24d332b1c29754ff"
 metafile = true
 
 [[files]]
@@ -2478,7 +2473,7 @@ metafile = true
 
 [[files]]
 file = "mods/projectred-1-21-1-4-23-0-beta-8-core.pw.toml"
-hash = "97940994fc747580259471c21e2fe763737fc11a396c432b839a817baa10698f"
+hash = "932fded790170017919e5a960cc890d90acedafe3ebf2f9ffbf2dd454ea5ba1e"
 metafile = true
 
 [[files]]
@@ -2493,7 +2488,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options-neoforge-2-2-9-mc1-21-1.pw.toml"
-hash = "f2a800b891e340a8e4367f95ce1a7f71b983abd047a4bd9797cb631bfb8124ab"
+hash = "cfb628f3310c04f3dda4f3f47b4feac484bed65f836a45d34b4805c904ad2f3c"
 metafile = true
 
 [[files]]
@@ -2558,7 +2553,7 @@ metafile = true
 
 [[files]]
 file = "mods/servercore-neoforge-1-5-19-1-21-1.pw.toml"
-hash = "850e6c0535389369422551829f64ace06ed8818491b3f43973e0d43b7bc355f2"
+hash = "9b1cd516ebd4479975035abdb68249dce1b47ada5a4ce927ec8d373041f2844b"
 metafile = true
 
 [[files]]
@@ -2568,12 +2563,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra-neoforge-0-9-7-mc1-21-1.pw.toml"
-hash = "7172937ff96f44656bb5a314621e41cec06adb70f7b3bd5b8aee82e13ed0b141"
+hash = "6e82598d495d6aaf128ae5125c915554e640064427b3ffc87fc6229d6b238d78"
 metafile = true
 
 [[files]]
 file = "mods/sodium-neoforge-0-8-15-mc1-21-1.pw.toml"
-hash = "de658a00d6041dd62d904660c647daca6ecd902d9e6f9a744793435f9325e10d"
+hash = "9fac5dc4aa9212d723e8e555f5684f39ba904140a904b06eeedc2c32fc3d202e"
 metafile = true
 
 [[files]]
