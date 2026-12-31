@@ -1,0 +1,8 @@
+name = "Lively by Alexio.zip"
+filename = "Lively by Alexio.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e2313c26ac0d80f170450bd541998bb0809deda2"
+url = "https://cdn.modrinth.com/data/SWCde9S7/versions/77rWLSA6/Lively%20by%20Alexio%201.21%20-%201.21.1.zip"

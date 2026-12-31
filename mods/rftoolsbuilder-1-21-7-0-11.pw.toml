@@ -1,0 +1,8 @@
+name = "rftoolsbuilder-1.21-7.0.11.jar"
+filename = "rftoolsbuilder-1.21-7.0.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ff7dfb9091dc2658328bf086ffe20fb5e95d2644"
+url = "https://edge.forgecdn.net/files/9969/308/rftoolsbuilder-1.21-7.0.11.jar"

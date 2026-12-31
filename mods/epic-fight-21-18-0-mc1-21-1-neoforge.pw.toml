@@ -1,0 +1,8 @@
+name = "epic-fight-21.18.0-mc1.21.1-neoforge.jar"
+filename = "epic-fight-21.18.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "db1d52c5c1721c81d13217778c13cc739a3fbbee"
+url = "https://cdn.modrinth.com/data/vu3NZ5Ma/versions/1iMaJrgO/epic-fight-21.18.0-mc1.21.1-neoforge.jar"

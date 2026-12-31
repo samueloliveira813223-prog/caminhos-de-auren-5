@@ -1,0 +1,31 @@
+{
+	id: "022A75678BD7CED9"
+	loot_size: 1
+	order_index: 30
+	rewards: [
+		{
+			count: 6
+			id: "2055549E22F2DD52"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+		}
+		{
+			count: 6
+			id: "7B33DAF2905EB8E8"
+			item: {
+				count: 1
+				id: "galacticraft:heavy_plating"
+			}
+		}
+		{
+			count: 24
+			id: "695DDC25ACF5BE44"
+			item: {
+				count: 1
+				id: "galacticraft:cheese_cracker"
+			}
+		}
+	]
+}

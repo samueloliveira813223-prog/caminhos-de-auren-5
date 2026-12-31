@@ -1,0 +1,8 @@
+name = "polylib-2100.0.3-build.160-neoforge.jar"
+filename = "polylib-2100.0.3-build.160-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "960ae5cf4b797a7e530f89bdc190f0051c668183"
+url = "https://cdn.modrinth.com/data/6lvkzFFj/versions/LIHrMxOh/polylib-2100.0.3-build.160-neoforge.jar"

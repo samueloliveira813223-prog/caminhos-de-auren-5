@@ -1,0 +1,8 @@
+name = "ThermalFoundation-[1.7.10]1.2.6-118.jar"
+filename = "ThermalFoundation-[1.7.10]1.2.6-118.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5a8b566c655738fe02c749206f3e87d32ce74015"
+url = "https://edge.forgecdn.net/files/2388/752/ThermalFoundation-%5B1.7.10%5D1.2.6-118.jar"

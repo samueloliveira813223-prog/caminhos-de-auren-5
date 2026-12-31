@@ -1,0 +1,31 @@
+{
+	id: "195008C444229C40"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{
+			count: 12
+			id: "4B23EE3D8B078DC4"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+		}
+		{
+			count: 4
+			id: "7B0DD3C500B99727"
+			item: {
+				count: 1
+				id: "mocreatures:medallion"
+			}
+		}
+		{
+			count: 8
+			id: "7F5B04BEC06FD059"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+		}
+	]
+}

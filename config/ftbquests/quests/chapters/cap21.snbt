@@ -1,0 +1,1085 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap21"
+	group: "1AD41EC916AD87E4"
+	icon: {
+		id: "ic2:macerator"
+	}
+	id: "250751704AACBFB9"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "ic2:treetap"
+			}
+			id: "4DC8DAAA1B4BD2D6"
+			rewards: [
+				{
+					count: 4
+					id: "34C8C6CFB0F563DC"
+					item: {
+						count: 1
+						id: "ic2:rubber_sapling"
+					}
+					type: "item"
+				}
+				{
+					id: "4361CA9CECC7410D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "265A9F96E4EE20A4"
+					item: { count: 1, id: "ic2:treetap" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "3027C1C8F378E87D"
+					item: { count: 1, id: "ic2:resin" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4DC8DAAA1B4BD2D6"]
+			icon: {
+				id: "ic2:rubber"
+			}
+			id: "2F826E3202C8D0BA"
+			rewards: [
+				{
+					count: 8
+					id: "752BCC26F65CDD4C"
+					item: {
+						count: 1
+						id: "ic2:rubber"
+					}
+					type: "item"
+				}
+				{
+					id: "221D1509871CDC6E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 12L
+				id: "2E55CA8650FB453C"
+				item: { count: 1, id: "ic2:rubber" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["4DC8DAAA1B4BD2D6"]
+			icon: {
+				id: "minecraft:copper_ingot"
+			}
+			id: "73238D2592ED16ED"
+			rewards: [
+				{
+					count: 4
+					id: "7AD1E4E112CE5D3E"
+					item: {
+						count: 1
+						id: "ic2:bronze_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "620FCA815D834550"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "5671E90DE45DE328"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/copper)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "1FD08C7CECBF464F"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/tin)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4546EEBE52F315B1"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/bronze)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.97d
+		}
+		{
+			dependencies: ["73238D2592ED16ED"]
+			icon: {
+				id: "ic2:forge_hammer"
+			}
+			id: "14A77A54EB02A18A"
+			rewards: [
+				{
+					count: 6
+					id: "44161C2E965A0E43"
+					item: {
+						count: 1
+						id: "ic2:iron_plate"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0A0F2DF6F889A15B"
+					item: {
+						count: 1
+						id: "ic2:copper_plate"
+					}
+					type: "item"
+				}
+				{
+					id: "50EC65B202A3E37D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "1E0F153FA22A8138"
+					item: { count: 1, id: "ic2:forge_hammer" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "08A25F223967331D"
+					item: { count: 1, id: "ic2:cutter" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.94d
+		}
+		{
+			dependencies: [
+				"14A77A54EB02A18A"
+				"2F826E3202C8D0BA"
+			]
+			icon: {
+				id: "ic2:insulated_copper_cable"
+			}
+			id: "3475CD15008AC1F5"
+			rewards: [
+				{
+					count: 12
+					id: "5275A72ECE7E4CCD"
+					item: {
+						count: 1
+						id: "ic2:insulated_copper_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "595459EFA52FE499"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "295AF3DFD5CE13A7"
+				item: { count: 1, id: "ic2:insulated_copper_cable" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.48d
+		}
+		{
+			dependencies: ["3475CD15008AC1F5"]
+			icon: {
+				id: "ic2:circuit"
+			}
+			id: "1788D6D87B8A0E03"
+			rewards: [
+				{
+					count: 16
+					id: "342D945B57F9D82E"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "2C8CEB7EFCE6F562"
+					item: {
+						count: 1
+						id: "ic2:circuit"
+					}
+					type: "item"
+				}
+				{
+					id: "0F06B83298F7811F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "7E51D5FA7B01AE55"
+				item: { count: 1, id: "ic2:circuit" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.74d
+		}
+		{
+			dependencies: ["3475CD15008AC1F5"]
+			icon: {
+				id: "ic2:re_battery"
+			}
+			id: "7210838677BC5977"
+			rewards: [
+				{
+					count: 8
+					id: "69BA6EA9178ECCE4"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "7D1E5BCFD90F325C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "409C4610B0D555E9"
+				item: { count: 1, id: "ic2:re_battery" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.23d
+		}
+		{
+			dependencies: [
+				"7210838677BC5977"
+				"1788D6D87B8A0E03"
+			]
+			icon: {
+				id: "ic2:generator"
+			}
+			id: "6F5010E04608044C"
+			rewards: [
+				{
+					count: 32
+					id: "1974C4DCE0B15E01"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "39C64AA6E05632AD"
+					item: {
+						count: 1
+						id: "ic2:insulated_copper_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "3EA5EA84D4B4FDC4"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "5E070A3460F4C135"
+				item: { count: 1, id: "ic2:generator" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 10.35d
+		}
+		{
+			dependencies: ["6F5010E04608044C"]
+			icon: {
+				id: "ic2:macerator"
+			}
+			id: "56F8C9E35A34F8BD"
+			rewards: [
+				{
+					count: 8
+					id: "3285C739966E9E88"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "2592080263C2EF6F"
+					item: {
+						count: 1
+						id: "minecraft:flint"
+					}
+					type: "item"
+				}
+				{
+					id: "087BC3706836F8D9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "54143749254D3496"
+				item: { count: 1, id: "ic2:macerator" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.13d
+		}
+		{
+			dependencies: ["6F5010E04608044C"]
+			icon: {
+				id: "ic2:electric_furnace"
+			}
+			id: "61FFF09305D79CDC"
+			rewards: [
+				{
+					count: 8
+					id: "77818E5E9A569DF7"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "155C1446AAE2D80F"
+					item: {
+						count: 1
+						id: "ic2:steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "195E8B2A31BD3F27"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "786B9DC2BA577C13"
+				item: { count: 1, id: "ic2:electric_furnace" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 11.1d
+		}
+		{
+			dependencies: ["6F5010E04608044C"]
+			icon: {
+				id: "ic2:extractor"
+			}
+			id: "682B13FF946C07A3"
+			rewards: [
+				{
+					count: 16
+					id: "0BB577F45F9EDB24"
+					item: {
+						count: 1
+						id: "ic2:resin"
+					}
+					type: "item"
+				}
+				{
+					id: "54D8ED69C328F968"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "4D76A18685FDF348"
+				item: { count: 1, id: "ic2:extractor" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.61d
+		}
+		{
+			dependencies: ["6F5010E04608044C"]
+			icon: {
+				id: "ic2:compressor"
+			}
+			id: "634B318C5F1183F0"
+			rewards: [
+				{
+					count: 16
+					id: "3B7E069C3042120B"
+					item: {
+						count: 1
+						id: "ic2:coal_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "587AE5A29A1EEFFB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "1D4FB660BF67774F"
+				item: { count: 1, id: "ic2:compressor" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 12.58d
+		}
+		{
+			dependencies: [
+				"61FFF09305D79CDC"
+				"56F8C9E35A34F8BD"
+			]
+			icon: {
+				id: "ic2:batbox"
+			}
+			id: "30F090A588E19CA6"
+			rewards: [
+				{
+					count: 16
+					id: "3DE6FA550633DAFE"
+					item: {
+						count: 1
+						id: "ic2:insulated_copper_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "66962AF35071B454"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "7372240B13F760D8"
+				item: { count: 1, id: "ic2:batbox" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.65d
+		}
+		{
+			dependencies: ["56F8C9E35A34F8BD"]
+			icon: {
+				id: "ic2:wrench"
+			}
+			id: "5895A11ACE3FE96C"
+			rewards: [
+				{
+					count: 6
+					id: "410A6ECAB85BFAF9"
+					item: {
+						count: 1
+						id: "ic2:bronze_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "349F02FC65E43F6E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "201B61D492CED7BD"
+				item: { count: 1, id: "ic2:wrench" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.68d
+		}
+		{
+			dependencies: ["30F090A588E19CA6"]
+			icon: {
+				id: "ic2:drill"
+			}
+			id: "3BFCAA42E99932C5"
+			rewards: [
+				{
+					id: "0C3A2964D5B5A1B7"
+					item: {
+						count: 1
+						id: "ic2:re_battery"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "23D93B6D9F10898D"
+					item: {
+						count: 1
+						id: "ic2:steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "7BBB5BB9C125E7EE"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "07BFD3DA748338AC"
+				item: { count: 1, id: "ic2:drill" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.29d
+		}
+		{
+			dependencies: ["30F090A588E19CA6"]
+			icon: {
+				id: "ic2:chainsaw"
+			}
+			id: "07F5CFF3ED007A4B"
+			rewards: [
+				{
+					count: 4
+					id: "58F41D2C7DD96EFB"
+					item: {
+						count: 1
+						id: "ic2:rubber_sapling"
+					}
+					type: "item"
+				}
+				{
+					id: "4A56623BBEF9B42E"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "38FA315A6FA00528"
+				item: { count: 1, id: "ic2:chainsaw" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.74d
+		}
+		{
+			dependencies: ["30F090A588E19CA6"]
+			icon: {
+				id: "ic2:solar_generator"
+			}
+			id: "2C81C29165178692"
+			rewards: [
+				{
+					count: 2
+					id: "68A1EFE61289C2F1"
+					item: {
+						count: 1
+						id: "ic2:circuit"
+					}
+					type: "item"
+				}
+				{
+					id: "4E64AF65671C70D0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "565F818E7F143E84"
+				item: { count: 1, id: "ic2:solar_generator" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.77d
+		}
+		{
+			dependencies: ["30F090A588E19CA6"]
+			icon: {
+				id: "ic2:geo_generator"
+			}
+			id: "419F4BB44C239358"
+			rewards: [
+				{
+					count: 8
+					id: "224B41E1C2CEDDA5"
+					item: {
+						count: 1
+						id: "ic2:empty_cell"
+					}
+					type: "item"
+				}
+				{
+					id: "0EEF93DE5272DCBF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "02BFEB2371953E06"
+				item: { count: 1, id: "ic2:geo_generator" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 11.26d
+		}
+		{
+			dependencies: ["30F090A588E19CA6"]
+			icon: {
+				id: "ic2:recycler"
+			}
+			id: "1098CC60641E387F"
+			rewards: [
+				{
+					count: 3
+					id: "694EC8793233FCFE"
+					item: {
+						count: 1
+						id: "ic2:scrap_box"
+					}
+					type: "item"
+				}
+				{
+					id: "19686C61D1F998EC"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "5F4A2FBE797E361D"
+					item: { count: 1, id: "ic2:recycler" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 9L
+					id: "44F9128A705B14B8"
+					item: { count: 1, id: "ic2:scrap" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 12.74d
+		}
+		{
+			icon: {
+				id: "ic2:rubber_wood"
+			}
+			id: "547F7458EFE32CD4"
+			rewards: [
+				{
+					id: "1E8040A377C9D308"
+					item: {
+						count: 1
+						id: "ic2:treetap"
+					}
+					type: "item"
+				}
+				{
+					id: "158D2465E8C46E00"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "2183DB9AA3DBF5CD"
+				item: { count: 1, id: "ic2:rubber_wood" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.52d
+		}
+		{
+			dependencies: ["4DC8DAAA1B4BD2D6"]
+			icon: {
+				id: "minecraft:copper_ingot"
+			}
+			id: "23D551D9CB0AD487"
+			rewards: [
+				{
+					count: 8
+					id: "56801588E40F5260"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "48E623E22DD4772C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "010E47E3FAB8511B"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/copper)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "7437E4C64EFC4143"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/tin)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14A77A54EB02A18A"]
+			icon: {
+				id: "ic2:copper_plate"
+			}
+			id: "121B01AFFA892A68"
+			rewards: [
+				{
+					count: 4
+					id: "63F59814E13B6C58"
+					item: {
+						count: 1
+						id: "ic2:bronze_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "43257FA044D1008D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "7C89BA12B4CDE559"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/copper)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "1AD891CE8EB0BDEE"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/tin)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.26d
+		}
+		{
+			dependencies: ["121B01AFFA892A68"]
+			icon: {
+				id: "ic2:iron_plate"
+			}
+			id: "721E92D52606500F"
+			rewards: [
+				{
+					count: 4
+					id: "07521DBE2427972D"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "554331D9DA8ABF26"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "20C8187BF993B3EB"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/iron)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.26d
+		}
+		{
+			dependencies: ["721E92D52606500F"]
+			icon: {
+				id: "ic2:machine"
+			}
+			id: "7A1AF0546AAB70B8"
+			rewards: [
+				{
+					count: 4
+					id: "1C7D061F945C1C63"
+					item: {
+						count: 1
+						id: "ic2:iron_plate"
+					}
+					type: "item"
+				}
+				{
+					id: "6368581926B2E932"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "7C06E87063640F5D"
+				item: { count: 1, id: "ic2:machine" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.87d
+		}
+		{
+			dependencies: ["56F8C9E35A34F8BD"]
+			icon: {
+				id: "ic2:iron_dust"
+			}
+			id: "101838183DE915AA"
+			rewards: [
+				{
+					count: 6
+					id: "4C79D63548C0CA77"
+					item: {
+						count: 1
+						id: "minecraft:iron_ore"
+					}
+					type: "item"
+				}
+				{
+					id: "09506C91CB0D61C8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "0036A8FFB785D7D1"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:dusts/iron)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.16d
+		}
+		{
+			dependencies: ["634B318C5F1183F0"]
+			icon: {
+				id: "ic2:plant_ball"
+			}
+			id: "13E01C2F74883E7E"
+			rewards: [
+				{
+					count: 16
+					id: "453416381E9D6EE4"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "648970EED23F452A"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "70A3305CB6C2829E"
+				item: { count: 1, id: "ic2:plant_ball" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 12.13d
+		}
+		{
+			dependencies: ["7210838677BC5977"]
+			icon: {
+				id: "ic2:tin_cable"
+			}
+			id: "1AD057529A25FD1B"
+			rewards: [
+				{
+					count: 16
+					id: "1901CF619FE8EEEB"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "5B9981DF4FA7D987"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "0F7DDF801C3E0342"
+				item: { count: 1, id: "ic2:tin_cable" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 11.84d
+		}
+		{
+			dependencies: ["2F826E3202C8D0BA"]
+			icon: {
+				id: "ic2:rubber_boots"
+			}
+			id: "2173953DADA4A3A6"
+			rewards: [
+				{
+					count: 6
+					id: "4B3E34ACB9BA0AD6"
+					item: {
+						count: 1
+						id: "ic2:rubber"
+					}
+					type: "item"
+				}
+				{
+					id: "09DFD816C8FE3BA6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "34BAFFBC66D20035"
+				item: { count: 1, id: "ic2:rubber_boots" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.45d
+		}
+		{
+			dependencies: [
+				"682B13FF946C07A3"
+				"5895A11ACE3FE96C"
+				"3BFCAA42E99932C5"
+				"2C81C29165178692"
+				"419F4BB44C239358"
+				"547F7458EFE32CD4"
+				"23D551D9CB0AD487"
+				"7A1AF0546AAB70B8"
+				"101838183DE915AA"
+				"2173953DADA4A3A6"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "480AC8E11E4D4737"
+			rewards: [
+				{
+					count: 8
+					id: "024D10674806E5F2"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "092BCA871D647AE9"
+					table_id: 3113196274083137951L
+					type: "choice"
+				}
+				{
+					id: "70986E0364121556"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "5D503943C10D3F3E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 9.39d
+		}
+	]
+}

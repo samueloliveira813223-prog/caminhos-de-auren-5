@@ -1,0 +1,8 @@
+name = "Forbidden Magic-1.7.10-0.575.jar"
+filename = "Forbidden Magic-1.7.10-0.575.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dfe376c08c4fa43ec7491128ae26a65b9d4106c9"
+url = "https://edge.forgecdn.net/files/2303/822/Forbidden%20Magic-1.7.10-0.575.jar"

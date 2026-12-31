@@ -1,0 +1,8 @@
+name = "almostunified-neoforge-1.21.1-1.5.1.jar"
+filename = "almostunified-neoforge-1.21.1-1.5.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1e0f808ab82cd4242aaf77f233adb30440faf2ec"
+url = "https://cdn.modrinth.com/data/sdaSaQEz/versions/SVYZZ9Ia/almostunified-neoforge-1.21.1-1.5.1.jar"

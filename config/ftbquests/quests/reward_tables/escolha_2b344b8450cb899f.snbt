@@ -1,0 +1,31 @@
+{
+	id: "2B344B8450CB899F"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{
+			count: 5
+			id: "460D4B006716441D"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+		}
+		{
+			count: 4
+			id: "03A98D4D85E09684"
+			item: {
+				count: 1
+				id: "ic2:advanced_circuit"
+			}
+		}
+		{
+			count: 6
+			id: "322360D445C0A721"
+			item: {
+				count: 1
+				id: "minecraft:redstone_block"
+			}
+		}
+	]
+}

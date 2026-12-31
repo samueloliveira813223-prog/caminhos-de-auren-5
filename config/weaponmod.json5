@@ -1,0 +1,177 @@
+{
+	// Whether the cannon should do block damage.
+	"cannonDoesBlockDamage": true,
+	// Whether dynamite should do block damage.
+	"dynamiteDoesBlockDamage": true,
+	// Whether the mortar should do block damage.
+	"mortarDoesBlockDamage": true,
+	// Whether the knife can be thrown.
+	"canThrowKnife": true,
+	// Whether the spear can be thrown.
+	"canThrowSpear": true,
+	// Change this to 'false' to allow only the thrower/shooter of the projectile to pick the item up. If set to 'true' everyone can pick the item up.
+	"allCanPickup": true,
+	// Show reload progress in hotbar.
+	"guiOverlayReloaded": true,
+	// Item model for entity (knife, spear, etc).
+	"itemModelForEntity": true,
+	// Changes the cannon to the legacy model from older versions of BWM!
+	"legacyCannonModel": false,
+	// Weapons can sometimes be found in loot chests.
+	"enableLootTables": true,
+	// Zombies sometimes hold this mod's weapons when they spawn.
+	"zombiesSpawnWithWeapons": true,
+	// Keep applicable enchantments and NBT data when a musket or its bayonet breaks.
+	"keepMusketBayonetEnchantments": false,
+	// Damages weapons when they block projectiles (also applies to reloading weapons).
+	"damageBlockingWeapons": true,
+	// Cancel weapon reload when the player takes damage (if this is disabled, weapons such as the battleaxe will be able to block arrows as a side-effect).
+	"cancelReloadOnDamage": true,
+	// Enable/disable recipes for the different weapons.
+	"enableSettings": {
+		"javelin": true,
+		"warhammer": true,
+		"crossbow": true,
+		"mortar": true,
+		"halberd": true,
+		"cannon": true,
+		"musket": true,
+		"blunderbuss": true,
+		"boomerang": true,
+		"firerod": true,
+		"blowgun": true,
+		"flintlock": true,
+		"dummy": true,
+		"spear": true,
+		"flail": true,
+		"knife": true,
+		"dynamite": true,
+		"katana": true,
+		"battleaxe": true
+	},
+	// Change the reload times of the different weapons.
+	"reloadTimeSettings": {
+		"crossbow": 15,
+		"mortar": 50,
+		"musket": 30,
+		"blunderbuss": 20,
+		"blowgun": 10,
+		"flintlock": 15
+	},
+	// Multipliers for melee weapons. The final damage is (weapon base damage + tool-material damage) multiplied by this value.
+	"meleeDamageSettings": {
+		"spear": 1.0,
+		"flail": 1.0,
+		"knife": 1.0,
+		"warhammer": 1.0,
+		"katana": 1.0,
+		"halberd": 1.0,
+		"battleaxe": 1.0,
+		"firerod": 1.0,
+		"boomerang": 1.0
+	},
+	"projectileDamageSettings": {
+		// Javelin damage multiplier: total projectile velocity multiplied by this value.
+		"javelin": 3.0,
+		// Crossbow damage multiplier: total projectile velocity multiplied by this value.
+		"crossbow": 4.0,
+		// Direct damage dealt by mortar shells.
+		"mortar": 5.0,
+		// Direct damage dealt by cannon balls.
+		"cannon": 30.0,
+		// Direct damage dealt by musket bullets.
+		"musket": 20.0,
+		// Direct damage dealt by each blunderbuss pellet.
+		"blunderbuss": 4.0,
+		// Direct damage dealt by blowgun darts.
+		"blowgun": 1.0,
+		// Damage offset added to flintlock bullets (this is being added to the musket bullet damage); can be negative.
+		"flintlock": -10.0,
+		// Extra damage offset added to thrown boomerang damage.
+		"boomerang": 2.0,
+		// Extra direct damage added to thrown spear damage.
+		"spear": 0.0,
+		// Extra direct damage added to thrown flail damage.
+		"flail": 0.0,
+		// Extra direct damage added to thrown knife damage.
+		"knife": 0.0,
+		// Direct damage dealt by dynamite on entity hit.
+		"dynamite": 1.0
+	},
+	// Multipliers for melee attack speed; values above 1 attack faster.
+	"meleeAttackSpeedSettings": {
+		"spear": 1.0,
+		"flail": 1.0,
+		"knife": 1.0,
+		"warhammer": 1.0,
+		"katana": 1.0,
+		"halberd": 1.0,
+		"battleaxe": 1.0,
+		"firerod": 1.0,
+		"boomerang": 1.0
+	},
+	// Multipliers for melee knockback.
+	"meleeKnockbackSettings": {
+		"spear": 1.0,
+		"flail": 1.0,
+		"knife": 1.0,
+		"warhammer": 1.0,
+		"katana": 1.0,
+		"halberd": 1.0,
+		"battleaxe": 1.0,
+		"firerod": 1.0,
+		"boomerang": 1.0
+	},
+	// Extended melee reach in blocks.
+	"meleeReachSettings": {
+		"spear": 4.0,
+		"halberd": 4.0
+	},
+	// Projectile launch speed.
+	"projectileSpeedSettings": {
+		"javelin": 1.0,
+		"crossbow": 5.0,
+		"mortar": 1.399999976158142,
+		"cannon": 2.0,
+		"musket": 5.0,
+		"blunderbuss": 5.0,
+		"blowgun": 1.5,
+		"flintlock": 5.0,
+		"boomerang": 1.0,
+		"spear": 0.800000011920929,
+		"flail": 0.75,
+		"knife": 0.800000011920929,
+		"dynamite": 0.699999988079071
+	},
+	// Projectile spread or deviation.
+	"projectileInaccuracySettings": {
+		"javelin": 3.0,
+		"crossbow": 1.5,
+		"mortar": 1.0,
+		"cannon": 2.0,
+		"musket": 1.0,
+		"blunderbuss": 15.0,
+		"blowgun": 1.0,
+		"flintlock": 4.0,
+		"boomerang": 5.0,
+		"spear": 3.0,
+		"flail": 3.0,
+		"knife": 3.0,
+		"dynamite": 4.0
+	},
+	// Explosion radii for explosive weapons.
+	"explosionSizeSettings": {
+		"dynamite": 2.0,
+		"mortar": 2.0,
+		"warhammer": 1.0,
+		"cannon": 2.5
+	},
+	// Cooldown durations in ticks.
+	"weaponCooldownSettings": {
+		"warhammer": 400
+	},
+	// Base fire durations in ticks.
+	"fireDurationSettings": {
+		"firerod": 12
+	}
+}

@@ -1,0 +1,693 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap17"
+	group: "3F15C8E7191438BD"
+	icon: {
+		id: "aether:gold_dungeon_key"
+	}
+	id: "2D7E9BE45AC5F91A"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1785F2C4E6A27267"]
+			icon: {
+				id: "minecraft:glowstone"
+			}
+			id: "24F98FA94E55B487"
+			rewards: [
+				{
+					count: 16
+					id: "090F79FCBC1DB0D3"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "3B780BA822AE9851"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					count: 10L
+					id: "340B3C4913F821C4"
+					item: { count: 1, id: "minecraft:glowstone" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "11C405A6D31EF458"
+					item: { count: 1, id: "minecraft:water_bucket" }
+					type: "item"
+				}
+				{
+					dimension: "aether:the_aether"
+					id: "2C5208FC124308CB"
+					type: "dimension"
+				}
+			]
+			x: 0.0d
+			y: 2.74d
+		}
+		{
+			dependencies: ["24F98FA94E55B487"]
+			icon: {
+				id: "aether:skyroot_pickaxe"
+			}
+			id: "7D8F2C8C8711E97C"
+			rewards: [
+				{
+					count: 8
+					id: "398DBB0BD851F59E"
+					item: {
+						count: 1
+						id: "aether:ambrosium_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "1A3BF9748967FD73"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "539CF63798FCB174"
+					item: { count: 1, id: "aether:skyroot_pickaxe" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5FB840A91B796843"
+					item: { count: 1, id: "aether:holystone_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7D8F2C8C8711E97C"]
+			icon: {
+				id: "aether:ambrosium_shard"
+			}
+			id: "5BFFE823C87EA940"
+			rewards: [
+				{
+					count: 32
+					id: "1A8CB92A73F7B8D0"
+					item: {
+						count: 1
+						id: "aether:ambrosium_torch"
+					}
+					type: "item"
+				}
+				{
+					id: "7F7EF2252C2F4570"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "7EE9F3D9CDB07314"
+					item: { count: 1, id: "aether:ambrosium_shard" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "0CB15DC3680D1BC1"
+					item: { count: 1, id: "aether:ambrosium_torch" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.84d
+		}
+		{
+			dependencies: ["5BFFE823C87EA940"]
+			icon: {
+				id: "aether:zanite_gemstone"
+			}
+			id: "02231D0468A1859D"
+			rewards: [
+				{
+					count: 4
+					id: "4AE6DBFA20E87AFA"
+					item: {
+						count: 1
+						id: "aether:zanite_gemstone"
+					}
+					type: "item"
+				}
+				{
+					id: "135A6FF8C6ACB743"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "0463B90FE4CC4D75"
+					item: { count: 1, id: "aether:zanite_gemstone" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4CA61FA824869858"
+					item: { count: 1, id: "aether:zanite_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.58d
+		}
+		{
+			dependencies: ["02231D0468A1859D"]
+			icon: {
+				id: "aether:altar"
+			}
+			id: "6C7CC866BF417967"
+			rewards: [
+				{
+					count: 32
+					id: "3B2031ED2EF95ADD"
+					item: {
+						count: 1
+						id: "aether:ambrosium_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "192A678166617DDB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "2722ED112FFB9094"
+					item: { count: 1, id: "aether:altar" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "516536C27E2CB0F9"
+					item: { count: 1, id: "aether:healing_stone" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6C7CC866BF417967"]
+			icon: {
+				id: "aether:enchanted_gravitite"
+			}
+			id: "6173C534AA6A5845"
+			rewards: [
+				{
+					count: 2
+					id: "641972E1F64D7F13"
+					item: {
+						count: 1
+						id: "aether:enchanted_gravitite"
+					}
+					type: "item"
+				}
+				{
+					id: "1F68BA5C05F48260"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "1AAF8158DA1469E6"
+				item: { count: 1, id: "aether:enchanted_gravitite" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.55d
+		}
+		{
+			dependencies: ["6C7CC866BF417967"]
+			icon: {
+				id: "aether:incubator"
+			}
+			id: "004FBD7E8A240F97"
+			rewards: [
+				{
+					id: "14177DB611AD3D63"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+				{
+					id: "1295E8EFF67B5DD2"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "462D2D978CAC54A0"
+					item: { count: 1, id: "aether:incubator" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "5618F848DEA6F19C"
+					item: { count: 1, id: "aether:aechor_petal" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 8.03d
+		}
+		{
+			dependencies: ["5BFFE823C87EA940"]
+			icon: {
+				id: "aether:cold_parachute"
+			}
+			id: "783C38D1F6C617C1"
+			rewards: [
+				{
+					id: "3395E5D0C8ECF3F1"
+					item: {
+						count: 1
+						id: "aether:golden_parachute"
+					}
+					type: "item"
+				}
+				{
+					id: "1472D2793BB1AC84"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "0D8F5E7B65FC8ABE"
+				item: { count: 1, id: "aether:cold_parachute" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.06d
+		}
+		{
+			dependencies: ["6173C534AA6A5845"]
+			icon: {
+				id: "aether:bronze_dungeon_key"
+			}
+			id: "3032297B8295A5EA"
+			rewards: [
+				{
+					count: 3
+					id: "714F5CDDA2D580DE"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3C05A21F274179BC"
+					item: {
+						count: 1
+						id: "aether:zanite_gemstone"
+					}
+					type: "item"
+				}
+				{
+					id: "6BDF3E61B7FF7233"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				entity: "aether:slider"
+				id: "11104D612CA40867"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 6.55d
+		}
+		{
+			dependencies: ["3032297B8295A5EA"]
+			icon: {
+				id: "aether:victory_medal"
+			}
+			id: "15A6940994020AC7"
+			rewards: [
+				{
+					count: 5
+					id: "672A6A866DF51987"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "02798602E6957B84"
+					item: {
+						count: 1
+						id: "aether:golden_amber"
+					}
+					type: "item"
+				}
+				{
+					id: "29E05D37A19636D0"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					count: 10L
+					id: "1FA3F6ED492244B3"
+					item: { count: 1, id: "aether:victory_medal" }
+					type: "item"
+				}
+				{
+					entity: "aether:valkyrie_queen"
+					id: "730A8BF0DEDA092F"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.0d
+			y: 6.55d
+		}
+		{
+			dependencies: ["15A6940994020AC7"]
+			icon: {
+				id: "aether:gold_dungeon_key"
+			}
+			id: "796D8BAC9231DC44"
+			rewards: [
+				{
+					id: "3E2A42FCF2AE5DE9"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					id: "202A6960B1ED4393"
+					item: {
+						count: 1
+						id: "aether:life_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "4ACD0F9FF2B7927C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				entity: "aether:sun_spirit"
+				id: "2F04C1009C34412E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 6.55d
+		}
+		{
+			dependencies: ["796D8BAC9231DC44"]
+			icon: {
+				id: "aether:life_shard"
+			}
+			id: "21552AD0AD1B8101"
+			rewards: [
+				{
+					count: 4
+					id: "28280128C6935A70"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "6FE4D94C85D5C15A"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "34A8CB5CC65E29D3"
+				item: { count: 1, id: "aether:life_shard" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.55d
+		}
+		{
+			dependencies: ["24F98FA94E55B487"]
+			icon: {
+				id: "aether:cold_aercloud"
+			}
+			id: "2B42B8EED7A590C9"
+			rewards: [
+				{
+					count: 6
+					id: "5A3DDFEE8EC6F403"
+					item: {
+						count: 1
+						id: "aether:ambrosium_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "67069EC6806EF0CF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "0D6A3A1584F86D21"
+				item: { count: 1, id: "aether:cold_aercloud" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.48d
+		}
+		{
+			dependencies: ["7D8F2C8C8711E97C"]
+			icon: {
+				id: "aether:blue_berry"
+			}
+			id: "1F5DF38328AC32FF"
+			rewards: [
+				{
+					count: 8
+					id: "562002D24203D800"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "70A3001E1899BAA7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "14A138CE1B70D9C0"
+				item: { count: 1, id: "aether:blue_berry" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.55d
+		}
+		{
+			dependencies: ["7D8F2C8C8711E97C"]
+			icon: {
+				id: "aether:holystone"
+			}
+			id: "33DE556DC2E3EDEA"
+			rewards: [
+				{
+					count: 16
+					id: "6CF682BA3A6E0D16"
+					item: {
+						count: 1
+						id: "aether:skyroot_stick"
+					}
+					type: "item"
+				}
+				{
+					id: "2BBF54D62AB9F0E8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "442329E1861C782C"
+				item: { count: 1, id: "aether:holystone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.03d
+		}
+		{
+			dependencies: ["02231D0468A1859D"]
+			icon: {
+				id: "aether:golden_feather"
+			}
+			id: "3BCCDF079EE22A24"
+			rewards: [
+				{
+					count: 4
+					id: "154C790B6243F67B"
+					item: {
+						count: 1
+						id: "aether:zanite_gemstone"
+					}
+					type: "item"
+				}
+				{
+					id: "2AD848E6E80AC1EC"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "4A8F898B59EEED04"
+				item: { count: 1, id: "aether:golden_feather" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["6C7CC866BF417967"]
+			icon: {
+				id: "aether:freezer"
+			}
+			id: "106936A9C7480407"
+			rewards: [
+				{
+					count: 12
+					id: "2E99BAC6662020E6"
+					item: {
+						count: 1
+						id: "aether:ambrosium_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "3CDE15F206593A71"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "6A1A4D382128FC28"
+				item: { count: 1, id: "aether:freezer" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 11.35d
+		}
+		{
+			dependencies: [
+				"2B42B8EED7A590C9"
+				"1F5DF38328AC32FF"
+				"33DE556DC2E3EDEA"
+				"106936A9C7480407"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "5B2A43CB4E0FA3B2"
+			rewards: [
+				{
+					count: 8
+					id: "3572007C4567D205"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "60661E054D73F2A5"
+					table_id: 6335839526928436891L
+					type: "choice"
+				}
+				{
+					id: "47B9ED428D428CC9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "6581E0D05E483941"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 11.35d
+		}
+	]
+}

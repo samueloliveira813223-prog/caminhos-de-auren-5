@@ -1,0 +1,978 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap25"
+	group: "1AD41EC916AD87E4"
+	icon: {
+		id: "thermalexpansion:pulverizer"
+	}
+	id: "261235B65E0D6CD3"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "mekanism:ingot_osmium"
+			}
+			id: "5BC03B87FA899280"
+			rewards: [
+				{
+					count: 8
+					id: "4D13E40C29C01C2F"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "3247FEAA3A6C777A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "19CEBD61C26A2297"
+					item: { count: 1, id: "mekanism:ingot_osmium" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "41D9EC6D9FA0A06B"
+					item: { count: 1, id: "mekanism:metallurgic_infuser" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -6.97d
+		}
+		{
+			dependencies: ["5BC03B87FA899280"]
+			icon: {
+				id: "mekanism:enrichment_chamber"
+			}
+			id: "542DFC8CD5032074"
+			rewards: [
+				{
+					count: 8
+					id: "50A1FB20F9A0FDDA"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					type: "item"
+				}
+				{
+					id: "33B945B2CF63E154"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "068AA6C57533F32E"
+				item: { count: 1, id: "mekanism:enrichment_chamber" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -9.9d
+		}
+		{
+			dependencies: ["5BC03B87FA899280"]
+			icon: {
+				id: "mekanismgenerators:heat_generator"
+			}
+			id: "51D4498D578903AD"
+			rewards: [
+				{
+					id: "6FD22627E5ACC2C9"
+					item: {
+						count: 1
+						id: "mekanism:basic_energy_cube"
+					}
+					type: "item"
+				}
+				{
+					id: "36C9645206F979C2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "1E621581DF0CF6DB"
+					item: { count: 1, id: "mekanismgenerators:heat_generator" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "47EBCA22EB9E9D9D"
+					item: { count: 1, id: "mekanismgenerators:wind_generator" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -3.94d
+		}
+		{
+			dependencies: ["542DFC8CD5032074"]
+			icon: {
+				id: "mekanism:purification_chamber"
+			}
+			id: "0B911EA2E91B8706"
+			rewards: [
+				{
+					count: 8
+					id: "5CD46C6CB43A9BC4"
+					item: {
+						count: 1
+						id: "mekanism:dust_osmium"
+					}
+					type: "item"
+				}
+				{
+					id: "3EF0C57BB6C43AAC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "50AF4CD958D53730"
+					item: { count: 1, id: "mekanism:purification_chamber" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0ECD5E44D2083B78"
+					item: { count: 1, id: "mekanism:crusher" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0C1975F6F1DAEEA7"
+					item: { count: 1, id: "mekanism:energized_smelter" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -8.45d
+		}
+		{
+			dependencies: ["0B911EA2E91B8706"]
+			icon: {
+				id: "mekanism:digital_miner"
+			}
+			id: "47E1E97D34BE57C3"
+			rewards: [
+				{
+					count: 2
+					id: "38799B3DFE535729"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_energy"
+					}
+					type: "item"
+				}
+				{
+					id: "4D3ED33E72D6900C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "1C5DDF1DA6BDA0AE"
+				item: { count: 1, id: "mekanism:digital_miner" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.55d
+		}
+		{
+			dependencies: ["0B911EA2E91B8706"]
+			icon: {
+				id: "mekanism:atomic_disassembler"
+			}
+			id: "7A7ED1534D0E55A8"
+			rewards: [
+				{
+					count: 2
+					id: "0726882DD4F8B1D3"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "7D7CC9982D3D136F"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "2DB3084A96D272DE"
+				item: { count: 1, id: "mekanism:atomic_disassembler" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -9.61d
+		}
+		{
+			icon: {
+				id: "thermalexpansion:frame"
+			}
+			id: "55BE2CF6AD063E30"
+			rewards: [
+				{
+					count: 16
+					id: "74C69D1C26FD62A2"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "549F03BE92D5E3BA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "73CF2DD7C6A05DDA"
+					item: { count: 1, id: "thermalexpansion:frame" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0F549A941ED58383"
+					item: { count: 1, id: "thermalexpansion:dynamo" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["55BE2CF6AD063E30"]
+			icon: {
+				id: "thermalexpansion:pulverizer"
+			}
+			id: "5C9B4C4CCBCD4F61"
+			rewards: [
+				{
+					count: 8
+					id: "6FAEDC1C86B9243B"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6B5150946FDBF9A9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "3353C320E088DF4A"
+					item: { count: 1, id: "thermalexpansion:pulverizer" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "795FA9BD19FB8CD1"
+					item: { count: 1, id: "thermalexpansion:machine" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -20.48d
+		}
+		{
+			dependencies: ["5C9B4C4CCBCD4F61"]
+			icon: {
+				id: "thermalexpansion:induction_smelter"
+			}
+			id: "1BEE090E1BFBF41F"
+			rewards: [
+				{
+					count: 32
+					id: "51250F2639C5B3C0"
+					item: {
+						count: 1
+						id: "minecraft:sand"
+					}
+					type: "item"
+				}
+				{
+					id: "5D3296D5850F70DA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "24E8AAE25F6DAD44"
+				item: { count: 1, id: "thermalexpansion:induction_smelter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -17.52d
+		}
+		{
+			dependencies: ["1BEE090E1BFBF41F"]
+			icon: {
+				id: "thermalexpansion:name_25"
+			}
+			id: "3556E217C0FBDBB9"
+			rewards: [
+				{
+					count: 8
+					id: "7316648F5BEAE9AC"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "3DCE5A5356DA5B90"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "6A4A6249D758DEDA"
+				item: { count: 1, id: "thermalexpansion:name_25" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -15.68d
+		}
+		{
+			icon: {
+				id: "immersiveengineering:hammer"
+			}
+			id: "0EACA67A90E561E3"
+			rewards: [
+				{
+					count: 16
+					id: "0885CE79DDB393AB"
+					item: {
+						count: 1
+						id: "minecraft:oak_planks"
+					}
+					type: "item"
+				}
+				{
+					id: "75FEB189317DF446"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "7A940EDC214664CA"
+					item: { count: 1, id: "immersiveengineering:hammer" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4BC0C9458A844986"
+					item: { count: 1, id: "immersiveengineering:manual" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -0.03d
+		}
+		{
+			dependencies: ["0EACA67A90E561E3"]
+			icon: {
+				id: "immersiveengineering:coal_coke"
+			}
+			id: "5B8F29EDAA2698DE"
+			rewards: [
+				{
+					id: "75991281E5D9D2FE"
+					item: {
+						count: 1
+						id: "immersiveengineering:creosote_bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "53AA25D97133E9FB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "702C4C3E8459BBF1"
+				item: { count: 1, id: "immersiveengineering:coal_coke" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.52d
+		}
+		{
+			dependencies: ["0EACA67A90E561E3"]
+			icon: {
+				id: "immersiveengineering:waterwheel_segment"
+			}
+			id: "044E6958F0101EE9"
+			rewards: [
+				{
+					count: 8
+					id: "729A09B9B69874F8"
+					item: {
+						count: 1
+						id: "immersiveengineering:wirecoil_copper"
+					}
+					type: "item"
+				}
+				{
+					id: "0C09F4988EC72D16"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "20F9F2527A9DD4AC"
+				item: { count: 1, id: "immersiveengineering:waterwheel_segment" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5B8F29EDAA2698DE"]
+			icon: {
+				id: "immersiveengineering:ingot_steel"
+			}
+			id: "50FC9F8DCF1F7C4F"
+			rewards: [
+				{
+					count: 8
+					id: "7A02A13D294717BF"
+					item: {
+						count: 1
+						id: "immersiveengineering:ingot_steel"
+					}
+					type: "item"
+				}
+				{
+					id: "2FAAE4F0BA368E8E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "36E8E4806447D233"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.45d
+		}
+		{
+			icon: {
+				id: "enderio:basic_capacitor"
+			}
+			id: "0A68D2FD1F198D98"
+			rewards: [
+				{
+					count: 8
+					id: "5FA01E86064896BD"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "20AA03F72EEB0149"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "01918AA2ACD1AE8D"
+					item: { count: 1, id: "enderio:basic_capacitor" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "10E95F3CEA33A4CF"
+					item: { count: 1, id: "enderio:stirling_generator" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.45d
+		}
+		{
+			dependencies: ["0A68D2FD1F198D98"]
+			icon: {
+				id: "enderio:alloy_smelter"
+			}
+			id: "44B7D3DF8C58C2F2"
+			rewards: [
+				{
+					count: 8
+					id: "155A115D0CB9C68A"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1D9607AFE2B469EC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "3A817863ACEAF7A9"
+					item: { count: 1, id: "enderio:alloy_smelter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "002AA25F706E7553"
+					item: { count: 1, id: "enderio:sag_mill" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.48d
+		}
+		{
+			dependencies: ["44B7D3DF8C58C2F2"]
+			icon: {
+				id: "enderio:farming_station"
+			}
+			id: "4D2E44DA2858DD40"
+			rewards: [
+				{
+					count: 32
+					id: "792F3B45D0D2DC8F"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "6897DF820CD596FA"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "6BAEDB84D2AAD6AA"
+				item: { count: 1, id: "enderio:farming_station" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.35d
+		}
+		{
+			icon: {
+				id: "mekanism:ingot_osmium"
+			}
+			id: "24C2C90E33D7EBE1"
+			rewards: [
+				{
+					count: 12
+					id: "52A9C23F252032D8"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "2675E212CD2C0DFC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "445EFC5D6E2FD758"
+				item: { count: 1, id: "mekanism:ingot_osmium" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.61d
+		}
+		{
+			dependencies: ["5BC03B87FA899280"]
+			icon: {
+				id: "mekanism:alloy_infused"
+			}
+			id: "2F44683F127B56A8"
+			rewards: [
+				{
+					count: 6
+					id: "04DCC9138236EEEE"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					type: "item"
+				}
+				{
+					id: "3352C49D4166971F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "345674C57409D92C"
+				item: { count: 1, id: "mekanism:alloy_infused" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -6.9d
+		}
+		{
+			dependencies: ["2F44683F127B56A8"]
+			icon: {
+				id: "mekanism:basic_control_circuit"
+			}
+			id: "6A21C8FC70A1A087"
+			rewards: [
+				{
+					count: 4
+					id: "4D674A960F5EC2E6"
+					item: {
+						count: 1
+						id: "mekanism:alloy_infused"
+					}
+					type: "item"
+				}
+				{
+					id: "7BB98C1E685966CE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "559855D07CA402F1"
+				item: { count: 1, id: "mekanism:basic_control_circuit" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.94d
+		}
+		{
+			dependencies: ["542DFC8CD5032074"]
+			icon: {
+				id: "mekanism:basic_energy_cube"
+			}
+			id: "10E9A14085A6986D"
+			rewards: [
+				{
+					count: 8
+					id: "5B5B59B84867153B"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					type: "item"
+				}
+				{
+					id: "09F3B13E68FC8EB3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "48D81556F19855E6"
+				item: { count: 1, id: "mekanism:basic_energy_cube" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -5.42d
+		}
+		{
+			dependencies: ["55BE2CF6AD063E30"]
+			icon: {
+				id: "thermalexpansion:redstone_reception_coil"
+			}
+			id: "6A5C16D418D07BDE"
+			rewards: [
+				{
+					count: 4
+					id: "0B60BD481AC3B971"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "0E67F3028994F5F7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "0B2E30702D5C65D2"
+				item: { count: 1, id: "thermalexpansion:redstone_reception_coil" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.42d
+		}
+		{
+			dependencies: ["0EACA67A90E561E3"]
+			icon: {
+				id: "immersiveengineering:treated_wood_packaged"
+			}
+			id: "55C2321C42C9EDDD"
+			rewards: [
+				{
+					count: 4
+					id: "66833726137C630B"
+					item: {
+						count: 1
+						id: "immersiveengineering:coal_coke"
+					}
+					type: "item"
+				}
+				{
+					id: "094B352E0313796E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "50B20350049F5C39"
+				item: { count: 1, id: "immersiveengineering:treated_wood_packaged" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.45d
+		}
+		{
+			dependencies: ["044E6958F0101EE9"]
+			icon: {
+				id: "immersiveengineering:connector_lv"
+			}
+			id: "1ABB599B4E1B78DD"
+			rewards: [
+				{
+					count: 4
+					id: "118270F9DFC7FBB7"
+					item: {
+						count: 1
+						id: "immersiveengineering:ingot_steel"
+					}
+					type: "item"
+				}
+				{
+					id: "02A6BCFA2C3AB281"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "50190312A3DCE968"
+					item: { count: 1, id: "immersiveengineering:connector_lv" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4B3DA8CCABCE720D"
+					item: { count: 1, id: "immersiveengineering:wirecoil_copper" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -0.97d
+		}
+		{
+			dependencies: ["0A68D2FD1F198D98"]
+			icon: {
+				id: "enderio:conductive_alloy_ingot"
+			}
+			id: "430AFD4F15449F23"
+			rewards: [
+				{
+					count: 12
+					id: "29218BF4CC301FFC"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "3F7730986A7DF76F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "2C23039BD0463495"
+				item: { count: 1, id: "enderio:conductive_alloy_ingot" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.97d
+		}
+		{
+			dependencies: ["44B7D3DF8C58C2F2"]
+			icon: {
+				id: "enderio:dark_steel_ingot"
+			}
+			id: "2E6A979D3F2BC48E"
+			rewards: [
+				{
+					count: 4
+					id: "329254479F7DD497"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+				{
+					id: "0720BCC3EC9ECD14"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "557B504BA3653616"
+				item: { count: 1, id: "enderio:dark_steel_ingot" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.52d
+		}
+		{
+			dependencies: [
+				"51D4498D578903AD"
+				"47E1E97D34BE57C3"
+				"50FC9F8DCF1F7C4F"
+				"24C2C90E33D7EBE1"
+				"6A21C8FC70A1A087"
+				"10E9A14085A6986D"
+				"6A5C16D418D07BDE"
+				"55C2321C42C9EDDD"
+				"1ABB599B4E1B78DD"
+				"430AFD4F15449F23"
+				"2E6A979D3F2BC48E"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "12A030E505EAB7FC"
+			rewards: [
+				{
+					count: 8
+					id: "21146D8FB1C9BA62"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "425DFC3083BB61E7"
+					table_id: 7422477457477858330L
+					type: "choice"
+				}
+				{
+					id: "47A1AF3DF6F5BD16"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "1A1DAAA836A8B58A"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: -3.55d
+		}
+	]
+}

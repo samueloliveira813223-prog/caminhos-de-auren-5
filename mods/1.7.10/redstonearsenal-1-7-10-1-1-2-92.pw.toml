@@ -1,0 +1,8 @@
+name = "RedstoneArsenal-[1.7.10]1.1.2-92.jar"
+filename = "RedstoneArsenal-[1.7.10]1.1.2-92.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c746298542e1e5ec2d60f81ce0e99b5752482adf"
+url = "https://edge.forgecdn.net/files/2277/490/RedstoneArsenal-%5B1.7.10%5D1.1.2-92.jar"

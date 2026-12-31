@@ -1,0 +1,8 @@
+name = "resource_nether_ores-neoforge-1.21.1-2.5.0.jar"
+filename = "resource_nether_ores-neoforge-1.21.1-2.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e1426f204672dacd6116f69b9d12b9e4d4f1ed38"
+url = "https://cdn.modrinth.com/data/GXPQteCw/versions/BQFn0XmI/resource_nether_ores-neoforge-1.21.1-2.5.0.jar"

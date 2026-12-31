@@ -1,0 +1,8 @@
+name = "binnie-mods-neoforge-1.21.1-1.0.16.jar"
+filename = "binnie-mods-neoforge-1.21.1-1.0.16.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a70a86863f90e59cf39d5a998dd5050b90e526f4"
+url = "https://edge.forgecdn.net/files/9656/467/binnie-mods-neoforge-1.21.1-1.0.16.jar"

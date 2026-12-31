@@ -1,0 +1,8 @@
+name = "ZeroCore2-1.21.1-2.4.21.jar"
+filename = "ZeroCore2-1.21.1-2.4.21.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7df2558f45c3e41bebe86a5ee2b28d56007bdbda"
+url = "https://cdn.modrinth.com/data/rHpb85Mf/versions/M5tJMJmD/ZeroCore2-1.21.1-2.4.21.jar"

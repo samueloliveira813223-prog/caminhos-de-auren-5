@@ -1,0 +1,61 @@
+[general]
+	#Enables/disables the Mysterious Magnet sound.
+	magnetSound = true
+	#Maximum Mysterious Magnet level.
+	# Default: 9
+	# Range: 1 ~ 16
+	magnetMaxLevel = 9
+	#Base Mysterious Magnet range.
+	# Default: 3.0
+	# Range: 1.0 ~ 8.0
+	magnetBaseRange = 3.0
+	#Magnet range = base range + level * multiplier.
+	# Default: 0.75
+	# Range: 0.1 ~ 8.0
+	magnetLevelMultiplier = 0.75
+	#Show the current moon phase in the Moon Dial tooltip.
+	moonDialShowsPhaseInText = true
+	#Show ordinary Magic Bees species that legacy branch registration marked as secret. The five explicitly secret Skulking species remain secret.
+	showAllBees = true
+
+[worldgen]
+	#Generate redstone pockets around Deep hives in the Overworld.
+	postGenRedstone = true
+	#Generate nether quartz pockets around Infernal hives in the Nether.
+	postGenNetherQuartz = true
+	#Generate glowstone pockets around Infernal hives generated in the Overworld.
+	postGenGlowstone = true
+	#Generate obsidian spikes under Oblivion hives in the End.
+	postGenObsidianSpikes = true
+	#Generate end stone pockets around Oblivion hives generated in the Overworld.
+	postGenEndstone = true
+
+[botania]
+	#Hiveacynth princess spawn rate.
+	# Default: 0.09
+	# Range: 0.0 ~ 1.0
+	hiveacynthPrincessSpawnRate = 0.09
+	#Hiveacynth chance for a generated princess to be pristine.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	hiveacynthPristineRate = 0.15
+	#Hiveacynth mana multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	hiveacynthManaMultiplier = 1.0
+	#Chance a Hiveacynth generates a rain-resistant bee.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	hiveacynthRainResistRate = 0.1
+	#Hibeescus processing-time multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	hibeescusTicksMultiplier = 1.0
+	#Hibeescus mana-cost multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 16.0
+	hibeescusManaCostMultiplier = 1.0
+	#Beegonia mana-generation multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 16.0
+	beegoniaManaMultiplier = 1.0

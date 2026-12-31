@@ -1,0 +1,8 @@
+name = "betterlockon-2.0.8-neoforge.jar"
+filename = "betterlockon-2.0.8-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "94926350c5500857097c993e64259a35c93c8eae"
+url = "https://edge.forgecdn.net/files/8076/452/betterlockon-2.0.8-neoforge.jar"

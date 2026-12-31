@@ -1,0 +1,552 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap31"
+	group: "66B9AD4B111A8ADF"
+	icon: {
+		id: "galacticraft:hydrosulfide_crystal"
+	}
+	id: "6C196433618937BF"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["45A9759DA70E0FDA"]
+			icon: {
+				id: "galacticraft:desh_ingot"
+			}
+			id: "1479FD67347D2954"
+			rewards: [
+				{
+					count: 4
+					id: "0E0D45F675482768"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "50D0C0D8CF3FCDC9"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "7B0BC57AAC52F4C1"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1479FD67347D2954"]
+			icon: {
+				id: "galacticraft:desh_ingot"
+			}
+			id: "549685AE1D735913"
+			rewards: [
+				{
+					count: 4
+					id: "160539199D26807D"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "30B7FD89E9FB88B3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "773DE43D761C17DB"
+					item: { count: 1, id: "galacticraft:desh_ingot" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "5A2780E4347A670F"
+					item: { count: 1, id: "galacticraft:titanium_ingot" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.74d
+		}
+		{
+			dependencies: ["1479FD67347D2954"]
+			icon: {
+				id: "minecraft:creeper_head"
+			}
+			id: "6F6B95540C8B3FFD"
+			rewards: [
+				{
+					count: 8
+					id: "18415847CDB6F793"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "3CE3A60E70ABDF1E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				entity: "galacticraft:spider_boss"
+				id: "75C1AA72430776DF"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: -3.23d
+		}
+		{
+			dependencies: ["1479FD67347D2954"]
+			icon: {
+				id: "galacticraft:mercury_crystal_shard"
+			}
+			id: "680C4B7905167DFF"
+			rewards: [
+				{
+					count: 2
+					id: "7D8F83E7E9B46542"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "4D974819F48FFE37"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					dimension: "galacticraft:mercury"
+					id: "1821433EAC74CC96"
+					type: "dimension"
+				}
+				{
+					consume_items: false
+					id: "4D4A0FDD6EBB87D5"
+					item: { count: 1, id: "galacticraft:mercury_crystal_shard" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.23d
+		}
+		{
+			dependencies: [
+				"6F6B95540C8B3FFD"
+				"5EACDC2FCF9FF07F"
+			]
+			icon: {
+				id: "galacticraft:hydrosulfide_crystal"
+			}
+			id: "2EEDA3A777A32277"
+			rewards: [
+				{
+					count: 8
+					id: "255DC4DAD04979F7"
+					item: {
+						count: 1
+						id: "galacticraft:hydrosulfide_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "7425E51D4B867889"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					dimension: "galacticraft:venus"
+					id: "36EE6DB09A45827A"
+					type: "dimension"
+				}
+				{
+					consume_items: false
+					id: "50889E0CF9488E5E"
+					item: { count: 1, id: "galacticraft:hydrosulfide_crystal" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.74d
+		}
+		{
+			dependencies: ["2EEDA3A777A32277"]
+			icon: {
+				id: "galacticraft:moon_cheese_block"
+			}
+			id: "3593BE7DA8FFD7C4"
+			rewards: [
+				{
+					count: 8
+					id: "0EBEAC39592C4C91"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "04B7278264BF7048"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				id: "2FA6F8728543D280"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: -0.26d
+		}
+		{
+			dependencies: [
+				"2EEDA3A777A32277"
+				"11A3C3E85F5468F8"
+			]
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			id: "04E106D099CDA038"
+			rewards: [
+				{
+					count: 4
+					id: "74232B97C05D2529"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "2A048CB41F0AD67B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "6A8C07AE1B8A3BE4"
+				item: { count: 1, id: "minecraft:echo_shard" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.74d
+		}
+		{
+			dependencies: ["04E106D099CDA038"]
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "36AD143465C87EC1"
+			rewards: [
+				{
+					count: 16
+					id: "531269472C814FB4"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "3186A8F465829DA2"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "01DDC84B89535141"
+				item: { count: 1, id: "minecraft:elytra" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.74d
+		}
+		{
+			dependencies: ["36AD143465C87EC1"]
+			icon: {
+				id: "minecraft:cake"
+			}
+			id: "70FF6E6883615918"
+			rewards: [
+				{
+					count: 4
+					id: "1FEE13F9E5EFF3BC"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3FC0A7E2674397D2"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "001ADD40311A0E1C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				dimension: "dimdungeons:dungeon_dimension"
+				id: "0631DBDC40D142E6"
+				type: "dimension"
+			}]
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["70FF6E6883615918"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "1ED086DEA4B8DD88"
+			rewards: [
+				{
+					count: 2
+					id: "7D000BD9CB6BEE94"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					id: "02B7B6D121226B3E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "002265F8F84B96F4"
+				item: { count: 1, id: "minecraft:nether_star" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1ED086DEA4B8DD88"]
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "5E391DCDA0E12519"
+			rewards: [
+				{
+					count: 2
+					id: "4D6A7B130DDDA92E"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "6DE42004A7E68518"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "5C80C4E78E85FFEF"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				dimension: "aether:the_aether"
+				id: "20DE9C840BCCF501"
+				type: "dimension"
+			}]
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1479FD67347D2954"]
+			icon: {
+				id: "galacticraft:hard_venus_rock"
+			}
+			id: "054A077BD97D62DA"
+			rewards: [
+				{
+					count: 6
+					id: "5CAED11360263AA0"
+					item: {
+						count: 1
+						id: "galacticraft:cheese_cracker"
+					}
+					type: "item"
+				}
+				{
+					id: "57A4F012E2F3BFDB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "7035C9F239059D87"
+				item: { count: 1, id: "galacticraft:hard_venus_rock" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.26d
+		}
+		{
+			dependencies: ["680C4B7905167DFF"]
+			icon: {
+				id: "galacticraft:mercury_crystal_shard"
+			}
+			id: "49FB04DC757B1E70"
+			rewards: [
+				{
+					count: 4
+					id: "283BA3562F6A71E3"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "664AB8970B0850C9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "021D5036A5DE5233"
+				item: { count: 1, id: "galacticraft:mercury_crystal_shard" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.26d
+		}
+		{
+			dependencies: ["04E106D099CDA038"]
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			id: "7A4E925091789691"
+			rewards: [
+				{
+					count: 6
+					id: "52AF4CBB39D49839"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "75F7CD55FFD21805"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "7FAEF1A98FC95E12"
+				item: { count: 1, id: "minecraft:echo_shard" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.26d
+		}
+		{
+			dependencies: [
+				"549685AE1D735913"
+				"3593BE7DA8FFD7C4"
+				"5E391DCDA0E12519"
+				"054A077BD97D62DA"
+				"49FB04DC757B1E70"
+				"7A4E925091789691"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "7911DB3D1EB9712D"
+			rewards: [
+				{
+					count: 8
+					id: "15B70D9335365DAE"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "1807EC0BF8723E5E"
+					table_id: 2759817679058488157L
+					type: "choice"
+				}
+				{
+					id: "2E93885C13F96745"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "04BE69FBD80DA44C"
+				type: "checkmark"
+			}]
+			x: 16.0d
+			y: -1.0d
+		}
+	]
+}

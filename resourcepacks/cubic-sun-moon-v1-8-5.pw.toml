@@ -1,0 +1,8 @@
+name = "cubic-sun-moon-v1.8.5.zip"
+filename = "cubic-sun-moon-v1.8.5.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "16c5dbbe6214e5f2d7560707afaca9c71a8107fe"
+url = "https://cdn.modrinth.com/data/g4bSYbrU/versions/zHa4qeKn/cubic-sun-moon-v1.8.5.zip"

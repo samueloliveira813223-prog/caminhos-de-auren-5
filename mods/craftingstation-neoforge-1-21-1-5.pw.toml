@@ -1,0 +1,8 @@
+name = "craftingstation-neoforge-1.21.1-5.jar"
+filename = "craftingstation-neoforge-1.21.1-5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "38a9ed684fe331c41d003cb742c228520eddb174"
+url = "https://edge.forgecdn.net/files/7272/413/craftingstation-neoforge-1.21.1-5.jar"

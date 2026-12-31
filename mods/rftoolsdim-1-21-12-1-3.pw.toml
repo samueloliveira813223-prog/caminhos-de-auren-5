@@ -1,0 +1,8 @@
+name = "rftoolsdim-1.21-12.1.3.jar"
+filename = "rftoolsdim-1.21-12.1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b10b7533233f86bfc8ab9a9be31c746a9c19c99c"
+url = "https://edge.forgecdn.net/files/10645/4/rftoolsdim-1.21-12.1.3.jar"

@@ -1,0 +1,8 @@
+name = "aurenfix-1.2.jar"
+filename = "aurenfix-1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "06d46608c31375eccbb2a048c122a00131b360bc"
+url = "https://github.com/samueloliveira813223-prog/caminhos-de-auren-5/releases/download/arquivos/aurenfix-1.2-06d46608.jar"

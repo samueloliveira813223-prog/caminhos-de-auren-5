@@ -1,0 +1,672 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap12"
+	group: "1C0F594E9FCCEEAD"
+	icon: {
+		components: {
+			"mocreatures:egg_type": 50
+		}
+		id: "mocreatures:mocegg"
+	}
+	id: "463FC4883146DA21"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["701C9F6B55E3C585"]
+			icon: {
+				components: {
+					"mocreatures:egg_type": 21
+				}
+				id: "mocreatures:mocegg"
+			}
+			id: "7612E246F25E700D"
+			rewards: [
+				{
+					id: "3F7EA832AC877ABB"
+					item: {
+						count: 1
+						id: "mocreatures:medallion"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5AD574EF1CD3A105"
+					item: {
+						count: 1
+						id: "mocreatures:ratraw"
+					}
+					type: "item"
+				}
+				{
+					id: "3DC9E6570996397A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "6F6F94470635F5D3"
+				item: { components: { "mocreatures:egg_type": 21 }, count: 1, id: "mocreatures:mocegg" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["701C9F6B55E3C585"]
+			icon: {
+				id: "minecraft:porkchop"
+			}
+			id: "76EB4BF47504B229"
+			rewards: [
+				{
+					count: 3
+					id: "1D7510B1DA7266E8"
+					item: {
+						count: 1
+						id: "mocreatures:bigcatclaw"
+					}
+					type: "item"
+				}
+				{
+					id: "3BB290D8E5882CF6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "06A04E643B531D23"
+					item: { count: 1, id: "minecraft:porkchop" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4973BD76B0B89C2D"
+					item: { count: 1, id: "mocreatures:medallion" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.77d
+		}
+		{
+			dependencies: ["76EB4BF47504B229"]
+			icon: {
+				id: "mocreatures:whip"
+			}
+			id: "0271AEF8693D52DD"
+			rewards: [
+				{
+					id: "01A99FA659D28F72"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+				{
+					id: "660DF0CCFF35A1D1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "77ED17978306CC5A"
+				item: { count: 1, id: "mocreatures:whip" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.32d
+		}
+		{
+			dependencies: ["7612E246F25E700D"]
+			icon: {
+				components: {
+					"mocreatures:egg_type": 33
+				}
+				id: "mocreatures:mocegg"
+			}
+			id: "3DD4C87714224D99"
+			rewards: [
+				{
+					id: "3B2D9FFF41691A69"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "3529CEF383513119"
+					item: {
+						count: 1
+						id: "mocreatures:reptilehide"
+					}
+					type: "item"
+				}
+				{
+					id: "76FBB3B97301E67A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "61A09C29AE1A2FDC"
+					item: { components: { "mocreatures:egg_type": 33 }, count: 1, id: "mocreatures:mocegg" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 5L
+					id: "6DD827F93AC07058"
+					item: { count: 1, id: "mocreatures:reptilehide" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 8.84d
+		}
+		{
+			dependencies: ["7612E246F25E700D"]
+			icon: {
+				id: "mocreatures:scorpstingdirt"
+			}
+			id: "1F8FA600A0E20831"
+			rewards: [
+				{
+					id: "0E5009164851EE62"
+					item: {
+						components: {
+							"mocreatures:egg_type": 41
+						}
+						count: 1
+						id: "mocreatures:mocegg"
+					}
+					type: "item"
+				}
+				{
+					id: "6AB80C7B29779BA5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "5D68DB01F3D48518"
+				item: { count: 1, id: "mocreatures:chitin" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.81d
+		}
+		{
+			dependencies: ["1F8FA600A0E20831"]
+			icon: {
+				id: "mocreatures:scorphelmetdirt"
+			}
+			id: "059A423D16077A79"
+			rewards: [
+				{
+					count: 8
+					id: "7CA7459161976A78"
+					item: {
+						count: 1
+						id: "mocreatures:chitin"
+					}
+					type: "item"
+				}
+				{
+					id: "6BC5C44BC9CB6E0E"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "48DF619C7A0D369A"
+					item: { count: 1, id: "mocreatures:scorphelmetdirt" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0A9B6CC23D0BA0FE"
+					item: { count: 1, id: "mocreatures:scorpplatedirt" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "019E6A88E03D0EEF"
+					item: { count: 1, id: "mocreatures:scorplegsdirt" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0B3A66079FDE922C"
+					item: { count: 1, id: "mocreatures:scorpbootsdirt" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.1d
+		}
+		{
+			dependencies: ["365F93BD2B85FEB4"]
+			icon: {
+				id: "mocreatures:staffportal"
+			}
+			id: "54FFED8DF15DC7B7"
+			rewards: [
+				{
+					count: 16
+					id: "65A4AA5B59B45426"
+					item: {
+						count: 1
+						id: "minecraft:quartz_block"
+					}
+					type: "item"
+				}
+				{
+					id: "0096345A6FBAAF41"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "6E376D09CB81E478"
+				item: { count: 1, id: "mocreatures:staffportal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 13.26d
+		}
+		{
+			dependencies: ["54FFED8DF15DC7B7"]
+			icon: {
+				id: "mocreatures:staffportal"
+			}
+			id: "0C4BDA8F485D33B8"
+			rewards: [
+				{
+					count: 4
+					id: "2B15FC5CCCBC0F1D"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "1D204E5FD3AFEE4F"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+				{
+					id: "187FA54B26F0DC3F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				dimension: "mocreatures:wyvern_lair"
+				id: "137F19896C6EE35F"
+				type: "dimension"
+			}]
+			x: 2.0d
+			y: 13.29d
+		}
+		{
+			dependencies: ["0C4BDA8F485D33B8"]
+			icon: {
+				components: {
+					"mocreatures:egg_type": 50
+				}
+				id: "mocreatures:mocegg"
+			}
+			id: "1AE22EAF43C3BA0F"
+			rewards: [
+				{
+					count: 16
+					id: "36F996F98DD86D26"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4096680EC1D8BE43"
+					item: {
+						count: 1
+						id: "mocreatures:ratraw"
+					}
+					type: "item"
+				}
+				{
+					id: "116422BAA31BEC17"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "0422A3A79767E14A"
+				item: { components: { "mocreatures:egg_type": 50 }, count: 1, id: "mocreatures:mocegg" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 11.61d
+		}
+		{
+			dependencies: ["1AE22EAF43C3BA0F"]
+			icon: {
+				components: {
+					"mocreatures:egg_type": 50
+				}
+				id: "mocreatures:mocegg"
+			}
+			id: "11667A904FF0ED19"
+			rewards: [
+				{
+					count: 8
+					id: "4DBC6FA928352A42"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5ED5D255337EA370"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "5CEF8A3DA33FD0F2"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "5036E4D0F7B9C016"
+					item: { count: 1, id: "mocreatures:turkeyraw" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "71C10619FA57A784"
+					item: { count: 1, id: "mocreatures:horsesaddle" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 10.61d
+		}
+		{
+			dependencies: [
+				"11667A904FF0ED19"
+				"49F57B0E453A00E8"
+			]
+			icon: {
+				id: "mocreatures:essencelight"
+			}
+			id: "102460E7386463E4"
+			rewards: [
+				{
+					id: "3D375B072FA3C80A"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "76924A90337996A5"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "3BBB89A8F8E930BF"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "27B137EA11D30605"
+				item: { count: 1, id: "mocreatures:essencelight" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 9.87d
+		}
+		{
+			dependencies: ["701C9F6B55E3C585"]
+			icon: {
+				id: "minecraft:torch"
+			}
+			id: "744125E506A38D3C"
+			rewards: [
+				{
+					count: 8
+					id: "2DF30EE9E2BF43A0"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "635724401ABD5E72"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "792C427ECB71B333"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "78ACF5B9A5589A21"
+					item: { count: 1, id: "minecraft:hay_block" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.29d
+		}
+		{
+			dependencies: ["76EB4BF47504B229"]
+			icon: {
+				id: "minecraft:porkchop"
+			}
+			id: "4A5B88C3E313356E"
+			rewards: [
+				{
+					id: "75A4E48339B4C35C"
+					item: {
+						count: 1
+						id: "mocreatures:medallion"
+					}
+					type: "item"
+				}
+				{
+					id: "5C0C26B06A16C571"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "7C87FFEA811DE02E"
+				item: { count: 1, id: "minecraft:porkchop" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 11.81d
+		}
+		{
+			dependencies: ["3DD4C87714224D99"]
+			icon: {
+				id: "mocreatures:reptilehide"
+			}
+			id: "59EAB7FCEFF1D3C7"
+			rewards: [
+				{
+					count: 12
+					id: "46BF815EC48E0209"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "433E59A4361829A1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "1A64CFB3B1E39F89"
+				item: { count: 1, id: "mocreatures:reptilehide" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.13d
+		}
+		{
+			dependencies: ["11667A904FF0ED19"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "58E8BFD16B1064B1"
+			rewards: [
+				{
+					count: 4
+					id: "01FDCA8A47F877C7"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "405E6080F458B9B6"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "72E65936F1DCE1A7"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				id: "6B500A687DCD270B"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 11.35d
+		}
+		{
+			dependencies: [
+				"0271AEF8693D52DD"
+				"102460E7386463E4"
+				"744125E506A38D3C"
+				"4A5B88C3E313356E"
+				"59EAB7FCEFF1D3C7"
+				"58E8BFD16B1064B1"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "31B4B55AE651ED07"
+			rewards: [
+				{
+					count: 8
+					id: "60E58405864D7E53"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "223DF2A03BF41FF7"
+					table_id: 1929515193582223731L
+					type: "choice"
+				}
+				{
+					id: "08A1D56E3DA3DCA5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "5E6758423D7F2DB2"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 10.61d
+		}
+	]
+}

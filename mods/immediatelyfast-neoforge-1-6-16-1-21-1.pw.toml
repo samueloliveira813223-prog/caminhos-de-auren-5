@@ -1,0 +1,8 @@
+name = "ImmediatelyFast-NeoForge-1.6.16+1.21.1.jar"
+filename = "ImmediatelyFast-NeoForge-1.6.16+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a65c7290cfee7d3fab908130b1b4a40e90c1aa29"
+url = "https://cdn.modrinth.com/data/5ZwdcRci/versions/I578nxbz/ImmediatelyFast-NeoForge-1.6.16%252B1.21.1.jar"

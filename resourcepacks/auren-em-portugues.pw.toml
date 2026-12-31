@@ -1,0 +1,8 @@
+name = "Auren em Portugues.zip"
+filename = "Auren em Portugues.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c322e4b7efcc8820b0fc35bd0760001843d02362"
+url = "https://github.com/samueloliveira813223-prog/caminhos-de-auren-5/releases/download/arquivos/Auren-em-Portugues-c322e4b7.zip"

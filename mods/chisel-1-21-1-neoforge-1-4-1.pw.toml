@@ -1,0 +1,8 @@
+name = "chisel-1.21.1-NeoForge-1.4.1.jar"
+filename = "chisel-1.21.1-NeoForge-1.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "371ea3c218b6c218a2dd2aa641c26f964c26f533"
+url = "https://edge.forgecdn.net/files/8780/15/chisel-1.21.1-NeoForge-1.4.1.jar"

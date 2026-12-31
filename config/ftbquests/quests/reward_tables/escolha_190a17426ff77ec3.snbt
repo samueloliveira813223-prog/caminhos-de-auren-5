@@ -1,0 +1,31 @@
+{
+	id: "190A17426FF77EC3"
+	loot_size: 1
+	order_index: 24
+	rewards: [
+		{
+			count: 5
+			id: "4D85F6318C075940"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+		}
+		{
+			count: 4
+			id: "580D7D3740D47A7B"
+			item: {
+				count: 1
+				id: "ic2:advanced_circuit"
+			}
+		}
+		{
+			count: 6
+			id: "23E578D38D4FF657"
+			item: {
+				count: 1
+				id: "minecraft:redstone_block"
+			}
+		}
+	]
+}

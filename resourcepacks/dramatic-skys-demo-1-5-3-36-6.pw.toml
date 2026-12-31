@@ -1,0 +1,8 @@
+name = "Dramatic Skys Demo 1.5.3.36.6.zip"
+filename = "Dramatic Skys Demo 1.5.3.36.6.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8953223ba4d04261917b2e29bdcc1841297a5efa"
+url = "https://cdn.modrinth.com/data/2YyNMled/versions/4MZQy9nc/Dramatic%20Skys%20Demo%201.5.3.36.6.zip"

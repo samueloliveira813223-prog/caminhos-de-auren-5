@@ -1,0 +1,8 @@
+name = "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar"
+filename = "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b361827eaa73bb3224f7e468204366cc89cc6428"
+url = "https://cdn.modrinth.com/data/MPCX6s5C/versions/wu7rqD9A/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar"

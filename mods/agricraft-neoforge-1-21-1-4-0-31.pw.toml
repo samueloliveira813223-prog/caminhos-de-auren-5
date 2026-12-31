@@ -1,0 +1,8 @@
+name = "AgriCraft-neoforge-1.21.1-4.0.31.jar"
+filename = "AgriCraft-neoforge-1.21.1-4.0.31.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f082b55216bfcc8e580e8f856ffd20b58bdcd7e8"
+url = "https://edge.forgecdn.net/files/10394/63/AgriCraft-neoforge-1.21.1-4.0.31.jar"

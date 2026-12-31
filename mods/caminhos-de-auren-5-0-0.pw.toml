@@ -1,0 +1,8 @@
+name = "caminhos-de-auren-5.0.0.jar"
+filename = "caminhos-de-auren-5.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d409e1bb49ef6d17750c0fc957403be1a7a77f82"
+url = "https://github.com/samueloliveira813223-prog/caminhos-de-auren-5/releases/download/arquivos/caminhos-de-auren-5.0.0-d409e1bb.jar"

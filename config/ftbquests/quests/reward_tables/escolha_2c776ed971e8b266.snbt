@@ -1,0 +1,31 @@
+{
+	id: "2C776ED971E8B266"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 4
+			id: "467F9C4EBE9D7482"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+		}
+		{
+			count: 8
+			id: "005449C1E0ED5B29"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+		}
+		{
+			count: 4
+			id: "12330761D3C2C72F"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+		}
+	]
+}

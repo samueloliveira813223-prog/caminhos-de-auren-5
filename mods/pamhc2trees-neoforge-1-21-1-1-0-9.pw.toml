@@ -1,0 +1,8 @@
+name = "pamhc2trees-NEOFORGE-1.21.1-1.0.9.jar"
+filename = "pamhc2trees-NEOFORGE-1.21.1-1.0.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "85d54e1d4d32f669d3f183945dc813360263ca91"
+url = "https://edge.forgecdn.net/files/7847/533/pamhc2trees-NEOFORGE-1.21.1-1.0.9.jar"

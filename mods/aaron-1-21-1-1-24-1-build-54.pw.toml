@@ -1,0 +1,8 @@
+name = "aaron-1.21.1-1.24.1-build.54.jar"
+filename = "aaron-1.21.1-1.24.1-build.54.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f6b056e4b7063ed8e9b637668b79e98a63dc279d"
+url = "https://cdn.modrinth.com/data/usfxOp9L/versions/N6LMneA4/aaron-1.21.1-1.24.1-build.54.jar"

@@ -1,0 +1,31 @@
+{
+	id: "3806AD00ACCE1699"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{
+			count: 5
+			id: "7CEFC62180A28D99"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+		}
+		{
+			count: 6
+			id: "4FBE5048526ADD69"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+		}
+		{
+			count: 12
+			id: "08A31E1FA696173A"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+		}
+	]
+}

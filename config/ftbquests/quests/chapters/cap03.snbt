@@ -1,0 +1,597 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap03"
+	group: "5AF32FE2E530D420"
+	icon: {
+		id: "modernfoundry:smeltery_controller"
+	}
+	id: "7323A39848914386"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6E0F7C1F5800D252"]
+			icon: {
+				id: "minecraft:iron_ore"
+			}
+			id: "6A0C1F83772F0B87"
+			rewards: [
+				{
+					count: 16
+					id: "34D3E3DBE2B01551"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "697DE1CD1B3F40FD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 12L
+				id: "414FC9D59096E357"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ores/iron)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.74d
+		}
+		{
+			dependencies: ["6A0C1F83772F0B87"]
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "562E28B7AC8CC02E"
+			rewards: [
+				{
+					count: 12
+					id: "7318537A5F46F0D4"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "470376F586A38A57"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "3ADF22E1BC679F8C"
+				item: { count: 1, id: "minecraft:iron_pickaxe" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.74d
+		}
+		{
+			dependencies: ["562E28B7AC8CC02E"]
+			icon: {
+				id: "minecraft:iron_chestplate"
+			}
+			id: "4F53617E6A0A9F86"
+			rewards: [
+				{
+					count: 4
+					id: "3A34E56D96D0C14D"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "163648B164CC966B"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "61EBA7F555E442A5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "31819103BE58A066"
+				item: { count: 1, id: "minecraft:iron_chestplate" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.74d
+		}
+		{
+			dependencies: ["4F53617E6A0A9F86"]
+			icon: {
+				id: "minecraft:iron_helmet"
+			}
+			id: "5FD79B8D7929D7D3"
+			rewards: [
+				{
+					count: 12
+					id: "36BA78E4CCF07886"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "72D1F44F0A0159EE"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "14B9B0BB45E67E06"
+					item: { count: 1, id: "minecraft:iron_helmet" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3760F7885303F9ED"
+					item: { count: 1, id: "minecraft:iron_leggings" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "325B35CBB2DAD9B1"
+					item: { count: 1, id: "minecraft:iron_boots" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F53617E6A0A9F86"]
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "43CE07AF5D0B459D"
+			rewards: [
+				{
+					count: 12
+					id: "3230B5EE0C9DE05B"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "2EB572DFB28659FD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "6713B92F01917094"
+				item: { count: 1, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["43CE07AF5D0B459D"]
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "11F92C3B7C2980C0"
+			rewards: [
+				{
+					count: 2
+					id: "4A54BF4931B1504F"
+					item: {
+						count: 1
+						id: "minecraft:piston"
+					}
+					type: "item"
+				}
+				{
+					id: "067A4F86444CE2C2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 24L
+				id: "5FF035366246D776"
+				item: { count: 1, id: "minecraft:redstone" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["11F92C3B7C2980C0"]
+			icon: {
+				id: "modernfoundry:pattern"
+			}
+			id: "706FF5D92D3ECA55"
+			rewards: [
+				{
+					count: 4
+					id: "47C11F9FC0894E68"
+					item: {
+						count: 1
+						id: "modernfoundry:pattern"
+					}
+					type: "item"
+				}
+				{
+					id: "3B0149CA8BE24EC9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "4B0144BD4E1159C3"
+				item: { count: 1, id: "modernfoundry:pattern" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["706FF5D92D3ECA55"]
+			icon: {
+				id: "modernfoundry:modifier_worktable"
+			}
+			id: "1552D0BE6060519C"
+			rewards: [
+				{
+					count: 8
+					id: "5CC0ED606048115A"
+					item: {
+						count: 1
+						id: "minecraft:flint"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0CD516A11C27055C"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+				{
+					id: "67584B09EA571459"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "426D5455DB30DE0F"
+					item: { count: 1, id: "modernfoundry:modifier_worktable" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0E566EFDF8689CA6"
+					item: { count: 1, id: "modernfoundry:part_builder" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "30B50BA2724CECAE"
+					item: { count: 1, id: "modernfoundry:tinker_station" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["1552D0BE6060519C"]
+			icon: {
+				id: "modernfoundry:grout"
+			}
+			id: "521B08BB844C0BC0"
+			rewards: [
+				{
+					count: 16
+					id: "35264C519E044CD3"
+					item: {
+						count: 1
+						id: "minecraft:clay"
+					}
+					type: "item"
+				}
+				{
+					id: "7A17769CE7E847F0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 24L
+				id: "3AA0EBE672C6BA9E"
+				item: { count: 1, id: "modernfoundry:grout" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["521B08BB844C0BC0"]
+			icon: {
+				id: "modernfoundry:seared_bricks"
+			}
+			id: "3AD8477BB622A487"
+			rewards: [
+				{
+					count: 16
+					id: "2DDE14B0A721B6E1"
+					item: {
+						count: 1
+						id: "minecraft:sand"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "584CEAFA9B15352F"
+					item: {
+						count: 1
+						id: "minecraft:gravel"
+					}
+					type: "item"
+				}
+				{
+					id: "69E0644C50ECEA66"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 9L
+				id: "4FD656A41427C035"
+				item: { count: 1, id: "modernfoundry:seared_bricks" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3AD8477BB622A487"]
+			icon: {
+				id: "modernfoundry:seared_fuel_tank"
+			}
+			id: "1531A3F11D9D0B76"
+			rewards: [
+				{
+					count: 2
+					id: "5A3C616A23E9CF28"
+					item: {
+						count: 1
+						id: "minecraft:bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "1CD8350A9CF2A046"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "621D0803112A66EC"
+					item: { count: 1, id: "modernfoundry:seared_fuel_tank" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "461BE110799124D8"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1531A3F11D9D0B76"]
+			icon: {
+				id: "modernfoundry:smeltery_controller"
+			}
+			id: "2C20406FC4355FCF"
+			rewards: [
+				{
+					count: 8
+					id: "723E35B513023606"
+					item: {
+						count: 1
+						id: "modernfoundry:seared_bricks"
+					}
+					type: "item"
+				}
+				{
+					id: "66CFE1DAB4DADFEC"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "2D5B3AB56FC327E1"
+					item: { count: 1, id: "modernfoundry:smeltery_controller" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "48AD0D4F584B3817"
+					item: { count: 1, id: "modernfoundry:seared_drain" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2C20406FC4355FCF"]
+			icon: {
+				id: "modernfoundry:seared_table"
+			}
+			id: "347DED29E8F6F211"
+			rewards: [
+				{
+					count: 4
+					id: "6942D761FF75A996"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1A17AB60E9E7EDF4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "4B961F13602F17C8"
+					item: { count: 1, id: "modernfoundry:seared_table" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "69B733D188E578A4"
+					item: { count: 1, id: "modernfoundry:seared_basin" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "6E884D936ADBA8CF"
+					item: { count: 1, id: "modernfoundry:seared_faucet" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["347DED29E8F6F211"]
+			icon: {
+				id: "modernfoundry:seared_table"
+			}
+			id: "7CD481A7776A8C91"
+			rewards: [
+				{
+					count: 12
+					id: "38D13CC46286D214"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3BF86E7285DC7BA7"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "755072571157E06D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				id: "148481BB7B69BC00"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7CD481A7776A8C91"]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "45CC08474AD9D4A7"
+			rewards: [
+				{
+					count: 8
+					id: "60B06907DFD1E2D3"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "2BB4B2586AE8551C"
+					table_id: 1639652334419458705L
+					type: "choice"
+				}
+				{
+					id: "0AD9066B4B228102"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "459FF3ABD3552C15"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+	]
+}

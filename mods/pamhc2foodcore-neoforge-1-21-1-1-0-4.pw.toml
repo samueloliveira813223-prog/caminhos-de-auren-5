@@ -1,0 +1,8 @@
+name = "pamhc2foodcore-NEOFORGE-1.21.1-1.0.4.jar"
+filename = "pamhc2foodcore-NEOFORGE-1.21.1-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dc2b5671914879d4731034668028f4d8cbcd775c"
+url = "https://edge.forgecdn.net/files/6919/485/pamhc2foodcore-NEOFORGE-1.21.1-1.0.4.jar"

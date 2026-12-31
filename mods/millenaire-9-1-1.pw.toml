@@ -1,0 +1,8 @@
+name = "millenaire-9.1.1.jar"
+filename = "millenaire-9.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2de1e71289bd35a8397dff019a5363a8721b3e6e"
+url = "https://edge.forgecdn.net/files/9632/242/millenaire-9.1.1.jar"

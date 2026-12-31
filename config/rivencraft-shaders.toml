@@ -1,0 +1,7 @@
+[celestial_shadows]
+	#Number of authored sun shadows in Rivencraft Noble; default: 1.
+	#Supports 0 (off) through 3. Extra maps increase GPU and CPU cost.
+	#A sun keeps its slot until it sets, then another eligible sun takes over.
+	# Default: 1
+	# Range: 0 ~ 3
+	count = 1

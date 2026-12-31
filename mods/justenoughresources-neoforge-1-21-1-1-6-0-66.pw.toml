@@ -1,0 +1,8 @@
+name = "JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar"
+filename = "JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a4a0014003c87eeed0e812088a9ecde76140b155"
+url = "https://edge.forgecdn.net/files/9452/611/JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar"

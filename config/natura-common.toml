@@ -1,0 +1,331 @@
+#Os 41 interruptores da secao ENABLE-DISABLE do natura.cfg.
+[enable_disable]
+	#Drop barley seeds from grass
+	drop_barley = true
+	#Drop cotton seeds from grass
+	drop_cotton = true
+	#Enable Clouds
+	#Interruptor mestre das nuvens. Vem desligado no original: com ele em false
+	#nenhuma nuvem gera, mesmo com os quatro generate_*_clouds ligados.
+	enable_cloud_blocks = false
+	#Enable wheat to flour recipe
+	#No original o padrao vira false quando o ChocoCraft esta instalado, para as
+	#duas receitas de farinha nao colidirem. Sem ele o padrao e true.
+	enable_wheat_recipe = true
+	#Generate Redwood Trees
+	#Desligado no original: a arvore tem 80 a 139 blocos de altura e remodela o
+	#terreno. A muda continua funcionando com o config assim.
+	generate_redwood = false
+	#Generate Maple Trees
+	generate_maple = true
+	#Generate Silverbell Trees
+	generate_silverbell = true
+	#Generate Amaranth Trees
+	generate_amaranth = true
+	#Generate Tigerwood Trees
+	generate_tiger = true
+	#Generate Willow Trees
+	generate_willow = true
+	#Generate Small Eucalyptus Trees
+	generate_eucalyptus = true
+	#Generate Hopseed Trees
+	generate_hopseed = true
+	#Generate Sakura Trees
+	generate_sakura = true
+	#Generate Bloodwood Trees
+	generate_bloodwood = true
+	#Generate Darkwood Trees
+	generate_darkwood = true
+	#Generate Fusewood Trees
+	generate_fusewood = true
+	#Generate Ghostwood Trees
+	generate_ghostwood = true
+	#Generate Raspberry Bushes
+	generate_raspberries = true
+	#Generate Blueberry Bushes
+	generate_blueberries = true
+	#Generate Blackberry Bushes
+	generate_blackberries = true
+	#Generate Maloberry Bushes
+	generate_maloberries = true
+	#Generate Blightberry Bushes
+	generate_blightberries = true
+	#Generate Duskberry Bushes
+	generate_duskberries = true
+	#Generate Skyberry Bushes
+	generate_skyberries = true
+	#Generate Stingberry Bushes
+	generate_stingberries = true
+	#Generate Overworld Clouds
+	generate_overworld_clouds = true
+	#Generate Sulfur Clouds
+	generate_sulfur_clouds = true
+	#Generate Ash Clouds
+	generate_ash_clouds = true
+	#Generate Dark Clouds
+	generate_dark_clouds = true
+	#Generate Saguaro Cactus
+	generate_saguaro = true
+	#Generate Thornvines
+	generate_thornvines = true
+	#Generate Barley Crops
+	generate_barley = true
+	#Generate Cotton Crops
+	generate_cotton = true
+	#Generate Bluebell Flowers
+	generate_bluebells = true
+	#Generate Green Glowshroom
+	generate_green_glowshroom = true
+	#Generate Purple Glowshroom
+	generate_purple_glowshroom = true
+	#Generate Blue Glowshroom
+	generate_blue_glowshroom = true
+	#Generate Glowshroom Trees
+	generate_glowshroom_tree = true
+	#Generate Tained Soil (o typo e do original)
+	generate_tainted_soil = true
+	#Generate Heat Sand
+	generate_heat_sand = true
+	#Obelisks let players respawn in the Nether
+	#No 1.12 esta opcao existia e nenhum codigo a lia. Aqui ela funciona: com
+	#false o obelisco so aceita respawn fora do nether.
+	can_respawn_in_nether = true
+
+#As 58 opcoes da secao Worldgen, menos Sea level e Flat Sea level.
+[worldgen]
+	#Raridade e 1 em N por chunk. Amaranth com 1 significa uma tentativa
+	#por chunk de selva -- e a arvore mais comum do mod.
+	#Amaranth Tree Spawn Rarity
+	# Default: 1
+	# Range: > 0
+	amaranth_rarity = 1
+	#Maple Tree Spawn Rarity
+	# Default: 10
+	# Range: > 0
+	maple_rarity = 10
+	#Silverbell Tree Spawn Rarity
+	# Default: 70
+	# Range: > 0
+	silverbell_rarity = 70
+	#Tigerwood Tree Spawn Rarity
+	# Default: 30
+	# Range: > 0
+	tiger_rarity = 30
+	#Willow Tree Spawn Rarity
+	# Default: 10
+	# Range: > 0
+	willow_rarity = 10
+	#Redwood Tree Spawn Rarity
+	# Default: 150
+	# Range: > 0
+	redwood_spawn_rarity = 150
+	#Bloodwood Tree Spawn Rarity
+	# Default: 14
+	# Range: > 0
+	bloodwood_spawn_rarity = 14
+	#Darkwood Tree Spawn Rarity
+	# Default: 10
+	# Range: > 0
+	darkwood_spawn_rarity = 10
+	#Fusewood Tree Spawn Rarity
+	# Default: 50
+	# Range: > 0
+	fusewood_spawn_rarity = 50
+	#Ghostwood Tree Spawn Rarity
+	# Default: 10
+	# Range: > 0
+	ghostwood_spawn_rarity = 10
+	#Saguaro Cactus Spawn Rarity
+	# Default: 5
+	# Range: > 0
+	saguaro_spawn_rarity = 5
+	#Thornvines Spawn Rarity
+	# Default: 40
+	# Range: > 0
+	thorn_spawn_rarity = 40
+	#Alcance e a altura maxima acima do nivel do mar em que a planta nasce.
+	#Eucalyptus Tree Spawn Rarity
+	# Default: 25
+	# Range: > 0
+	eucalyptus_spawn_rarity = 25
+	#Eucalyptus Tree Spawn Range
+	# Default: 32
+	# Range: > 0
+	eucalyptus_spawn_range = 32
+	#Hopseed Tree Spawn Rarity
+	# Default: 10
+	# Range: > 0
+	hopseed_spawn_rarity = 10
+	#Hopseed Tree Spawn Range
+	# Default: 20
+	# Range: > 0
+	hopseed_spawn_range = 20
+	#Sakura Tree Spawn Rarity
+	# Default: 10
+	# Range: > 0
+	sakura_spawn_rarity = 10
+	#Sakura Tree Spawn Range
+	# Default: 32
+	# Range: > 0
+	sakura_spawn_range = 32
+	#Raspberry Spawn Rarity
+	# Default: 30
+	# Range: > 0
+	raspberry_spawn_rarity = 30
+	#Raspberry Spawn Range
+	# Default: 64
+	# Range: > 0
+	raspberry_spawn_range = 64
+	#Blueberry Spawn Rarity
+	# Default: 34
+	# Range: > 0
+	blueberry_spawn_rarity = 34
+	#Blueberry Spawn Range
+	# Default: 64
+	# Range: > 0
+	blueberry_spawn_range = 64
+	#Blackberry Spawn Rarity
+	# Default: 48
+	# Range: > 0
+	blackberry_spawn_rarity = 48
+	#Blackberry Spawn Range
+	# Default: 64
+	# Range: > 0
+	blackberry_spawn_range = 64
+	#Maloberry Spawn Rarity
+	# Default: 40
+	# Range: > 0
+	maloberry_spawn_rarity = 40
+	#Maloberry Spawn Range
+	# Default: 64
+	# Range: > 0
+	maloberry_spawn_range = 64
+	#Os quatro do nether usam o alcance como altura absoluta: y = 16 + rand(range).
+	#Blightberry Spawn Rarity
+	# Default: 18
+	# Range: > 0
+	blightberry_spawn_rarity = 18
+	#Blightberry Spawn Range
+	# Default: 100
+	# Range: > 0
+	blightberry_spawn_range = 100
+	#Duskberry Spawn Rarity
+	# Default: 18
+	# Range: > 0
+	duskberry_spawn_rarity = 18
+	#Duskberry Spawn Range
+	# Default: 100
+	# Range: > 0
+	duskberry_spawn_range = 100
+	#Skyberry Spawn Rarity
+	# Default: 18
+	# Range: > 0
+	skyberry_spawn_rarity = 18
+	#Skyberry Spawn Range
+	# Default: 100
+	# Range: > 0
+	skyberry_spawn_range = 100
+	#Stingberry Spawn Rarity
+	# Default: 18
+	# Range: > 0
+	stingberry_spawn_rarity = 18
+	#Stingberry Spawn Range
+	# Default: 100
+	# Range: > 0
+	stingberry_spawn_range = 100
+	#Cloud Spawn Rarity
+	# Default: 10
+	# Range: > 0
+	cloud_spawn_rarity = 10
+	#Cloud Spawn Height
+	# Default: 192
+	# Range: > 0
+	cloud_spawn_height = 192
+	#Cloud Spawn Range
+	# Default: 48
+	# Range: > 0
+	cloud_spawn_range = 48
+	#Dark Cloud Spawn Density
+	#Apesar do nome, nao e raridade: e quantas nuvens escuras o gerador tenta
+	#empilhar na mesma coluna do End.
+	# Default: 10
+	# Range: > 0
+	dark_cloud_spawn_density = 10
+	#Dark Cloud Spawn Height
+	# Default: 64
+	# Range: > 0
+	dark_cloud_spawn_height = 64
+	#Dark Cloud Spawn Range
+	# Default: 256
+	# Range: > 0
+	dark_cloud_spawn_range = 256
+	#Sulfur Cloud Spawn Rarity
+	# Default: 8
+	# Range: > 0
+	sulfur_spawn_rarity = 8
+	#Sulfur Cloud Spawn Height
+	# Default: 40
+	# Range: > 0
+	sulfur_spawn_height = 40
+	#Sulfur Cloud Spawn Range
+	# Default: 78
+	# Range: > 0
+	sulfur_spawn_range = 78
+	#Ash Cloud Spawn Rarity
+	# Default: 8
+	# Range: > 0
+	ash_spawn_rarity = 8
+	#Ash Cloud Spawn Height
+	# Default: 40
+	# Range: > 0
+	ash_spawn_height = 40
+	#Ash Cloud Spawn Range
+	# Default: 78
+	# Range: > 0
+	ash_spawn_range = 78
+	#Tainted Soil Cluster Count
+	# Default: 4
+	# Range: > 0
+	tainted_soil_cluster_count = 4
+	#Tainted Soil Cluster Size
+	# Default: 33
+	# Range: > 0
+	tainted_soil_cluster_size = 33
+	#Heat Sand Cluster Count
+	# Default: 4
+	# Range: > 0
+	heat_sand_cluster_count = 4
+	#Heat Sand Cluster Size
+	# Default: 33
+	# Range: > 0
+	heat_sand_cluster_size = 33
+	#As oito blacklists eram id numerico de dimensao; agora sao id de recurso,
+	#por exemplo ["minecraft:the_end"].
+	#Overworld World Generation Dimension Blacklist
+	overworld_worldgen_blacklist = []
+	#Nether World Generation Dimension Blacklist
+	nether_worldgen_blacklist = []
+	#dimension blacklist(clouds)
+	cloud_blacklist = []
+	#dimension blacklist(dark clouds)
+	dark_cloud_blacklist = []
+	#dimension blacklist(ash clouds)
+	ash_blacklist = []
+	#dimension blacklist(sulfur clouds)
+	sulfur_cloud_blacklist = []
+
+[entities]
+	#Enable Heatscar Spiders
+	#Desligado no original. Com true a aranha entra no spawn natural do nether.
+	enable_heatscar_spider = false
+
+[mob_changes]
+	#Quantos filhotes a Heatscar Spider adulta larga ao morrer.
+	#Minimum Baby Heatscar Spiders on Spider Death
+	# Default: 2
+	# Range: > 0
+	baby_heatscar_minimum = 2
+	#Maximum Baby Heatscar Spiders on Spider Death
+	# Default: 4
+	# Range: > 0
+	baby_heatscar_maximum = 4

@@ -1,0 +1,8 @@
+name = "ModernFoundry-1.21.1-4.1.6-NeoForge.jar"
+filename = "ModernFoundry-1.21.1-4.1.6-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "df82705f50b24e88816e57a8f9b654de2b0f9f17"
+url = "https://cdn.modrinth.com/data/BYjCALKP/versions/AQNC3CFB/ModernFoundry-1.21.1-4.1.6-NeoForge.jar"

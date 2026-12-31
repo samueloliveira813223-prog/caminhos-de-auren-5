@@ -1,0 +1,8 @@
+name = "AdvancedPeripherals-1.21.1-0.8.3a.jar"
+filename = "AdvancedPeripherals-1.21.1-0.8.3a.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "79949ab6207abce0d60dfd8c5974b371e2b37876"
+url = "https://cdn.modrinth.com/data/SOw6jD6x/versions/u93lRsR3/AdvancedPeripherals-1.21.1-0.8.3a.jar"

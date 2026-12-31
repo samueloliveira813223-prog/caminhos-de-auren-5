@@ -1,0 +1,8 @@
+name = "stevescarts-1.21-1.2.18-neoforge.jar"
+filename = "stevescarts-1.21-1.2.18-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c613e2a17f012fd735ca72e8c726c5b9f108fb09"
+url = "https://edge.forgecdn.net/files/7368/915/stevescarts-1.21-1.2.18-neoforge.jar"

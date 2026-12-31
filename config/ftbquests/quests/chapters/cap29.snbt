@@ -1,0 +1,450 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap29"
+	group: "66B9AD4B111A8ADF"
+	icon: {
+		id: "galacticraft:asteroid_rock"
+	}
+	id: "26E010C5E7849CA3"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["54CB254C4046FDE3"]
+			icon: {
+				id: "galacticraft:tier_3_rocket_body"
+			}
+			id: "6B69BC16C614E586"
+			rewards: [
+				{
+					count: 2
+					id: "3F29E32F92542560"
+					item: {
+						count: 1
+						id: "galacticraft:fluid_canister"
+					}
+					type: "item"
+				}
+				{
+					id: "4B9DE8D2FC639FAC"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "50C1146893013EA4"
+				item: { count: 1, id: "galacticraft:tier_3_rocket_body" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.74d
+		}
+		{
+			dependencies: ["54CB254C4046FDE3"]
+			icon: {
+				id: "galacticraft:thermal_padding_helmet"
+			}
+			id: "42720860E2A22AEF"
+			rewards: [
+				{
+					count: 4
+					id: "06A688A2A136B688"
+					item: {
+						count: 1
+						id: "galacticraft:thermal_cloth"
+					}
+					type: "item"
+				}
+				{
+					id: "70608552B5FCDA7C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "0FB7C4AD2A035CA4"
+					item: { count: 1, id: "galacticraft:thermal_padding_helmet" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "44E8EE644BB5EA8A"
+					item: { count: 1, id: "galacticraft:thermal_padding_chestpiece" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2D53E1DA0F4D0786"
+					item: { count: 1, id: "galacticraft:thermal_padding_leggings" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5CF9CC5E2A905E3C"
+					item: { count: 1, id: "galacticraft:thermal_padding_boots" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.74d
+		}
+		{
+			dependencies: [
+				"6B69BC16C614E586"
+				"42720860E2A22AEF"
+			]
+			icon: {
+				id: "galacticraft:asteroid_rock"
+			}
+			id: "4448988CC60D08B2"
+			rewards: [
+				{
+					count: 2
+					id: "5E883B591CF1D4DF"
+					item: {
+						count: 1
+						id: "minecraft:redstone_lamp"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "59F34C2543013395"
+					item: {
+						count: 1
+						id: "galacticraft:glowstone_torch"
+					}
+					type: "item"
+				}
+				{
+					id: "05D728A166F270C5"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				dimension: "galacticraft:asteroid"
+				id: "3CEBA5CC01E37226"
+				type: "dimension"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4448988CC60D08B2"]
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "1E29FB66417802B8"
+			rewards: [
+				{
+					count: 32
+					id: "3817E7387C22A270"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+				{
+					id: "03034CB1FA0AD26C"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "3A38EB0169A50F30"
+				item: { count: 1, id: "minecraft:lead" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.48d
+		}
+		{
+			dependencies: ["4448988CC60D08B2"]
+			icon: {
+				id: "galacticraft:raw_titanium"
+			}
+			id: "49B802F81166FA84"
+			rewards: [
+				{
+					count: 4
+					id: "5EB4F72A02C7CEA5"
+					item: {
+						count: 1
+						id: "galacticraft:titanium_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "4DF808B9508B3971"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "08CFFDF475BB3E11"
+					item: { count: 1, id: "galacticraft:raw_titanium" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "1306FAF75BBEC17C"
+					item: { count: 1, id: "galacticraft:titanium_ingot" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49B802F81166FA84"]
+			icon: {
+				id: "galacticraft:astro_miner_base"
+			}
+			id: "5B242751CCA73A01"
+			rewards: [
+				{
+					count: 4
+					id: "05796E48F632FD1E"
+					item: {
+						count: 1
+						id: "galacticraft:compressed_titanium"
+					}
+					type: "item"
+				}
+				{
+					id: "461BB8C655F79AE2"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "747ADBE762735DDD"
+				item: { count: 1, id: "galacticraft:astro_miner_base" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.48d
+		}
+		{
+			dependencies: ["49B802F81166FA84"]
+			icon: {
+				id: "galacticraft:short_range_telepad"
+			}
+			id: "22F87E6A3A308B9D"
+			rewards: [
+				{
+					count: 8
+					id: "5B24F0AA3FB4468B"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "60B8DCE6EB751928"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "4CEC99CD5EAE8C4D"
+				item: { count: 1, id: "galacticraft:short_range_telepad" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B242751CCA73A01"]
+			icon: {
+				id: "galacticraft:beam_core"
+			}
+			id: "30C6BBDFD1DCB7F2"
+			rewards: [
+				{
+					id: "37CA58924A42F3DF"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					id: "16A9C071C181AD0F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "6A9EFAC6D963A20A"
+				item: { count: 1, id: "galacticraft:beam_core" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.48d
+		}
+		{
+			dependencies: ["4448988CC60D08B2"]
+			icon: {
+				id: "galacticraft:asteroid_rock"
+			}
+			id: "18F6AEC36D6B8A77"
+			rewards: [
+				{
+					count: 16
+					id: "29AC419ED41AD508"
+					item: {
+						count: 1
+						id: "galacticraft:glowstone_torch"
+					}
+					type: "item"
+				}
+				{
+					id: "26519F0B7C0B03E0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "21BF7907C3186508"
+				item: { count: 1, id: "galacticraft:asteroid_rock" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["49B802F81166FA84"]
+			icon: {
+				id: "galacticraft:compressed_titanium"
+			}
+			id: "46D6B8423FB78088"
+			rewards: [
+				{
+					count: 4
+					id: "55413FF4C65A289F"
+					item: {
+						count: 1
+						id: "galacticraft:titanium_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1D0114A71100073D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "20561A4E8E1FB6E0"
+				item: { count: 1, id: "galacticraft:compressed_titanium" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["46D6B8423FB78088"]
+			icon: {
+				id: "galacticraft:heavy_rocket_fin"
+			}
+			id: "04925EF36DEF215A"
+			rewards: [
+				{
+					count: 2
+					id: "11455042B77154CD"
+					item: {
+						count: 1
+						id: "galacticraft:compressed_titanium"
+					}
+					type: "item"
+				}
+				{
+					id: "21C3302A5DA7121C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "527B763E01BD1235"
+				item: { count: 1, id: "galacticraft:heavy_rocket_fin" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.48d
+		}
+		{
+			dependencies: [
+				"18F6AEC36D6B8A77"
+				"04925EF36DEF215A"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "320B6B6B5B87F27F"
+			rewards: [
+				{
+					count: 8
+					id: "74AA7863B5FA8ED2"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "25596BCEDB454E42"
+					table_id: 8584341245566404910L
+					type: "choice"
+				}
+				{
+					id: "07FD01414DA1C0F0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "6AE58A27C7FE8092"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 1.48d
+		}
+	]
+}

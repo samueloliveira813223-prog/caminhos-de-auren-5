@@ -1,0 +1,517 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap13"
+	group: "1C0F594E9FCCEEAD"
+	icon: {
+		id: "doggytalents:training_treat"
+	}
+	id: "3613505DE471E618"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "5AD3AA7B81C61984"
+			rewards: [
+				{
+					count: 16
+					id: "1585D0C87BD971AD"
+					item: {
+						count: 1
+						id: "minecraft:bone"
+					}
+					type: "item"
+				}
+				{
+					id: "25680058F0E28A23"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "20E782F80F74A4DB"
+					item: { count: 1, id: "minecraft:bone" }
+					type: "item"
+				}
+				{
+					id: "6E79E201E56E2BE2"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -10.45d
+		}
+		{
+			dependencies: ["5AD3AA7B81C61984"]
+			icon: {
+				id: "doggytalents:training_treat"
+			}
+			id: "6C485752EBF19A90"
+			rewards: [
+				{
+					count: 4
+					id: "52F00BD7C60A2680"
+					item: {
+						count: 1
+						id: "doggytalents:training_treat"
+					}
+					type: "item"
+				}
+				{
+					id: "004D3FC98202C891"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "6FFDE0C240587CE5"
+				item: { count: 1, id: "doggytalents:training_treat" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -9.9d
+		}
+		{
+			dependencies: ["6C485752EBF19A90"]
+			icon: {
+				id: "doggytalents:dog_bed"
+			}
+			id: "01F7FEA7AA89411C"
+			rewards: [
+				{
+					count: 16
+					id: "2E5BEC6BCC7C8906"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "11E20EE105D8B77A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "1B07CFF78CF88BBF"
+					item: { count: 1, id: "doggytalents:dog_bed" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1D265301123CA036"
+					item: { count: 1, id: "doggytalents:food_bowl" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -10.55d
+		}
+		{
+			dependencies: ["6C485752EBF19A90"]
+			icon: {
+				id: "doggytalents:wool_collar"
+			}
+			id: "5547CDA2FFDD0F0A"
+			rewards: [
+				{
+					id: "1B35ECD468888F45"
+					item: {
+						count: 1
+						id: "doggytalents:sunglasses"
+					}
+					type: "item"
+				}
+				{
+					id: "379761A6691F45DA"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "21037CE617D9535F"
+					item: { count: 1, id: "doggytalents:wool_collar" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "52128CEA419F0D9F"
+					item: { count: 1, id: "doggytalents:dog_bath" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -12.39d
+		}
+		{
+			dependencies: ["6C485752EBF19A90"]
+			icon: {
+				id: "doggytalents:whistle"
+			}
+			id: "103D8D717FC26E2A"
+			rewards: [
+				{
+					count: 8
+					id: "04001EB03818CCA7"
+					item: {
+						count: 1
+						id: "doggytalents:throw_bone"
+					}
+					type: "item"
+				}
+				{
+					id: "2C98308BBD5FB012"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "47DC080E8D55A703"
+					item: { count: 1, id: "doggytalents:whistle" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3EE7F4CFB782C5E6"
+					item: { count: 1, id: "doggytalents:throw_bone" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -7.58d
+		}
+		{
+			dependencies: ["01F7FEA7AA89411C"]
+			icon: {
+				id: "doggytalents:super_treat"
+			}
+			id: "1F122432E3EC162C"
+			rewards: [
+				{
+					count: 5
+					id: "6EBD65F48581E326"
+					item: {
+						count: 1
+						id: "doggytalents:super_treat"
+					}
+					type: "item"
+				}
+				{
+					id: "0342608531A19749"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 5L
+				id: "07F045C231A75724"
+				item: { count: 1, id: "doggytalents:super_treat" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -11.13d
+		}
+		{
+			dependencies: ["1F122432E3EC162C"]
+			icon: {
+				id: "doggytalents:master_treat"
+			}
+			id: "58C55E69CEB5EBA6"
+			rewards: [
+				{
+					count: 3
+					id: "2BC41A04BC0A9E1F"
+					item: {
+						count: 1
+						id: "doggytalents:master_treat"
+					}
+					type: "item"
+				}
+				{
+					id: "50AEB6F51DFEDDC1"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				count: 5L
+				id: "3E69B58CCDFE38B0"
+				item: { count: 1, id: "doggytalents:master_treat" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -9.55d
+		}
+		{
+			dependencies: ["58C55E69CEB5EBA6"]
+			icon: {
+				id: "doggytalents:kami_treat"
+			}
+			id: "0C9B26A6DF340875"
+			rewards: [
+				{
+					count: 8
+					id: "39E9F598E38E9433"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3AC46D493FF5E5B3"
+					item: {
+						count: 1
+						id: "doggytalents:breeding_bone"
+					}
+					type: "item"
+				}
+				{
+					id: "4AE4B2114D7D5FE8"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "0BC5623483864D99"
+				item: { count: 1, id: "doggytalents:kami_treat" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -9.55d
+		}
+		{
+			dependencies: ["103D8D717FC26E2A"]
+			icon: {
+				id: "doggytalents:radio_collar"
+			}
+			id: "2A60EC4B10679FA0"
+			rewards: [
+				{
+					count: 16
+					id: "5A6395A65884E937"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "5CE77265D68CF35D"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "2E9377C5380C3B07"
+					item: { count: 1, id: "doggytalents:radio_collar" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "00FDC7CA85122BFA"
+					item: { count: 1, id: "doggytalents:canine_tracker" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -6.68d
+		}
+		{
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "3D8787CEE37A737A"
+			rewards: [
+				{
+					count: 4
+					id: "53771E10E4D9F23E"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "6E7BFB6CE5B03D9B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "5D1339356F56B37A"
+				item: { count: 1, id: "minecraft:bone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -8.97d
+		}
+		{
+			dependencies: ["6C485752EBF19A90"]
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "68C9BFEFB49ADA2D"
+			rewards: [
+				{
+					count: 2
+					id: "4DC2F0A0F31C2A2D"
+					item: {
+						count: 1
+						id: "doggytalents:training_treat"
+					}
+					type: "item"
+				}
+				{
+					id: "39BD62984096ADD1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				id: "16E3F0E1E734AD70"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -9.06d
+		}
+		{
+			dependencies: ["01F7FEA7AA89411C"]
+			icon: {
+				id: "doggytalents:dog_bath"
+			}
+			id: "74C06D71252640B3"
+			rewards: [
+				{
+					count: 8
+					id: "6C853DC38D8C3FC5"
+					item: {
+						count: 1
+						id: "minecraft:bone"
+					}
+					type: "item"
+				}
+				{
+					id: "29C982B0C5F7A884"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "2CE941D3823CDC6D"
+				item: { count: 1, id: "doggytalents:dog_bath" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -9.65d
+		}
+		{
+			dependencies: ["103D8D717FC26E2A"]
+			icon: {
+				id: "doggytalents:throw_bone"
+			}
+			id: "050BD8C18F8E9D35"
+			rewards: [
+				{
+					id: "3CA8093F1F4CE441"
+					item: {
+						count: 1
+						id: "doggytalents:super_treat"
+					}
+					type: "item"
+				}
+				{
+					id: "4346DCDB37D2854E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "25DFCFBB1272FEE2"
+				item: { count: 1, id: "doggytalents:throw_bone" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -8.16d
+		}
+		{
+			dependencies: [
+				"0C9B26A6DF340875"
+				"3D8787CEE37A737A"
+				"68C9BFEFB49ADA2D"
+				"74C06D71252640B3"
+				"050BD8C18F8E9D35"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "60FAC41C4C6DA70F"
+			rewards: [
+				{
+					count: 8
+					id: "6D8961E175370277"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "342B010FD1EF9CFA"
+					table_id: 7997055382869439465L
+					type: "choice"
+				}
+				{
+					id: "5D114EAF497F6FC4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "1214B3CBA9B5FAE0"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: -9.55d
+		}
+	]
+}

@@ -1,0 +1,6 @@
+[book_preview]
+	#Selects the renderer used by Linking and Descriptive Book destination panels.
+	#AUTO prefers Immersive Portals, then Create/Ponder, then LEGACY.
+	#Requesting an unavailable optional renderer falls back to LEGACY.
+	#Allowed Values: AUTO, IMMERSIVE_PORTALS, PONDER, LEGACY
+	mode = "AUTO"

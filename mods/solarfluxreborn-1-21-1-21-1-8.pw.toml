@@ -1,0 +1,8 @@
+name = "SolarFluxReborn-1.21.1-21.1.8.jar"
+filename = "SolarFluxReborn-1.21.1-21.1.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0326e609d6e8319ac48165cc9bdc708e6b0fac4c"
+url = "https://cdn.modrinth.com/data/4QG5lev4/versions/8aToYlt2/SolarFluxReborn-1.21.1-21.1.8.jar"

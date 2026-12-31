@@ -1,0 +1,8 @@
+name = "Galacticraft-Nova-neoforge-5.4.30-8e6a079d.jar"
+filename = "Galacticraft-Nova-neoforge-5.4.30-8e6a079d.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b41bbd0b5eb91ebb76ce5dcf3f7ba68f95f7e316"
+url = "https://edge.forgecdn.net/files/10564/501/Galacticraft-Nova-neoforge-5.4.30-8e6a079d.jar"

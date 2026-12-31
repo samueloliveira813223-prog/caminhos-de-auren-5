@@ -1,0 +1,8 @@
+name = "LogisticsPipes-0.1.3-universal.jar"
+filename = "LogisticsPipes-0.1.3-universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b740e67cfc4066486f7a7b75837f9a620b6d6214"
+url = "https://cdn.modrinth.com/data/u7DWC3K3/versions/vnyEDdW7/LogisticsPipes-0.1.3-universal.jar"

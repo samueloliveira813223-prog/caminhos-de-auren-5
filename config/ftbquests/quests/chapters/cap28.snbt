@@ -1,0 +1,480 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap28"
+	group: "66B9AD4B111A8ADF"
+	icon: {
+		id: "galacticraft:mars_surface_rock"
+	}
+	id: "294A2598DB9F2806"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6739BC31CEC87EE9"]
+			icon: {
+				id: "galacticraft:tier_2_rocket_body"
+			}
+			id: "55428CEA16813CA9"
+			rewards: [
+				{
+					count: 2
+					id: "737EA5773C9D1BA1"
+					item: {
+						count: 1
+						id: "galacticraft:fluid_canister"
+					}
+					type: "item"
+				}
+				{
+					id: "5A37A7442BADFB9D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "53FD1F2820DE6EDA"
+				item: { count: 1, id: "galacticraft:tier_2_rocket_body" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.35d
+		}
+		{
+			dependencies: ["55428CEA16813CA9"]
+			icon: {
+				id: "galacticraft:mars_surface_rock"
+			}
+			id: "0E1A3899B5DD21EA"
+			rewards: [
+				{
+					count: 2
+					id: "37D77CC9DBED7CF2"
+					item: {
+						count: 1
+						id: "galacticraft:medium_oxygen_tank"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6CF195E0941CE504"
+					item: {
+						count: 1
+						id: "galacticraft:cheese_cracker"
+					}
+					type: "item"
+				}
+				{
+					id: "1F4B341F0D495E19"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				dimension: "galacticraft:mars"
+				id: "61118C808E0B30DE"
+				type: "dimension"
+			}]
+			x: 2.0d
+			y: -2.35d
+		}
+		{
+			dependencies: ["0E1A3899B5DD21EA"]
+			icon: {
+				id: "galacticraft:raw_desh"
+			}
+			id: "1533E1A942B4851B"
+			rewards: [
+				{
+					count: 2
+					id: "32AF3C3BF7F9DCD9"
+					item: {
+						count: 1
+						id: "galacticraft:desh_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3AB21A0103D5B833"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "109B7C6936970E45"
+					item: { count: 1, id: "galacticraft:raw_desh" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "40AC37D33D52C132"
+					item: { count: 1, id: "galacticraft:desh_ingot" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -4.58d
+		}
+		{
+			dependencies: ["0E1A3899B5DD21EA"]
+			icon: {
+				id: "galacticraft:red_slimeling_egg"
+			}
+			id: "693BEC70963F4F40"
+			rewards: [
+				{
+					id: "54D96AD3A960932B"
+					item: {
+						count: 1
+						id: "galacticraft:slimeling_inventory_bag"
+					}
+					type: "item"
+				}
+				{
+					id: "43B99CB76ABC2E85"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "5A8FC9B8AB6E56E0"
+				item: { count: 1, id: "galacticraft:red_slimeling_egg" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.61d
+		}
+		{
+			dependencies: ["1533E1A942B4851B"]
+			icon: {
+				id: "minecraft:creeper_head"
+			}
+			id: "4ACD52D456477A41"
+			rewards: [
+				{
+					count: 6
+					id: "49337AA83C99E8F6"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4D941B59191827AF"
+					item: {
+						count: 1
+						id: "galacticraft:desh_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "75AD6F7657C3E9C3"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					entity: "galacticraft:creeper_boss"
+					id: "48B1186C9FE2B382"
+					type: "kill"
+					value: 1L
+				}
+				{
+					consume_items: false
+					id: "04A7F0E071B5E41B"
+					item: { count: 1, id: "galacticraft:tier_2_dungeon_key" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.87d
+		}
+		{
+			dependencies: ["4ACD52D456477A41"]
+			icon: {
+				id: "galacticraft:tier_3_rocket_schematic"
+			}
+			id: "54CB254C4046FDE3"
+			rewards: [
+				{
+					count: 4
+					id: "5C9BD263B67CEECC"
+					item: {
+						count: 1
+						id: "galacticraft:compressed_desh"
+					}
+					type: "item"
+				}
+				{
+					id: "41F482191555B695"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "1BF5137128A9BFAC"
+				item: { count: 1, id: "galacticraft:tier_3_rocket_schematic" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.29d
+		}
+		{
+			dependencies: ["1533E1A942B4851B"]
+			icon: {
+				id: "galacticraft:launch_controller"
+			}
+			id: "6269445BC73E9D51"
+			rewards: [
+				{
+					id: "20727F2938DAFE46"
+					item: {
+						count: 1
+						id: "galacticraft:frequency_module"
+					}
+					type: "item"
+				}
+				{
+					id: "32050C1DD48EF45E"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "49BD70E8D1A3CD13"
+				item: { count: 1, id: "galacticraft:launch_controller" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -7.26d
+		}
+		{
+			dependencies: ["1533E1A942B4851B"]
+			icon: {
+				id: "galacticraft:terraformer"
+			}
+			id: "2DB85DAFCEE8DE7A"
+			rewards: [
+				{
+					count: 16
+					id: "02C16A6F0D10F6C8"
+					item: {
+						count: 1
+						id: "minecraft:oak_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "6349CE2CF72E929D"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "7191C8C416F0C928"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "5A9A3515F36976D3"
+				item: { count: 1, id: "galacticraft:terraformer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.39d
+		}
+		{
+			dependencies: ["0E1A3899B5DD21EA"]
+			icon: {
+				id: "galacticraft:mars_surface_rock"
+			}
+			id: "5F980F040133ADA4"
+			rewards: [
+				{
+					count: 6
+					id: "66D233C0F310ABD8"
+					item: {
+						count: 1
+						id: "galacticraft:cheese_cracker"
+					}
+					type: "item"
+				}
+				{
+					id: "6029E3AEF609BF9C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "125FC66CBEC4966D"
+				item: { count: 1, id: "galacticraft:mars_surface_rock" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.1d
+		}
+		{
+			dependencies: ["1533E1A942B4851B"]
+			icon: {
+				id: "galacticraft:compressed_desh"
+			}
+			id: "2FBB10B288A6EB36"
+			rewards: [
+				{
+					count: 4
+					id: "493F76592EA599C5"
+					item: {
+						count: 1
+						id: "galacticraft:desh_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "015CBE05388FDBC0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "16086483D5477698"
+				item: { count: 1, id: "galacticraft:compressed_desh" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.9d
+		}
+		{
+			dependencies: ["2FBB10B288A6EB36"]
+			icon: {
+				id: "galacticraft:desh_boots"
+			}
+			id: "43C877392F6148FD"
+			rewards: [
+				{
+					count: 4
+					id: "403DB2B3C2C5E6C3"
+					item: {
+						count: 1
+						id: "galacticraft:desh_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "4BE74036ED9C824A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "14AD19460B386A18"
+				item: { count: 1, id: "galacticraft:desh_boots" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.81d
+		}
+		{
+			dependencies: ["0E1A3899B5DD21EA"]
+			icon: {
+				id: "galacticraft:mars_surface_rock"
+			}
+			id: "5445576C42B9986A"
+			rewards: [
+				{
+					id: "1CB908DA1D21DE6E"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "3A6D8F10DEEF4EED"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				id: "60F5FADF1F52C0EE"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -0.13d
+		}
+		{
+			dependencies: [
+				"54CB254C4046FDE3"
+				"2DB85DAFCEE8DE7A"
+				"5F980F040133ADA4"
+				"43C877392F6148FD"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "40D50FE74208BB42"
+			rewards: [
+				{
+					count: 8
+					id: "59F7C6140B361E45"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "63F713E5BD154C9F"
+					table_id: 6626909798920057706L
+					type: "choice"
+				}
+				{
+					id: "6BBA0B6D2D0C3672"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "02A3A50626157366"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: -3.55d
+		}
+	]
+}

@@ -1,0 +1,8 @@
+name = "ic2-neoforge-21.1.95.jar"
+filename = "ic2-neoforge-21.1.95.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f53c56df002afd8f14f52402bd7b73fd810fc52c"
+url = "https://github.com/Igoryok95/IC2R/releases/download/21.1.95/ic2-neoforge-21.1.95.jar"

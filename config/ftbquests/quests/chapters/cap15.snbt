@@ -1,0 +1,985 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap15"
+	group: "3F15C8E7191438BD"
+	icon: {
+		id: "minecraft:compass"
+	}
+	id: "605EC03EBAB03A79"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "2F5932BB684A9EA3"
+			rewards: [
+				{
+					count: 32
+					id: "5C94BB28E6920417"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "2AF86C6FCA2E2CBC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "77F52E70FBC328AF"
+					item: { count: 1, id: "minecraft:map" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "169684A0A4E68371"
+					item: { count: 1, id: "minecraft:compass" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2F5932BB684A9EA3"]
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
+			id: "2CBF5FB06B728DDE"
+			rewards: [
+				{
+					count: 16
+					id: "4E938DAA56F4E744"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "44464385AE26E2F4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "57D93FC4FC31F4A5"
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "1A72285FB52BF4DF"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "74BAE8540297BD5A"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:beds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -7.77d
+		}
+		{
+			dependencies: ["2CBF5FB06B728DDE"]
+			icon: {
+				id: "weaponmod:spear.iron"
+			}
+			id: "657D273283F24722"
+			rewards: [
+				{
+					count: 32
+					id: "0BB4A5BF432B548D"
+					item: {
+						count: 1
+						id: "weaponmod:bolt"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4C98C40FDEF43B7B"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "7AEA5422A3AA48FF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "09B1AF6A155CB5F5"
+				item: { count: 1, id: "weaponmod:spear.iron" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -10.13d
+		}
+		{
+			dependencies: ["2CBF5FB06B728DDE"]
+			icon: {
+				id: "minecraft:iron_helmet"
+			}
+			id: "43BA2C5ECB83778C"
+			rewards: [
+				{
+					count: 2
+					id: "41C58C18118A5A20"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "20D8A2FF1EB90AF7"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "0C3A4A658B645442"
+					item: { count: 1, id: "minecraft:iron_helmet" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4ACC9D633B141A04"
+					item: { count: 1, id: "minecraft:iron_chestplate" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "641D116A43E90E8C"
+					item: { count: 1, id: "minecraft:iron_leggings" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "69C2BAE876121C81"
+					item: { count: 1, id: "minecraft:iron_boots" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -5.68d
+		}
+		{
+			dependencies: ["657D273283F24722"]
+			icon: {
+				id: "minecraft:bow"
+			}
+			id: "3DDCB2877D691329"
+			rewards: [
+				{
+					count: 32
+					id: "7085FA29A4CF3011"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "11556F4C88D62BFE"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "7E8B1C72EEF8AA7E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					entity: "minecraft:zombie"
+					id: "56BC7C10973DCBBF"
+					type: "kill"
+					value: 10L
+				}
+				{
+					entity: "minecraft:skeleton"
+					id: "134024C1946BEC52"
+					type: "kill"
+					value: 5L
+				}
+				{
+					entity: "minecraft:spider"
+					id: "758352F2E9F2B577"
+					type: "kill"
+					value: 5L
+				}
+			]
+			x: 6.0d
+			y: -8.77d
+		}
+		{
+			dependencies: ["2F5932BB684A9EA3"]
+			icon: {
+				id: "millenaire:denier"
+			}
+			id: "730B4B917A154DB9"
+			rewards: [
+				{
+					count: 3
+					id: "5FA542358C368749"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "477661782E060682"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+				{
+					id: "3468BFEFF3991D8D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "130737B7AC13E1E6"
+				item: { count: 1, id: "millenaire:denier" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -6.29d
+		}
+		{
+			dependencies: ["730B4B917A154DB9"]
+			icon: {
+				id: "millenaire:denier_argent"
+			}
+			id: "2C75D4409EC04BAE"
+			rewards: [
+				{
+					count: 6
+					id: "07DF64A5FF7B73A3"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "4C95F25750CFAC61"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "13F2F18F6B5884DD"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "3EA2503BC94E5D7F"
+				item: { count: 1, id: "millenaire:denier_argent" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.19d
+		}
+		{
+			dependencies: [
+				"3DDCB2877D691329"
+				"43BA2C5ECB83778C"
+			]
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "0A4DC678075DF6A6"
+			rewards: [
+				{
+					count: 2
+					id: "6C6753E51A7AB3AB"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "550D9388D138350A"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "1DC03F13EBCF5C5A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 10L
+				id: "6849340CC9A45ABA"
+				item: { count: 1, id: "minecraft:gold_ingot" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -6.32d
+		}
+		{
+			dependencies: ["43BA2C5ECB83778C"]
+			icon: {
+				id: "minecraft:stone_bricks"
+			}
+			id: "4CCD3A3AF682282D"
+			rewards: [
+				{
+					count: 3
+					id: "3444EBE5AF7F9017"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "00878FC2296BC293"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "02DEDEB874E2D41E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				entity: "minecraft:wither_skeleton"
+				id: "76C02E2F8024650A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: -6.32d
+		}
+		{
+			dependencies: ["50C1000BDDA4FD3D"]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "795CD768A211870C"
+			rewards: [
+				{
+					count: 2
+					id: "5A6BAE9A0E666990"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "526433B85B69B782"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "7DACFA622380242B"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				dimension: "dimdungeons:dungeon_dimension"
+				id: "01320A2A9483C721"
+				type: "dimension"
+			}]
+			x: 8.0d
+			y: -4.84d
+		}
+		{
+			dependencies: ["0A4DC678075DF6A6"]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "2711F92067C150FD"
+			rewards: [
+				{
+					count: 16
+					id: "7B52EF32115745B6"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "57ACC7793086D32B"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+				{
+					id: "48C0BBEFCB7CAD9B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "35D259BD57E9C1C6"
+					item: { count: 1, id: "minecraft:enchanting_table" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 15L
+					id: "3E555B26901DB5EF"
+					item: { count: 1, id: "minecraft:bookshelf" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -8.23d
+		}
+		{
+			dependencies: ["4CCD3A3AF682282D"]
+			icon: {
+				id: "waystones:warp_stone"
+			}
+			id: "17A72604DFA5B20B"
+			rewards: [
+				{
+					count: 8
+					id: "7A4C6664C74F6F16"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "056F885C8E7D0F1E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "3B79054753809574"
+					item: { count: 1, id: "waystones:warp_stone" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "2B4A1875A61594CA"
+					item: { count: 1, id: "waystones:waystone" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -7.81d
+		}
+		{
+			dependencies: ["0A4DC678075DF6A6"]
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "1785F2C4E6A27267"
+			rewards: [
+				{
+					count: 4
+					id: "3256D7D73CE95DEA"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5EEACAEE0F2BE274"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "0B487065AB5D4D1A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "21B74571A942342D"
+				type: "dimension"
+			}]
+			x: 10.0d
+			y: -9.71d
+		}
+		{
+			dependencies: ["1785F2C4E6A27267"]
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "50C1000BDDA4FD3D"
+			rewards: [
+				{
+					id: "7C387F310D999F54"
+					item: {
+						count: 1
+						id: "minecraft:brewing_stand"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "629A7CC1DC8475E4"
+					item: {
+						count: 1
+						id: "minecraft:glass_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "05DCDBAA67EF4A92"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 6L
+					id: "050F35289DED31BE"
+					item: { count: 1, id: "minecraft:blaze_rod" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "5B39B6DDB87F259E"
+					item: { count: 1, id: "minecraft:nether_wart" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -9.94d
+		}
+		{
+			icon: {
+				id: "minecraft:leather_boots"
+			}
+			id: "72ABDE7FA6585C1F"
+			rewards: [
+				{
+					count: 8
+					id: "165CBE7069090DD0"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "3338C6D6DB6BCA3F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				id: "7595789BB0C3E603"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -8.48d
+		}
+		{
+			dependencies: ["2CBF5FB06B728DDE"]
+			icon: {
+				id: "minecraft:white_bed"
+			}
+			id: "512EB7C43971D70A"
+			rewards: [
+				{
+					count: 8
+					id: "0A09B31BB7353D00"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "7A13377DEFBE7430"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "2A1716E71BB8AC1B"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:beds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "06BAB4E5D337C5B6"
+					item: { count: 1, id: "minecraft:cooked_porkchop" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -7.16d
+		}
+		{
+			dependencies: ["3DDCB2877D691329"]
+			icon: {
+				id: "minecraft:gunpowder"
+			}
+			id: "44225138D8C54223"
+			rewards: [
+				{
+					count: 2
+					id: "70F0F4171969826B"
+					item: {
+						count: 1
+						id: "minecraft:tnt"
+					}
+					type: "item"
+				}
+				{
+					id: "1BEF6B4D37CA4BA0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					entity: "minecraft:creeper"
+					id: "693C4873873A94B7"
+					type: "kill"
+					value: 3L
+				}
+				{
+					consume_items: false
+					count: 3L
+					id: "7A34D87C289F415E"
+					item: { count: 1, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -10.77d
+		}
+		{
+			dependencies: ["3DDCB2877D691329"]
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "2EC83F978DCC6E9D"
+			rewards: [
+				{
+					count: 3
+					id: "10E3E768D4E2925A"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "7395A0E4ED930476"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				entity: "minecraft:enderman"
+				id: "2885D56A29D5336E"
+				type: "kill"
+				value: 3L
+			}]
+			x: 8.0d
+			y: -9.29d
+		}
+		{
+			dependencies: ["730B4B917A154DB9"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "6E6FAC57BF97EC8B"
+			rewards: [
+				{
+					count: 4
+					id: "0160BD8449191F67"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "65F4B222F9911FC3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "7963C030BA1B89FA"
+				item: { count: 1, id: "minecraft:emerald" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -8.65d
+		}
+		{
+			dependencies: ["0A4DC678075DF6A6"]
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "052E63D0EFBB9225"
+			rewards: [
+				{
+					count: 2
+					id: "7433B3326ED739C0"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "7D8F4E8B4DF25DE8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "4EB505635840B40A"
+				item: { count: 1, id: "minecraft:diamond_sword" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -6.74d
+		}
+		{
+			dependencies: ["052E63D0EFBB9225"]
+			icon: {
+				id: "minecraft:diamond_chestplate"
+			}
+			id: "23437677B298394D"
+			rewards: [
+				{
+					count: 2
+					id: "21302A88F247737B"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "35F7143C58C6CAE5"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "7EBE7D114173D93B"
+					item: { count: 1, id: "minecraft:diamond_chestplate" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "68F232C79E968C50"
+					item: { count: 1, id: "minecraft:diamond_helmet" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6FBBE21328B9CAF3"
+					item: { count: 1, id: "minecraft:diamond_leggings" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D0E95F97D106B40"
+					item: { count: 1, id: "minecraft:diamond_boots" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -6.97d
+		}
+		{
+			dependencies: ["1785F2C4E6A27267"]
+			icon: {
+				id: "minecraft:quartz"
+			}
+			id: "6C38B7FC369A8175"
+			rewards: [
+				{
+					count: 4
+					id: "3E1F68D89CE76203"
+					item: {
+						count: 1
+						id: "minecraft:glowstone"
+					}
+					type: "item"
+				}
+				{
+					id: "0B58CFC4551547AD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "69732A8CDFCF0235"
+					item: { count: 1, id: "minecraft:quartz" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "5E7CC8495C936F7A"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -8.45d
+		}
+		{
+			dependencies: [
+				"2711F92067C150FD"
+				"17A72604DFA5B20B"
+				"50C1000BDDA4FD3D"
+				"72ABDE7FA6585C1F"
+				"44225138D8C54223"
+				"2EC83F978DCC6E9D"
+				"6E6FAC57BF97EC8B"
+				"23437677B298394D"
+				"6C38B7FC369A8175"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "6B034E135A9AAF12"
+			rewards: [
+				{
+					count: 8
+					id: "3D71DD23ACDBEEE1"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "22DB4A71D45F5521"
+					table_id: 4094483005059670982L
+					type: "choice"
+				}
+				{
+					id: "7F5815208B3AD312"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "5020CC9A76EAF424"
+				type: "checkmark"
+			}]
+			x: 14.0d
+			y: -8.45d
+		}
+	]
+}

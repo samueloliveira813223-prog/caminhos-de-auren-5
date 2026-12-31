@@ -1,0 +1,8 @@
+name = "CoFHLib-[1.7.10]1.2.1-185.jar"
+filename = "CoFHLib-[1.7.10]1.2.1-185.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "440e4636508cbb3636510ed6c4af59f130c37c6c"
+url = "https://edge.forgecdn.net/files/2388/747/CoFHLib-%5B1.7.10%5D1.2.1-185.jar"

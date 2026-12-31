@@ -1,0 +1,8 @@
+name = "bloodmagic-3.4.0-46-alpha.jar"
+filename = "bloodmagic-3.4.0-46-alpha.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "29237080fc386c6592e618d720e8016319ccd3a9"
+url = "https://edge.forgecdn.net/files/10318/149/bloodmagic-3.4.0-46-alpha.jar"

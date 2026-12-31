@@ -1,0 +1,8 @@
+name = "DoggyTalentsNext-1.21.1-1.19.4.jar"
+filename = "DoggyTalentsNext-1.21.1-1.19.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6f95aa218f3c32cbf1a3052565590383db1684c1"
+url = "https://cdn.modrinth.com/data/oXgmplvv/versions/hbY6i2aL/DoggyTalentsNext-1.21.1-1.19.4.jar"

@@ -1,0 +1,676 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap33"
+	group: "126840536B7F5957"
+	icon: {
+		id: "thaumcraft:itemthaumonomicon"
+	}
+	id: "284C8EEF3BE144AA"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "thaumcraft:wandcasting"
+			}
+			id: "5F1C911CE19337FF"
+			rewards: [
+				{
+					count: 2
+					id: "63BB8535EAB4206F"
+					item: {
+						count: 1
+						id: "minecraft:bookshelf"
+					}
+					type: "item"
+				}
+				{
+					id: "458891DFC96B1AC6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "04648ECCA3FF764C"
+				item: { count: 1, id: "thaumcraft:wandcasting" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -17.9d
+		}
+		{
+			dependencies: ["5F1C911CE19337FF"]
+			icon: {
+				id: "thaumcraft:itemthaumonomicon"
+			}
+			id: "15F72186E9A42889"
+			rewards: [
+				{
+					count: 16
+					id: "0D2C52C8C79C68E0"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2419CC59F9EB019E"
+					item: {
+						count: 1
+						id: "minecraft:feather"
+					}
+					type: "item"
+				}
+				{
+					id: "731FA2D253E0503A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "384411C4CD8BDD81"
+				item: { count: 1, id: "thaumcraft:itemthaumonomicon" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -17.26d
+		}
+		{
+			dependencies: ["15F72186E9A42889"]
+			icon: {
+				id: "thaumcraft:itemthaumometer"
+			}
+			id: "6BE9F162E551796D"
+			rewards: [
+				{
+					count: 4
+					id: "34E7EA47F1CF5C76"
+					item: {
+						count: 1
+						id: "thaumcraft:fire_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "17F0E45678E3AA7E"
+					item: {
+						count: 1
+						id: "thaumcraft:water_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "33A6A15A465D9199"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "0DF8C6833F187BC0"
+					item: { count: 1, id: "thaumcraft:itemthaumometer" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "427D3FC8EBBB3929"
+					item: { count: 1, id: "thaumcraft:itemshard" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -17.26d
+		}
+		{
+			dependencies: ["6BE9F162E551796D"]
+			icon: {
+				id: "thaumcraft:iteminkwell"
+			}
+			id: "511EF7094C2D1E9B"
+			rewards: [
+				{
+					count: 32
+					id: "63E263B1533AAC9C"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "48C999A61A46537A"
+					item: {
+						count: 1
+						id: "minecraft:ink_sac"
+					}
+					type: "item"
+				}
+				{
+					id: "2C1C56174E21F3D7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "560A2D2F357AF857"
+					item: { count: 1, id: "thaumcraft:iteminkwell" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "3CFAA477F11588E1"
+					item: { count: 1, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["511EF7094C2D1E9B"]
+			icon: {
+				id: "thaumcraft:nitor"
+			}
+			id: "376F9E99E5DBD070"
+			rewards: [
+				{
+					count: 4
+					id: "6921E2087773B4B3"
+					item: {
+						count: 1
+						id: "thaumcraft:thaumium_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "702CDDC73BE2EB8D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "77C9EEA2005A553A"
+					item: { count: 1, id: "thaumcraft:nitor" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "18F29472E7D0D385"
+					item: { count: 1, id: "thaumcraft:itemresource" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "1D126C4D3B9D4E20"
+					item: { count: 1, id: "thaumcraft:thaumium_ingot" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -18.26d
+		}
+		{
+			dependencies: ["376F9E99E5DBD070"]
+			icon: {
+				id: "thaumcraft:arcane_alembic"
+			}
+			id: "3CEBB3B51A7544AF"
+			rewards: [
+				{
+					count: 4
+					id: "7564A50F49017C5F"
+					item: {
+						count: 1
+						id: "thaumcraft:blockjar"
+					}
+					type: "item"
+				}
+				{
+					id: "3E66F4A6B054CC38"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "7C6F73FD415D5028"
+					item: { count: 1, id: "thaumcraft:arcane_alembic" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "659E3CD7F8C0F85F"
+					item: { count: 1, id: "thaumcraft:blockjar" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -20.19d
+		}
+		{
+			dependencies: ["376F9E99E5DBD070"]
+			icon: {
+				id: "thaumcraft:itemgoggles"
+			}
+			id: "5E6774735C12FAE6"
+			rewards: [
+				{
+					count: 8
+					id: "321824B12C4CADE4"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5DEC7CD8CC8A6925"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "02FF08D448A73A3A"
+				item: { count: 1, id: "thaumcraft:itemgoggles" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -18.71d
+		}
+		{
+			dependencies: [
+				"3CEBB3B51A7544AF"
+				"5E6774735C12FAE6"
+			]
+			icon: {
+				id: "thaumcraft:runic_matrix"
+			}
+			id: "233B613FC7E69315"
+			rewards: [
+				{
+					count: 4
+					id: "78110C27BA8B9CD2"
+					item: {
+						count: 1
+						id: "thaumcraft:salis_mundus"
+					}
+					type: "item"
+				}
+				{
+					id: "664D0C284328C7FE"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "49EAFA648043EE1C"
+					item: { count: 1, id: "thaumcraft:runic_matrix" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 5L
+					id: "2E8244B6A30C45B8"
+					item: { count: 1, id: "thaumcraft:arcane_pedestal" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -18.9d
+		}
+		{
+			dependencies: ["233B613FC7E69315"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "00E6FD0CA3F93735"
+			rewards: [
+				{
+					id: "01DB3379EA3252B1"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "49E9C647950168BD"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "0B970C1A1C70EFD3"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				dimension: "thaumcraft:outer_lands"
+				id: "4E93EC7DAA2D1C90"
+				type: "dimension"
+			}]
+			x: 14.0d
+			y: -20.74d
+		}
+		{
+			icon: {
+				id: "thaumcraft:blockmagicallog"
+			}
+			id: "5781E59FBF16E695"
+			rewards: [
+				{
+					count: 3
+					id: "0C990623B5E5B06E"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6DC546978EF6EDF5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "15EBB21332874BFA"
+				item: { count: 1, id: "thaumcraft:blockmagicallog" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -16.42d
+		}
+		{
+			dependencies: ["6BE9F162E551796D"]
+			icon: {
+				id: "thaumcraft:itemshard"
+			}
+			id: "13231BEE8446DEBC"
+			rewards: [
+				{
+					count: 12
+					id: "6C8856593744AD54"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+				{
+					id: "42B0FF6595AC4CBE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "4C9920DC0D683C5C"
+					item: { count: 1, id: "thaumcraft:itemshard" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4C9920DC0D683C5D"
+					item: { count: 1, id: "thaumcraft:fire_shard" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4C9920DC0D683C5E"
+					item: { count: 1, id: "thaumcraft:water_shard" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4C9920DC0D683C5F"
+					item: { count: 1, id: "thaumcraft:earth_shard" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4C9920DC0D683C60"
+					item: { count: 1, id: "thaumcraft:order_shard" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "4C9920DC0D683C61"
+					item: { count: 1, id: "thaumcraft:entropy_shard" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -16.52d
+		}
+		{
+			dependencies: ["511EF7094C2D1E9B"]
+			icon: {
+				id: "minecraft:ink_sac"
+			}
+			id: "29614EC861D15120"
+			rewards: [
+				{
+					count: 24
+					id: "3B98B6CDBA4B576C"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					type: "item"
+				}
+				{
+					id: "5A08D1AD0255C46D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 6L
+					id: "713695169EF988B9"
+					item: { count: 1, id: "minecraft:ink_sac" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "666DAEEB55C02313"
+					item: { count: 1, id: "minecraft:feather" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -16.77d
+		}
+		{
+			dependencies: ["376F9E99E5DBD070"]
+			icon: {
+				id: "thaumcraft:blockcandle"
+			}
+			id: "28710984AA5673B3"
+			rewards: [
+				{
+					count: 4
+					id: "47C61103BE197CD6"
+					item: {
+						count: 1
+						id: "thaumcraft:magic_tallow"
+					}
+					type: "item"
+				}
+				{
+					id: "39D5D6ED20F386DD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "73A645DDC637475B"
+				item: { count: 1, id: "thaumcraft:blockcandle" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -17.23d
+		}
+		{
+			dependencies: ["376F9E99E5DBD070"]
+			icon: {
+				id: "thaumcraft:arcane_stone_block"
+			}
+			id: "51350A912B543725"
+			rewards: [
+				{
+					count: 3
+					id: "3846EEF5D54BC609"
+					item: {
+						count: 1
+						id: "thaumcraft:itemshard"
+					}
+					type: "item"
+				}
+				{
+					id: "2E9DA7941B0753D0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "26B266ABA6CC11BD"
+				item: { count: 1, id: "thaumcraft:arcane_stone_block" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -15.74d
+		}
+		{
+			dependencies: ["233B613FC7E69315"]
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "56DCBEEE2636DDBD"
+			rewards: [
+				{
+					count: 4
+					id: "4633EB4C4AEA39D9"
+					item: {
+						count: 1
+						id: "thaumcraft:thaumium_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "661A2945D1A2DE17"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "71F4AA5B90853B77"
+				item: { count: 1, id: "minecraft:ender_pearl" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -17.03d
+		}
+		{
+			dependencies: [
+				"5781E59FBF16E695"
+				"13231BEE8446DEBC"
+				"29614EC861D15120"
+				"28710984AA5673B3"
+				"51350A912B543725"
+				"56DCBEEE2636DDBD"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "323A06E43A416A50"
+			rewards: [
+				{
+					count: 8
+					id: "32EF6A630A263FDD"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "13DFB3102C1176A3"
+					table_id: 1017332920261075983L
+					type: "choice"
+				}
+				{
+					id: "7ADED6889C753D4C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "04AECD39791B141F"
+				type: "checkmark"
+			}]
+			x: 16.0d
+			y: -17.03d
+		}
+	]
+}

@@ -1,0 +1,8 @@
+name = "EnderTech-1.7.10-0.3.2.405.jar"
+filename = "EnderTech-1.7.10-0.3.2.405.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "46464ba96303f5439dbd5248fbde26ec91fd7a5e"
+url = "https://edge.forgecdn.net/files/2260/928/EnderTech-1.7.10-0.3.2.405.jar"

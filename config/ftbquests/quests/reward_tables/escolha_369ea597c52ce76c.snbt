@@ -1,0 +1,31 @@
+{
+	id: "369EA597C52CE76C"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			count: 3
+			id: "7BECBFDE4BDB777B"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+		}
+		{
+			count: 16
+			id: "7859C9BA12D7F68B"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+		}
+		{
+			count: 3
+			id: "486D3A976EA44818"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+		}
+	]
+}

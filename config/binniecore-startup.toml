@@ -1,0 +1,7 @@
+#Set a module to false to disable it. Restart after changes and keep client and server values the same.
+[modules]
+	binniedesign = true
+	binniebotany = true
+	binniebees = true
+	binnietrees = true
+	binniegenetics = true

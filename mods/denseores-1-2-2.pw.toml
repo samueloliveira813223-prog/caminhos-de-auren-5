@@ -1,0 +1,8 @@
+name = "denseores-1.2.2.jar"
+filename = "denseores-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2d9671b0c40eb4258cce6e2cd3a9f373df2352d6"
+url = "https://cdn.modrinth.com/data/1pigpywM/versions/7tPfgJKk/denseores-1.2.2.jar"

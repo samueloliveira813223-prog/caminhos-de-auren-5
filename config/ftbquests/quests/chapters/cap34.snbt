@@ -1,0 +1,546 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap34"
+	group: "126840536B7F5957"
+	icon: {
+		id: "bloodmagic:weakbloodorb"
+	}
+	id: "03329DA54EB2821B"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5C7982145FCAAA40"]
+			icon: {
+				id: "bloodmagic:altar"
+			}
+			id: "4F997F1C059A785F"
+			rewards: [
+				{
+					count: 32
+					id: "7871270E64E4FE25"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "7543741AC1FAD5DF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "042508B186368650"
+					item: { count: 1, id: "bloodmagic:altar" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "08A524FFD5613DE9"
+					item: { count: 1, id: "bloodmagic:sacrificialdagger" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -22.19d
+		}
+		{
+			dependencies: ["4F997F1C059A785F"]
+			icon: {
+				id: "bloodmagic:weakbloodorb"
+			}
+			id: "187D1876C90140F9"
+			rewards: [
+				{
+					count: 2
+					id: "6F2A954BE714C3D1"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "1D8E35E33CA60A5B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "58554DCE94F0C0F4"
+				item: { count: 1, id: "bloodmagic:weakbloodorb" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -22.26d
+		}
+		{
+			dependencies: ["187D1876C90140F9"]
+			icon: {
+				id: "bloodmagic:blankslate"
+			}
+			id: "6A43EC1899A0CDBC"
+			rewards: [
+				{
+					count: 32
+					id: "4D7D12BBB431F584"
+					item: {
+						count: 1
+						id: "minecraft:stone"
+					}
+					type: "item"
+				}
+				{
+					id: "3C92FD4FA8565011"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "6B1A57A73B6447C2"
+					item: { count: 1, id: "bloodmagic:blankslate" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "557D6D6975D8D6E6"
+					item: { count: 1, id: "bloodmagic:divinationsigil" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -21.65d
+		}
+		{
+			dependencies: ["6A43EC1899A0CDBC"]
+			icon: {
+				id: "bloodmagic:blankrune"
+			}
+			id: "55C9E6450C16D777"
+			rewards: [
+				{
+					count: 4
+					id: "1ABFD77671F61DA7"
+					item: {
+						count: 1
+						id: "bloodmagic:blankslate"
+					}
+					type: "item"
+				}
+				{
+					id: "3D39C71730515868"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "3100105DB07DEABA"
+				item: { count: 1, id: "bloodmagic:blankrune" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -22.39d
+		}
+		{
+			dependencies: ["55C9E6450C16D777"]
+			icon: {
+				id: "bloodmagic:apprenticebloodorb"
+			}
+			id: "0F72B2737AB1B88E"
+			rewards: [
+				{
+					count: 4
+					id: "01E41A9C8656A7F5"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "2A2B3AACB449EAAC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "3F146AC6EA740C46"
+					item: { count: 1, id: "bloodmagic:apprenticebloodorb" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "186DB89743405D8A"
+					item: { count: 1, id: "bloodmagic:reinforcedslate" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -22.68d
+		}
+		{
+			dependencies: ["0F72B2737AB1B88E"]
+			icon: {
+				id: "bloodmagic:magicianbloodorb"
+			}
+			id: "58D3CAA2C1D531C1"
+			rewards: [
+				{
+					count: 4
+					id: "65A8165D1749064D"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "5FE88AA2BF274FD8"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "045E03317BF2CBFA"
+					item: { count: 1, id: "bloodmagic:magicianbloodorb" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "567715D77C238C84"
+					item: { count: 1, id: "bloodmagic:infusedslate" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -22.52d
+		}
+		{
+			dependencies: ["58D3CAA2C1D531C1"]
+			icon: {
+				id: "bloodmagic:masterritualstone"
+			}
+			id: "529CBC7CF0B9FB0D"
+			rewards: [
+				{
+					count: 8
+					id: "5422CC3DAED85C16"
+					item: {
+						count: 1
+						id: "bloodmagic:ritualstone"
+					}
+					type: "item"
+				}
+				{
+					id: "56D76C6463F58B11"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "0CA3F23A634A09F8"
+					item: { count: 1, id: "bloodmagic:masterritualstone" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "47E66697E445D442"
+					item: { count: 1, id: "bloodmagic:ritualstone" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "20D185B6DBD3C85A"
+					item: { count: 1, id: "bloodmagic:ritualdiviner" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -21.87d
+		}
+		{
+			dependencies: ["58D3CAA2C1D531C1"]
+			icon: {
+				id: "bloodmagic:soulsword"
+			}
+			id: "401C3A3351AFA0DB"
+			rewards: [
+				{
+					count: 4
+					id: "0AC8E27A1F5C6A84"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "4033B96AC8A47207"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "6FF93F691E61A162"
+				item: { count: 1, id: "bloodmagic:soulsword" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -25.32d
+		}
+		{
+			dependencies: [
+				"233B613FC7E69315"
+				"6CABAA29BF22D363"
+				"58D3CAA2C1D531C1"
+			]
+			icon: {
+				id: "thaumcraft:itemthaumonomicon"
+			}
+			id: "44FEEF8DEF5BA1EE"
+			rewards: [
+				{
+					id: "3AC4F950C989DFEB"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7D64BF6443E2F1DB"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "048D7C4DEA961085"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "060AC5BD2CCCAB3D"
+					item: { count: 1, id: "thaumcraft:thaumium_ingot" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6D4268C5332867F2"
+					item: { count: 1, id: "botania:terrasteel_ingot" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4F209DFCCEB7CD0A"
+					item: { count: 1, id: "bloodmagic:infusedslate" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -20.39d
+		}
+		{
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "0B11256113360A53"
+			rewards: [
+				{
+					id: "6EE51A8959188ECA"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "4A3C5AD08B6852F8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "301587C9AFB48C29"
+				item: { count: 1, id: "minecraft:potion" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -20.71d
+		}
+		{
+			dependencies: ["4F997F1C059A785F"]
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "2C4D541B8F2D8C4C"
+			rewards: [
+				{
+					count: 12
+					id: "61389B948DBCB519"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "6CBF57A4DFA290E5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				id: "74A3429EB44D0C43"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -20.77d
+		}
+		{
+			dependencies: ["6A43EC1899A0CDBC"]
+			icon: {
+				id: "bloodmagic:watersigil"
+			}
+			id: "6ECA6A04C2DDB328"
+			rewards: [
+				{
+					count: 2
+					id: "06E8B8BCE35B48CF"
+					item: {
+						count: 1
+						id: "bloodmagic:blankslate"
+					}
+					type: "item"
+				}
+				{
+					id: "008D334F345C9128"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "733FFCE3009B8F6C"
+				item: { count: 1, id: "bloodmagic:watersigil" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -20.9d
+		}
+		{
+			dependencies: ["55C9E6450C16D777"]
+			icon: {
+				id: "bloodmagic:blankrune"
+			}
+			id: "09700E4AEA5047EF"
+			rewards: [
+				{
+					count: 4
+					id: "2ED2A7D603708F12"
+					item: {
+						count: 1
+						id: "bloodmagic:blankrune"
+					}
+					type: "item"
+				}
+				{
+					id: "1A3857DEECC07720"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				id: "592423FA5174E5DC"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: -21.19d
+		}
+		{
+			dependencies: [
+				"529CBC7CF0B9FB0D"
+				"44FEEF8DEF5BA1EE"
+				"0B11256113360A53"
+				"2C4D541B8F2D8C4C"
+				"6ECA6A04C2DDB328"
+				"09700E4AEA5047EF"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "07C7DAEA9EBCBF8B"
+			rewards: [
+				{
+					count: 8
+					id: "6AB5C712E0CA2254"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "7A439E297A157D7D"
+					table_id: 4251000151796651487L
+					type: "choice"
+				}
+				{
+					id: "13604647D47ED623"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "412221FF670A8EE0"
+				type: "checkmark"
+			}]
+			x: 14.0d
+			y: -21.35d
+		}
+	]
+}

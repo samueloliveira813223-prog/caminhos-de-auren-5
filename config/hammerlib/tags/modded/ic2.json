@@ -1,0 +1,8 @@
+{
+    "version": 1,
+    "tags": {"minecraft:item": {"c:tools/wrench": {
+        "ic2:wrench": true,
+        "ic2:electric_wrench": true
+    }}},
+    "unregistered": {}
+}

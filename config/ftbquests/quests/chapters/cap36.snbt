@@ -1,0 +1,270 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap36"
+	group: ""
+	icon: {
+		id: "minecraft:beacon"
+	}
+	id: "5887DBC919025655"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1D2A0C27B0A1A112"
+				"412DE824FE7F4C81"
+				"102460E7386463E4"
+				"6FE339D183D21443"
+				"44FEEF8DEF5BA1EE"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:written_book"
+			}
+			id: "140547F40A27D92A"
+			rewards: [
+				{
+					count: 32
+					id: "45871CAEC3F8A1CB"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "3C67161E630378B8"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "01426931FA670BED"
+				item: { count: 1, id: "minecraft:book" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["140547F40A27D92A"]
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "601D77A2A76659FE"
+			rewards: [
+				{
+					count: 4
+					id: "346CDA33FF8CEAC6"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "15BAE1CDBABDF4B5"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "4F65E15F81510041"
+				item: { count: 1, id: "minecraft:beacon" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.48d
+		}
+		{
+			dependencies: ["140547F40A27D92A"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "747CFA2E9173AF60"
+			rewards: [
+				{
+					count: 4
+					id: "3EE45235344559A1"
+					item: {
+						count: 1
+						id: "minecraft:gold_block"
+					}
+					type: "item"
+				}
+				{
+					id: "365566FB41C37258"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "722D2F05C850CBE3"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "721E816B52194055"
+					item: { count: 1, id: "minecraft:diamond_block" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "2426311D7ABA54F3"
+					item: { count: 1, id: "minecraft:obsidian" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["140547F40A27D92A"]
+			icon: {
+				id: "minecraft:jukebox"
+			}
+			id: "0FACB4A3D3A6817B"
+			rewards: [
+				{
+					id: "29BED08C860C778B"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_wait"
+					}
+					type: "item"
+				}
+				{
+					id: "3A3B2DBFF310CD6E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "710815646DDD1087"
+					item: { count: 1, id: "minecraft:jukebox" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "70825909BF178358"
+					item: { count: 1, id: "minecraft:note_block" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.48d
+		}
+		{
+			dependencies: [
+				"601D77A2A76659FE"
+				"747CFA2E9173AF60"
+				"0FACB4A3D3A6817B"
+			]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "646379AFD3BE507D"
+			rewards: [
+				{
+					count: 32
+					id: "2D0F669A4700C9CB"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "40001E5B2133DEC5"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "4B3F771DE4B39A0F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "22F9857C266B14AB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["646379AFD3BE507D"]
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "31089BFF0BC106AD"
+			rewards: [
+				{
+					count: 8
+					id: "6A48E09D2F8C22D4"
+					item: {
+						count: 1
+						id: "minecraft:diamond_block"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7EB72A2F23130E31"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "2C9DF2DBA56E04AA"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "75E9F69781C50E2A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "3A5407D8EF521470"
+				item: { count: 1, id: "minecraft:nether_star" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

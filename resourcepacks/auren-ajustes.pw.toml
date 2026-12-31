@@ -1,0 +1,8 @@
+name = "Auren Ajustes.zip"
+filename = "Auren Ajustes.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1a280cb4af0ae8b8569e9434cd9593be095db23f"
+url = "https://github.com/samueloliveira813223-prog/caminhos-de-auren-5/releases/download/arquivos/Auren-Ajustes-1a280cb4.zip"

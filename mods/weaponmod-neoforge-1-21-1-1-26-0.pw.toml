@@ -1,0 +1,8 @@
+name = "weaponmod-neoforge-1.21.1-1.26.0.jar"
+filename = "weaponmod-neoforge-1.21.1-1.26.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b2d5ba56bd6e16d6131e4be9268a2a5ef97b97ea"
+url = "https://cdn.modrinth.com/data/MCF15nCy/versions/9UJdIBVI/weaponmod-neoforge-1.21.1-1.26.0.jar"

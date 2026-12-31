@@ -1,0 +1,8 @@
+name = "Springboards-1.7.10-0.1.jar"
+filename = "Springboards-1.7.10-0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "752cbf036f61344ca61210f54b3e3bb0fb9e56eb"
+url = "https://edge.forgecdn.net/files/2225/458/Springboards-1.7.10-0.1.jar"

@@ -1,0 +1,8 @@
+name = "more-immersive-wires-1.21.1-1.1.9.jar"
+filename = "more-immersive-wires-1.21.1-1.1.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4f1a986222e5cc516d8d3ccc23371ae1c2a7d691"
+url = "https://cdn.modrinth.com/data/ekzqyEZL/versions/87TfvCVW/more-immersive-wires-1.21.1-1.1.9.jar"

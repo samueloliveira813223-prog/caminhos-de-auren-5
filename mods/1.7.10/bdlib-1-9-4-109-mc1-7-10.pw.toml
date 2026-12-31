@@ -1,0 +1,8 @@
+name = "bdlib-1.9.4.109-mc1.7.10.jar"
+filename = "bdlib-1.9.4.109-mc1.7.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f9d965a3b66f4e2cbe392217ce9fe7ca753611cb"
+url = "https://edge.forgecdn.net/files/2269/259/bdlib-1.9.4.109-mc1.7.10.jar"

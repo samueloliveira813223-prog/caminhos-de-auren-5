@@ -1,0 +1,8 @@
+name = "dimdungeons-210-neoforge-1.21.1.jar"
+filename = "dimdungeons-210-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fcbccc4478a6b79079717af754f2c2ca010827cb"
+url = "https://edge.forgecdn.net/files/8828/150/dimdungeons-210-neoforge-1.21.1.jar"

@@ -1,0 +1,8 @@
+name = "Draconic-Evolution-1.21.1-3.1.4.633.jar"
+filename = "Draconic-Evolution-1.21.1-3.1.4.633.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "42ccf634a2a167db9cda533507909dd0524f2798"
+url = "https://cdn.modrinth.com/data/nBqivi8H/versions/84xwXpNh/Draconic-Evolution-1.21.1-3.1.4.633.jar"

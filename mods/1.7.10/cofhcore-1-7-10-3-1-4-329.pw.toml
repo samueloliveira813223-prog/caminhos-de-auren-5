@@ -1,0 +1,8 @@
+name = "CoFHCore-[1.7.10]3.1.4-329.jar"
+filename = "CoFHCore-[1.7.10]3.1.4-329.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b7d66be19a6898232f5498a50ac0207109a3b2e6"
+url = "https://edge.forgecdn.net/files/2388/750/CoFHCore-%5B1.7.10%5D3.1.4-329.jar"

@@ -1,0 +1,8 @@
+name = "MekanismTools-1.21.1-10.7.20.86.jar"
+filename = "MekanismTools-1.21.1-10.7.20.86.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5e82df9f80d51e5513be5eb8738fbc58bf309e4b"
+url = "https://cdn.modrinth.com/data/tqQpq1lt/versions/ew3G6fMv/MekanismTools-1.21.1-10.7.20.86.jar"

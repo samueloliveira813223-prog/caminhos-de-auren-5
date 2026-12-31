@@ -1,0 +1,8 @@
+name = "natura-1.21.1-0.1.0.jar"
+filename = "natura-1.21.1-0.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1c694438106ed1c70f6cc4190b0bd65632b9f0b9"
+url = "https://edge.forgecdn.net/files/8635/684/natura-1.21.1-0.1.0.jar"

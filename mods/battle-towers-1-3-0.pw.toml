@@ -1,0 +1,8 @@
+name = "battle-towers-1.3.0.jar"
+filename = "battle-towers-1.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dc8761f4933f12143636892298ae5c9fc57464bd"
+url = "https://cdn.modrinth.com/data/LSxfjfLO/versions/A7t6N2Ud/battle-towers-1.3.0.jar"

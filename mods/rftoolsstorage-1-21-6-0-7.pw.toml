@@ -1,0 +1,8 @@
+name = "rftoolsstorage-1.21-6.0.7.jar"
+filename = "rftoolsstorage-1.21-6.0.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3b757394e818a0d856c05fc604dd34155e7556da"
+url = "https://edge.forgecdn.net/files/10644/885/rftoolsstorage-1.21-6.0.7.jar"

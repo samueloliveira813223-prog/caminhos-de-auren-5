@@ -1,0 +1,8 @@
+name = "tcinventoryscan-mc1.7.10-1.0.11.jar"
+filename = "tcinventoryscan-mc1.7.10-1.0.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2bdfe707d0adb5b51be97526c4a37a26d3f83f06"
+url = "https://edge.forgecdn.net/files/2286/894/tcinventoryscan-mc1.7.10-1.0.11.jar"

@@ -1,0 +1,8 @@
+name = "rivencraft-1.21.1.1.17.jar"
+filename = "rivencraft-1.21.1.1.17.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6a27cc06183f031a923cfe2eb83dc4a106c03392"
+url = "https://edge.forgecdn.net/files/10256/87/rivencraft-1.21.1.1.17.jar"

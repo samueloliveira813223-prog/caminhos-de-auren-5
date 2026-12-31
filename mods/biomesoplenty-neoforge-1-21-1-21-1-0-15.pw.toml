@@ -1,0 +1,8 @@
+name = "BiomesOPlenty-neoforge-1.21.1-21.1.0.15.jar"
+filename = "BiomesOPlenty-neoforge-1.21.1-21.1.0.15.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ed925c3d9cad3212747b283511534354f008a9a4"
+url = "https://cdn.modrinth.com/data/HXF82T3G/versions/JNZAHK4D/BiomesOPlenty-neoforge-1.21.1-21.1.0.15.jar"

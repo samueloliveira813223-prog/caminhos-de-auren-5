@@ -1,0 +1,8 @@
+name = "Super Factory Manager (SFM)-MC1.21.1-4.34.0.jar"
+filename = "Super Factory Manager (SFM)-MC1.21.1-4.34.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1c170062c486bd25a1161571b6c3cf9e6371611b"
+url = "https://cdn.modrinth.com/data/aecUorJQ/versions/HWz24fIm/Super%20Factory%20Manager%20(SFM)-MC1.21.1-4.34.0.jar"

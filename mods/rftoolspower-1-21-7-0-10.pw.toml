@@ -1,0 +1,8 @@
+name = "rftoolspower-1.21-7.0.10.jar"
+filename = "rftoolspower-1.21-7.0.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4f030fd2d5cb780442647a8342ef7c2b7ba194dc"
+url = "https://edge.forgecdn.net/files/10645/92/rftoolspower-1.21-7.0.10.jar"

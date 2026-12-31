@@ -1,0 +1,254 @@
+[descriptive_books]
+	#Controls automatic Return Link creation for Descriptive Book travel.
+	#ON_CREATION creates one link when an Age is first reached; ALWAYS creates one on every arrival; DISABLED creates none.
+	#Allowed Values: ON_CREATION, ALWAYS, DISABLED
+	return_link_mode = "DISABLED"
+
+[libraries]
+	#LEGACY gives libraries varied writing supplies and random symbol pages; AGE_ONLY gives only symbol pages used by this Age.
+	#Applies to newly generated libraries only; existing chests and stands keep their contents.
+	#Allowed Values: LEGACY, AGE_ONLY
+	loot_mode = "LEGACY"
+
+[writing]
+	#Ink units consumed when the Writing Desk copies one symbol page.
+	# Default: 1
+	# Range: 1 ~ 16
+	symbol_ink_cost = 1
+	#Ink units consumed when preparing one baseline link-panel page.
+	# Default: 2
+	# Range: 1 ~ 16
+	link_panel_ink_cost = 2
+
+[random_pages]
+	#Optional Page paths allowed in new random Ages and newly generated library loot.
+	#The allowlist restricts only categories it mentions; unmentioned categories remain unrestricted.
+	#Example: ["sky/static"] restricts random sky styles to Static Sky.
+	#Full namespaced IDs are also accepted for compatibility.
+	allowlist = []
+	#Page paths excluded from new random Ages and newly generated library loot.
+	#The blocklist wins over the allowlist. Example: ["sky/static"].
+	#Existing Ages and Pages deliberately remain usable in hand-authored books.
+	blocklist = []
+
+[serene_seasons]
+	#Automatically add Rivencraft Ages to Serene Seasons' dimension whitelist when loaded.
+	#Existing entries are preserved; disabling this does not remove previously added Ages.
+	auto_whitelist_ages = true
+
+[instability]
+	#Run selected instability providers in loaded Ages. Disabling does not alter saved plans.
+	enabled = true
+	#Legacy instability difficulty: 0=quarter, 1=half, 2=normal, 3=1.75x. Changes affect active effects, not saved writing.
+	# Default: 2
+	# Range: 0 ~ 3
+	difficulty = 2
+	#Allow selected instability providers to change blocks or create explosions, as in Legacy.
+	world_mutation = true
+	#Minimum ticks between instability runs for each loaded Age.
+	# Default: 20
+	# Range: 20 ~ 1200
+	cooldown_ticks = 20
+	#Maximum loaded Ages processed in one server tick.
+	# Default: 4
+	# Range: 1 ~ 16
+	max_ages_per_tick = 4
+	#Maximum provider handlers called in one Age run.
+	# Default: 2
+	# Range: 1 ~ 16
+	max_providers_per_age = 2
+	#Shared effect-action budget for one Age run.
+	# Default: 1
+	# Range: 1 ~ 16
+	max_actions_per_age = 1
+	#Maximum effective level passed to an effect handler; saved levels are unchanged.
+	# Default: 3
+	# Range: 1 ~ 16
+	max_effect_level = 3
+	#Maximum already-loaded candidate chunks inspected per Age run.
+	# Default: 16
+	# Range: 1 ~ 64
+	max_loaded_chunks = 16
+
+[accelerated_age]
+	#Maximum already-loaded chunks given extra random ticks per Age tick.
+	# Default: 8
+	# Range: 1 ~ 64
+	max_loaded_chunks = 8
+	#Maximum extra random-tick positions sampled per Age tick, shared fairly across loaded sections; zero disables extra random ticks. The previous 1024-attempt default capped heavily accelerated Ages too early.
+	# Default: 16384
+	# Range: 0 ~ 65536
+	max_random_tick_attempts_per_tick = 16384
+	#Maximum registered server machine tickers inspected per Age tick; rotates fairly without loading chunks.
+	# Default: 1024
+	# Range: 1 ~ 65536
+	max_machine_candidates_per_tick = 1024
+	#Maximum extra machine ticker calls per Age tick, shared round-robin. Each Accelerated page requests one extra tick per machine; zero disables machine acceleration independently of random ticks.
+	# Default: 4096
+	# Range: 0 ~ 65536
+	max_machine_ticks_per_tick = 4096
+
+[instability_modded_materials]
+	#Installed mods' recognized ores, mineral blocks and source fluids are scored automatically without requiring those mods.
+	#Optional exact block weights use modid:block_id=points; zero excludes a block. Example: ["examplemod:rare_ore=4000"].
+	block_weight_overrides = []
+
+[instability_status_effects]
+	#Allow bounded instability status effects in loaded Ages.
+	enabled = true
+	#Allow instability status effects on survival/adventure players.
+	affect_players = true
+	#Allow general instability status effects on non-player living entities, as in Legacy.
+	affect_nonplayers = true
+	#Allow regeneration and resistance on hostile mobs.
+	buff_hostiles = true
+	#Maximum Rivencraft-owned active effect leases per Age.
+	# Default: 32
+	# Range: 1 ~ 128
+	max_active_per_age = 32
+	#Maximum living entities examined in one chosen loaded chunk.
+	# Default: 8
+	# Range: 1 ~ 16
+	max_candidates_per_attempt = 8
+	#Maximum duration in ticks for one instability status effect.
+	# Default: 200
+	# Range: 20 ~ 200
+	max_duration_ticks = 200
+
+[instability_decay]
+	#Allow destructive colored decay inside loaded Ages, as in Legacy. Also requires instability.world_mutation.
+	enabled = true
+	#Maximum six-neighbor decay conversion attempts per provider call; at most one block changes.
+	# Default: 4
+	# Range: 1 ~ 6
+	max_attempts_per_call = 4
+
+[instability_hazards]
+	#Run Legacy lightning and explosion cards in loaded Ages.
+	enabled = true
+	#Allow explosions to destroy blocks. Also requires instability.world_mutation and mobGriefing.
+	block_damage = true
+	#Allow lightning and explosions to hurt survival/adventure players.
+	player_damage = true
+	#Allow lightning and explosions to ignite blocks when doFireTick is enabled.
+	fire = true
+	#Minimum game ticks between hazard events of each type in one Age.
+	#Renamed from min_interval_ticks so existing 200-tick test configs receive the Legacy-rate default.
+	# Default: 20
+	# Range: 20 ~ 12000
+	minimum_gap_ticks = 20
+	#Maximum already-loaded chunks sampled around Age players per hazard roll.
+	# Default: 81
+	# Range: 1 ~ 169
+	max_loaded_chunks = 81
+	#Maximum distinct blocks one instability explosion may destroy.
+	# Default: 16
+	# Range: 0 ~ 64
+	max_explosion_blocks = 16
+	#Maximum entities damaged by one hazard event.
+	# Default: 8
+	# Range: 0 ~ 32
+	max_damaged_entities = 8
+	#Maximum damage per entity from one hazard event.
+	# Default: 12
+	# Range: 0 ~ 40
+	max_entity_damage = 12
+	#Explosion strength. Legacy used 3; capped to remain inside one loaded chunk.
+	# Default: 3
+	# Range: 1 ~ 3
+	explosion_radius = 3
+
+[instability_meteor]
+	#Allow the active Legacy meteor card in loaded Ages.
+	enabled = true
+	#Allow meteor impacts to destroy blocks; also requires instability.world_mutation and mobGriefing.
+	block_damage = true
+	#Allow meteor impacts to hurt survival/adventure players.
+	player_damage = true
+	#Allow meteor impacts to ignite blocks when doFireTick is enabled.
+	fire = true
+	#Maximum blocks destroyed by one meteor impact.
+	# Default: 24
+	# Range: 0 ~ 64
+	max_impact_blocks = 24
+	#Maximum entities damaged by one meteor impact.
+	# Default: 8
+	# Range: 0 ~ 32
+	max_damaged_entities = 8
+	#Maximum damage per entity from one meteor impact.
+	# Default: 12
+	# Range: 0 ~ 40
+	max_entity_damage = 12
+
+[instability_scorching]
+	#Allow Legacy's active burning card to ignite sky-exposed entities.
+	enabled = true
+	#Allow burning to affect survival/adventure players.
+	affect_players = true
+	#Maximum entities ignited per Age scheduler pass.
+	# Default: 4
+	# Range: 0 ~ 16
+	max_targets_per_pass = 4
+
+[instability_erosion]
+	#Enable Legacy's dormant erosion effect for testing; no saved provider card is added.
+	#Ages with a destructive instability score may spread adjacent fluid into one safe block per pass.
+	enabled = true
+
+[instability_providers]
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	blindness = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	blindness_global = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	enemyregen_global = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	enemyresist_global = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	fatigue = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	fatigue_global = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	hunger = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	hunger_global = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	nausea = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	nausea_global = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	poison = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	poison_global = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	slow = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	slow_global = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	weakness = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	weakness_global = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	wither = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	wither_global = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	burning = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	crumble = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	decayblue = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	decaypurple = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	decayred = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	decaywhite = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	explosions = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	lightning = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	meteors = true
+	#Allow this saved provider to run. Disabling it does not change an Age's frozen plan.
+	erosion = true

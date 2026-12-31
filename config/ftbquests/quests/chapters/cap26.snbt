@@ -1,0 +1,883 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap26"
+	group: "66B9AD4B111A8ADF"
+	icon: {
+		id: "galacticraft:tier_1_rocket_body"
+	}
+	id: "030786D21F5C8427"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "galacticraft:aluminum_ingot"
+			}
+			id: "6DC3F36D1B27771F"
+			rewards: [
+				{
+					count: 4
+					id: "61BF31EA84AE9F9D"
+					item: {
+						count: 1
+						id: "ae2:silicon"
+					}
+					type: "item"
+				}
+				{
+					id: "2056E61BE85332D0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "46F103225BE245EB"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/aluminum)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "7B0CFEA7D43616A0"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/tin)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "17340C9B4C2D08B5"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/copper)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.1d
+		}
+		{
+			dependencies: ["6DC3F36D1B27771F"]
+			icon: {
+				id: "galacticraft:compressor"
+			}
+			id: "0766BA1C6225D496"
+			rewards: [
+				{
+					count: 32
+					id: "4EB20BCED5E7073E"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "68427F04DA452D79"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "522CB4C14214E85F"
+				item: { count: 1, id: "galacticraft:compressor" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.52d
+		}
+		{
+			dependencies: ["0766BA1C6225D496"]
+			icon: {
+				id: "galacticraft:compressed_steel"
+			}
+			id: "08AE981A7FDCBB53"
+			rewards: [
+				{
+					count: 4
+					id: "413E168B42E8C7AB"
+					item: {
+						count: 1
+						id: "galacticraft:compressed_steel"
+					}
+					type: "item"
+				}
+				{
+					id: "75A74031333A01E6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "2946D4A0AA234285"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "0B763C0438073377"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/aluminum)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "171A7DEBA17A7046"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/tin)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "44930091705AB157"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:plates/bronze)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.26d
+		}
+		{
+			dependencies: ["08AE981A7FDCBB53"]
+			icon: {
+				id: "galacticraft:coal_generator"
+			}
+			id: "74F6CD82A369736D"
+			rewards: [
+				{
+					count: 8
+					id: "5AA691E032562A8E"
+					item: {
+						count: 1
+						id: "ae2:silicon"
+					}
+					type: "item"
+				}
+				{
+					id: "4B8BD2E73B08AF98"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "50020B122DC79D1B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "2848C0EF7793BD56"
+					item: { count: 1, id: "galacticraft:coal_generator" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "69D94D80A4E683A1"
+					item: { count: 1, id: "galacticraft:circuit_fabricator" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.55d
+		}
+		{
+			dependencies: ["74F6CD82A369736D"]
+			icon: {
+				id: "galacticraft:basic_wafer"
+			}
+			id: "064B5862EE65FE20"
+			rewards: [
+				{
+					count: 32
+					id: "7707479A752FB5F1"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "414642DA17324649"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 3L
+					id: "772B56E4DAF30A7F"
+					item: { count: 1, id: "galacticraft:basic_wafer" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0BA4705FEB3DBCF1"
+					item: { count: 1, id: "galacticraft:advanced_wafer" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 3L
+					id: "0CC5670D6EC74F1D"
+					item: { count: 1, id: "galacticraft:blue_solar_wafer" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["08AE981A7FDCBB53"]
+			icon: {
+				id: "galacticraft:heavy_plating"
+			}
+			id: "542B388D451EF5D8"
+			rewards: [
+				{
+					count: 2
+					id: "42DBDF8DD49A1917"
+					item: {
+						count: 1
+						id: "galacticraft:heavy_plating"
+					}
+					type: "item"
+				}
+				{
+					id: "68728DCA31E2E094"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "210B0D4419FC5992"
+				item: { count: 1, id: "galacticraft:heavy_plating" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["08AE981A7FDCBB53"]
+			icon: {
+				id: "galacticraft:oxygen_mask"
+			}
+			id: "4BB559418650123D"
+			rewards: [
+				{
+					id: "10541BCF6C6147AD"
+					item: {
+						count: 1
+						id: "galacticraft:medium_oxygen_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "286221A7FD69407C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "3A18A8774398EAA0"
+					item: { count: 1, id: "galacticraft:oxygen_mask" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7F02777626144A76"
+					item: { count: 1, id: "galacticraft:oxygen_gear" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "5F566FCED31BE195"
+					item: { count: 1, id: "galacticraft:small_oxygen_tank" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.52d
+		}
+		{
+			dependencies: [
+				"4BB559418650123D"
+				"064B5862EE65FE20"
+			]
+			icon: {
+				id: "galacticraft:oxygen_collector"
+			}
+			id: "642D90B5F05929B7"
+			rewards: [
+				{
+					count: 8
+					id: "376A21FD2D1989E6"
+					item: {
+						count: 1
+						id: "galacticraft:fluid_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "15AF5AC93AF4D5A9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "225EB1FCA53DA20B"
+					item: { count: 1, id: "galacticraft:oxygen_collector" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "486A9ED771707B8D"
+					item: { count: 1, id: "galacticraft:oxygen_compressor" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "0422B6581DE455C2"
+					item: { count: 1, id: "galacticraft:fluid_tank" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.97d
+		}
+		{
+			dependencies: ["064B5862EE65FE20"]
+			icon: {
+				id: "galacticraft:refinery"
+			}
+			id: "055E7F429BA54E75"
+			rewards: [
+				{
+					id: "74A222BF5ACA1184"
+					item: {
+						count: 1
+						id: "galacticraft:fluid_canister"
+					}
+					type: "item"
+				}
+				{
+					id: "5DEBF38C37ABF9AF"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "56FC617AF206A0DA"
+					item: { count: 1, id: "galacticraft:refinery" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "50C61CDF341C4AB1"
+					item: { count: 1, id: "galacticraft:fuel_loader" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "73EC218BD9C6FC08"
+					item: { count: 1, id: "galacticraft:fluid_canister" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"064B5862EE65FE20"
+				"542B388D451EF5D8"
+			]
+			icon: {
+				id: "galacticraft:rocket_workbench"
+			}
+			id: "4F7CE9666DF92EED"
+			rewards: [
+				{
+					count: 4
+					id: "69B22C0E5D680424"
+					item: {
+						count: 1
+						id: "galacticraft:heavy_plating"
+					}
+					type: "item"
+				}
+				{
+					id: "59B321CFD714155A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "7D5BE29C438A6D25"
+				item: { count: 1, id: "galacticraft:rocket_workbench" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.45d
+		}
+		{
+			dependencies: ["4F7CE9666DF92EED"]
+			icon: {
+				id: "galacticraft:nose_cone"
+			}
+			id: "04AED3A15C7FC28A"
+			rewards: [
+				{
+					count: 2
+					id: "63CFD8E516F6CEA2"
+					item: {
+						count: 1
+						id: "galacticraft:heavy_plating"
+					}
+					type: "item"
+				}
+				{
+					id: "739B4959F7E5520D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "1A87CCFAE5263B98"
+					item: { count: 1, id: "galacticraft:tier_1_rocket_cone" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "7CE166531F6AF015"
+					item: { count: 1, id: "galacticraft:tier_1_rocket_fins" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7FB16905E81E89EE"
+					item: { count: 1, id: "galacticraft:tier_1_rocket_engine" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 7.52d
+		}
+		{
+			dependencies: ["04AED3A15C7FC28A"]
+			icon: {
+				id: "galacticraft:tier_1_rocket_body"
+			}
+			id: "249F9C9532B4A8B4"
+			rewards: [
+				{
+					id: "7F0DA68297BC40AF"
+					item: {
+						count: 1
+						id: "galacticraft:parachute"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "61C707EEC355C0A0"
+					item: {
+						count: 1
+						id: "galacticraft:cheese_cracker"
+					}
+					type: "item"
+				}
+				{
+					id: "61C603E07F495733"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "0B4C5AF8B2C6CBAE"
+					item: { count: 1, id: "galacticraft:tier_1_rocket_body" }
+					type: "item"
+				}
+				{
+					id: "649F9C9532B4A8BA"
+					item: { count: 1, id: "galacticraft:rocket" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 8.26d
+		}
+		{
+			dependencies: [
+				"055E7F429BA54E75"
+				"249F9C9532B4A8B4"
+			]
+			icon: {
+				id: "galacticraft:rocket_launch_pad"
+			}
+			id: "5D68ED35B852A145"
+			rewards: [
+				{
+					count: 9
+					id: "5AE241B767B3AAAB"
+					item: {
+						count: 1
+						id: "galacticraft:rocket_launch_pad"
+					}
+					type: "item"
+				}
+				{
+					id: "11E66C411235909F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 9L
+				id: "77234C8BB00963DF"
+				item: { count: 1, id: "galacticraft:rocket_launch_pad" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.26d
+		}
+		{
+			dependencies: [
+				"5D68ED35B852A145"
+				"642D90B5F05929B7"
+			]
+			icon: {
+				id: "galacticraft:parachute"
+			}
+			id: "503A0021AD36D9EB"
+			rewards: [
+				{
+					count: 16
+					id: "0665B73DA3C09B1C"
+					item: {
+						count: 1
+						id: "galacticraft:glowstone_torch"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5A8E8937CB99DF7C"
+					item: {
+						count: 1
+						id: "galacticraft:cheese_cracker"
+					}
+					type: "item"
+				}
+				{
+					id: "21BD0EFFE40F37F0"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "284E22A6E422CAB0"
+					item: { count: 1, id: "galacticraft:parachute" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0264CC204EE73F8B"
+					item: { count: 1, id: "galacticraft:white_flag" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "6CD50A5F980085A4"
+					item: { count: 1, id: "galacticraft:fluid_canister" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 8.26d
+		}
+		{
+			icon: {
+				id: "galacticraft:aluminum_ingot"
+			}
+			id: "18CC8258BDEDAE81"
+			rewards: [
+				{
+					count: 6
+					id: "1C52AC6C05AFB2EC"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "06C04F01A9B475AC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "69991481FEBF2FA6"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/aluminum)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.61d
+		}
+		{
+			dependencies: ["0766BA1C6225D496"]
+			icon: {
+				id: "ae2:silicon"
+			}
+			id: "0728D0EA8EDCD652"
+			rewards: [
+				{
+					count: 12
+					id: "6C2F3CF7930BCB67"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "6A4FCE4F94BF2A1B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "748E66F076B175AC"
+				item: { count: 1, id: "ae2:silicon" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.77d
+		}
+		{
+			dependencies: ["08AE981A7FDCBB53"]
+			icon: {
+				id: "galacticraft:tin_canister"
+			}
+			id: "5268580CA80F3D0A"
+			rewards: [
+				{
+					count: 4
+					id: "698950B58E35DED9"
+					item: {
+						count: 1
+						id: "galacticraft:compressed_tin"
+					}
+					type: "item"
+				}
+				{
+					id: "589D41C3D31EB7EB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "58519277BCDBD0F9"
+				item: { count: 1, id: "galacticraft:tin_canister" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.03d
+		}
+		{
+			dependencies: ["064B5862EE65FE20"]
+			icon: {
+				id: "galacticraft:basic_solar_panel"
+			}
+			id: "7B45C96A2D913F68"
+			rewards: [
+				{
+					count: 2
+					id: "5FEBD454375B5F2A"
+					item: {
+						count: 1
+						id: "galacticraft:blue_solar_wafer"
+					}
+					type: "item"
+				}
+				{
+					id: "5D0C156FF3CD4AA0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "798A720D00DC4DF4"
+				item: { count: 1, id: "galacticraft:basic_solar_panel" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["4BB559418650123D"]
+			icon: {
+				id: "galacticraft:glowstone_torch"
+			}
+			id: "523DD4441F451DC3"
+			rewards: [
+				{
+					count: 16
+					id: "3614D8A0D71642D4"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "78DBF37DE2CCB25C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "366D5EBFEBB13B29"
+				item: { count: 1, id: "galacticraft:glowstone_torch" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.97d
+		}
+		{
+			dependencies: ["4F7CE9666DF92EED"]
+			icon: {
+				id: "galacticraft:white_flag"
+			}
+			id: "4711E8908F9D2276"
+			rewards: [
+				{
+					count: 4
+					id: "1C0B35FAABBEC0F9"
+					item: {
+						count: 1
+						id: "galacticraft:cheese_cracker"
+					}
+					type: "item"
+				}
+				{
+					id: "49CF139E9BFB774B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "39ED9728EF3BD554"
+				item: { count: 1, id: "galacticraft:white_flag" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"503A0021AD36D9EB"
+				"18CC8258BDEDAE81"
+				"0728D0EA8EDCD652"
+				"5268580CA80F3D0A"
+				"7B45C96A2D913F68"
+				"523DD4441F451DC3"
+				"4711E8908F9D2276"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "7D994EF9C74C2328"
+			rewards: [
+				{
+					count: 8
+					id: "42A73C8B7B9E74EC"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "3A9DC6022F8F744B"
+					table_id: 3747084399358321733L
+					type: "choice"
+				}
+				{
+					id: "11E70824CD505840"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "0D07B5A5251883F8"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 8.26d
+		}
+	]
+}

@@ -1,0 +1,31 @@
+{
+	id: "3AFE961D83F895DF"
+	loot_size: 1
+	order_index: 34
+	rewards: [
+		{
+			count: 5
+			id: "1EAA9DF6FEE74064"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+		}
+		{
+			count: 6
+			id: "5074050B2320020B"
+			item: {
+				count: 1
+				id: "thaumcraft:thaumium_ingot"
+			}
+		}
+		{
+			count: 6
+			id: "411C16C2607F13CE"
+			item: {
+				count: 1
+				id: "botania:manasteel_ingot"
+			}
+		}
+	]
+}

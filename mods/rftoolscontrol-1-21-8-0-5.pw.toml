@@ -1,0 +1,8 @@
+name = "rftoolscontrol-1.21-8.0.5.jar"
+filename = "rftoolscontrol-1.21-8.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "387e9e61fb8c75d2f0f7c3d8822394075aacfb27"
+url = "https://edge.forgecdn.net/files/10625/183/rftoolscontrol-1.21-8.0.5.jar"

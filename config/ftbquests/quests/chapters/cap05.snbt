@@ -1,0 +1,466 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap05"
+	group: "5AF32FE2E530D420"
+	icon: {
+		id: "ic2:generator"
+	}
+	id: "3EDE9CBC794C1B7D"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2C20406FC4355FCF"]
+			icon: {
+				id: "ic2:resin"
+			}
+			id: "67CB1E1F06D18FDE"
+			rewards: [
+				{
+					count: 12
+					id: "19FA7E22F94780EE"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "19BCC9AF54F80547"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 6L
+				id: "28DC8030046433FA"
+				item: { count: 1, id: "ic2:resin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67CB1E1F06D18FDE"]
+			icon: {
+				id: "ic2:rubber"
+			}
+			id: "2BA0606DA59775AA"
+			rewards: [
+				{
+					count: 6
+					id: "7D83ABD21B2F092B"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "19CC47524D99EF52"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 6L
+				id: "11B648EFDC6B3F4B"
+				item: { count: 1, id: "ic2:rubber" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2BA0606DA59775AA"]
+			icon: {
+				id: "ic2:insulated_copper_cable"
+			}
+			id: "0E5CE6BE0436EFF0"
+			rewards: [
+				{
+					count: 12
+					id: "36BBB9781870E15E"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "4F203E4AB80E3670"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 6L
+				id: "43E03474C12E0B02"
+				item: { count: 1, id: "ic2:insulated_copper_cable" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E5CE6BE0436EFF0"]
+			icon: {
+				id: "ic2:circuit"
+			}
+			id: "270B2451847872E0"
+			rewards: [
+				{
+					count: 6
+					id: "144FE19B530F5BA1"
+					item: {
+						count: 1
+						id: "ic2:tin_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "73CC254136FB5214"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 3L
+				id: "5A5EC623FBECD7AD"
+				item: { count: 1, id: "ic2:circuit" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["270B2451847872E0"]
+			icon: {
+				id: "ic2:generator"
+			}
+			id: "4A4DF4971D297D16"
+			rewards: [
+				{
+					count: 24
+					id: "69543EDA402FB527"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "5F0CADC7E589EB11"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "0B44C895844CF785"
+				item: { count: 1, id: "ic2:generator" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A4DF4971D297D16"]
+			icon: {
+				id: "ic2:macerator"
+			}
+			id: "0D8304BB6C2053A5"
+			rewards: [
+				{
+					count: 8
+					id: "5452B7B01241E35B"
+					item: {
+						count: 1
+						id: "minecraft:iron_ore"
+					}
+					type: "item"
+				}
+				{
+					id: "33A422AF4C365F2C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "20B8FFA5CC659C0C"
+				item: { count: 1, id: "ic2:macerator" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D8304BB6C2053A5"]
+			icon: {
+				id: "ic2:electric_furnace"
+			}
+			id: "4EB886810F2A4960"
+			rewards: [
+				{
+					count: 8
+					id: "55F14996151027BC"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6DCEDE3E4D6FC20A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "7F9884CB3510EFE1"
+				item: { count: 1, id: "ic2:electric_furnace" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4EB886810F2A4960"]
+			icon: {
+				id: "ic2:batbox"
+			}
+			id: "5FC280B06699B560"
+			rewards: [
+				{
+					count: 16
+					id: "69C91CE0C6B57142"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6A9D4049E7525D5C"
+					item: {
+						count: 1
+						id: "ic2:tin_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "525ED9554B64D9F8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "52CEA992D9A6C567"
+				item: { count: 1, id: "ic2:batbox" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5FC280B06699B560"]
+			icon: {
+				id: "ic2:solar_generator"
+			}
+			id: "6E5AC7FA045CFFEE"
+			rewards: [
+				{
+					count: 8
+					id: "13A3590E5BB35F6B"
+					item: {
+						count: 1
+						id: "ic2:insulated_copper_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "17E116841426CFAC"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "677701EFDC577D76"
+				item: { count: 1, id: "ic2:solar_generator" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6E5AC7FA045CFFEE"]
+			icon: {
+				id: "minecraft:hopper"
+			}
+			id: "1807187471998BA2"
+			rewards: [
+				{
+					count: 10
+					id: "7B5B834292217FB1"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6131CAFC9C752599"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "50E82D89E43B74FF"
+				item: { count: 1, id: "minecraft:hopper" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1807187471998BA2"]
+			icon: {
+				id: "ic2:drill"
+			}
+			id: "3CF07B4CB6D80101"
+			rewards: [
+				{
+					count: 2
+					id: "53E2C144B069F215"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0537B6E8798A8C72"
+					item: {
+						count: 1
+						id: "ic2:rubber"
+					}
+					type: "item"
+				}
+				{
+					id: "5353464CFE260BC4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "2C1B17FD87C9EB48"
+				item: { count: 1, id: "ic2:drill" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3CF07B4CB6D80101"]
+			icon: {
+				id: "thermalexpansion:frame"
+			}
+			id: "35AC40FDD4441657"
+			rewards: [
+				{
+					count: 4
+					id: "15FD52DE045CAC80"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1FA34A0D58CE0DFF"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "667BDD12D19657EA"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "2C2CBFF3EA0D4B30"
+				item: { count: 1, id: "thermalexpansion:frame" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3CF07B4CB6D80101"]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "4629AD6F6F1A4ABA"
+			rewards: [
+				{
+					count: 8
+					id: "70329F38F7C57B92"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "0AB8567617D52F47"
+					table_id: 5241101737656606996L
+					type: "choice"
+				}
+				{
+					id: "0C2BF9DD0F0F1D68"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "3C812F5E5BCED503"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.48d
+		}
+	]
+}

@@ -1,0 +1,521 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap14"
+	group: "1C0F594E9FCCEEAD"
+	icon: {
+		id: "forestry:bee_house"
+	}
+	id: "166768916A1DF9AC"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "forestry:scoop"
+			}
+			id: "29B8AE5446793E4E"
+			rewards: [
+				{
+					count: 4
+					id: "472FF42E99578991"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					id: "2AA3F5F8B30D9F33"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "1413D8388FC326DA"
+				item: { count: 1, id: "forestry:scoop" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.61d
+		}
+		{
+			dependencies: ["29B8AE5446793E4E"]
+			icon: {
+				id: "forestry:princess_bee"
+			}
+			id: "00D693DD74AE89EE"
+			rewards: [
+				{
+					count: 16
+					id: "3415C5503246DE9F"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+				{
+					id: "2C1EEDBC0D3C70FC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "4B12DB1AB780781A"
+					item: { count: 1, id: "forestry:princess_bee" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "784697435F7FBFC7"
+					item: { count: 1, id: "forestry:drone_bee" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.45d
+		}
+		{
+			dependencies: ["00D693DD74AE89EE"]
+			icon: {
+				id: "forestry:bee_house"
+			}
+			id: "3BC1956BAEFAAB1A"
+			rewards: [
+				{
+					count: 2
+					id: "08CEF651FC06BF92"
+					item: {
+						count: 1
+						id: "forestry:untreated_frame"
+					}
+					type: "item"
+				}
+				{
+					id: "2E9921E706503FD0"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "4A3E0878519C5722"
+					item: { count: 1, id: "forestry:bee_house" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5B9B9022F0E358BD"
+					item: { count: 1, id: "forestry:honey_comb" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.45d
+		}
+		{
+			dependencies: ["3BC1956BAEFAAB1A"]
+			icon: {
+				id: "forestry:centrifuge"
+			}
+			id: "0F49146ACCF1496E"
+			rewards: [
+				{
+					count: 16
+					id: "2F15ED0995B8DBDD"
+					item: {
+						count: 1
+						id: "forestry:honey_drop"
+					}
+					type: "item"
+				}
+				{
+					id: "32E33D7F3CC74B4B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "39FE9EC8F0374821"
+					item: { count: 1, id: "forestry:centrifuge" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "1047AFB72E7DE7AE"
+					item: { count: 1, id: "forestry:honey_drop" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "03A91B862640D797"
+					item: { count: 1, id: "forestry:beeswax" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.45d
+		}
+		{
+			dependencies: ["0F49146ACCF1496E"]
+			icon: {
+				id: "forestry:carpenter"
+			}
+			id: "1540C46BF6F52CAC"
+			rewards: [
+				{
+					count: 3
+					id: "2334DB1B4A708104"
+					item: {
+						count: 1
+						id: "forestry:impregnated_frame"
+					}
+					type: "item"
+				}
+				{
+					id: "2E89800EA0171322"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "6CEDFEC2849FCD03"
+					item: { count: 1, id: "forestry:carpenter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "06C6E1C67474C092"
+					item: { count: 1, id: "forestry:apiary" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.68d
+		}
+		{
+			dependencies: ["3BC1956BAEFAAB1A"]
+			icon: {
+				id: "forestry:apiarists_hat"
+			}
+			id: "71BD34D58CE3C06D"
+			rewards: [
+				{
+					count: 4
+					id: "12E1C31F1046A35F"
+					item: {
+						count: 1
+						id: "forestry:woven_silk"
+					}
+					type: "item"
+				}
+				{
+					id: "068573063CAC0161"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "3E46B39C6BF1D1DC"
+					item: { count: 1, id: "forestry:apiarists_hat" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7190E7E674DDEB84"
+					item: { count: 1, id: "forestry:apiarists_shirt" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "66BB1CE758CD9779"
+					item: { count: 1, id: "forestry:apiarists_pants" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "642D75FB6E952E93"
+					item: { count: 1, id: "forestry:apiarists_shoes" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.94d
+		}
+		{
+			dependencies: ["1540C46BF6F52CAC"]
+			icon: {
+				id: "forestry:analyzer"
+			}
+			id: "37795B6E70D2C3A9"
+			rewards: [
+				{
+					count: 32
+					id: "0D1DD6FCD82C33E8"
+					item: {
+						count: 1
+						id: "forestry:honey_drop"
+					}
+					type: "item"
+				}
+				{
+					id: "42AD509251FE7EAE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "0E307CF40D6573CF"
+				item: { count: 1, id: "forestry:analyzer" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.32d
+		}
+		{
+			dependencies: ["37795B6E70D2C3A9"]
+			icon: {
+				id: "forestry:alveary_block"
+			}
+			id: "1F2EC0FD8518493A"
+			rewards: [
+				{
+					count: 16
+					id: "46BE540D7362B1B8"
+					item: {
+						count: 1
+						id: "forestry:royal_jelly"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4B19FB1A9C9A35ED"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "0338B027ADC74F7F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				count: 27L
+				id: "3CA6F99F53AAC832"
+				item: { count: 1, id: "forestry:alveary_block" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.32d
+		}
+		{
+			icon: {
+				id: "minecraft:poppy"
+			}
+			id: "23D372BA24AE8F81"
+			rewards: [
+				{
+					count: 16
+					id: "07493503B470EBDA"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "28C24A24CE932DE9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "71888C51AE5B12FB"
+					item: { count: 1, id: "minecraft:poppy" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "4D9CE0E448248CA1"
+					item: { count: 1, id: "minecraft:dandelion" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.13d
+		}
+		{
+			dependencies: ["3BC1956BAEFAAB1A"]
+			icon: {
+				id: "forestry:honey_comb"
+			}
+			id: "6E6B5F5FFE553C7B"
+			rewards: [
+				{
+					count: 4
+					id: "5D065CE83B5E8D54"
+					item: {
+						count: 1
+						id: "forestry:honey_drop"
+					}
+					type: "item"
+				}
+				{
+					id: "7E22563220C48AC7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 6L
+				id: "5044C72D2BB4DB5F"
+				item: { count: 1, id: "forestry:honey_comb" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.97d
+		}
+		{
+			dependencies: ["0F49146ACCF1496E"]
+			icon: {
+				id: "forestry:refractory_candle"
+			}
+			id: "0F917F07049EC95D"
+			rewards: [
+				{
+					count: 4
+					id: "06A716A9E22B465A"
+					item: {
+						count: 1
+						id: "forestry:beeswax"
+					}
+					type: "item"
+				}
+				{
+					id: "0BB3A6D803BF4408"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "0DC21335B69973DD"
+				item: { count: 1, id: "forestry:refractory_candle" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.16d
+		}
+		{
+			dependencies: ["0F49146ACCF1496E"]
+			icon: {
+				id: "forestry:honeyed_slice"
+			}
+			id: "0848FB3C9224246F"
+			rewards: [
+				{
+					count: 8
+					id: "156E2C93010F0AA7"
+					item: {
+						count: 1
+						id: "forestry:honey_drop"
+					}
+					type: "item"
+				}
+				{
+					id: "349C27B37D0234BD"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "69A35BC3EC8E3EFF"
+				item: { count: 1, id: "forestry:honeyed_slice" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.65d
+		}
+		{
+			dependencies: [
+				"1F2EC0FD8518493A"
+				"23D372BA24AE8F81"
+				"6E6B5F5FFE553C7B"
+				"0F917F07049EC95D"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "7C8133D3AE6900E4"
+			rewards: [
+				{
+					count: 8
+					id: "68DCA7D0BE16FA06"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "2D8FFB89FFBE7D9A"
+					table_id: 923788343539453584L
+					type: "choice"
+				}
+				{
+					id: "59084474954EA4D2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "7C9C9FED42CD3657"
+				type: "checkmark"
+			}]
+			x: 14.0d
+			y: 2.32d
+		}
+	]
+}

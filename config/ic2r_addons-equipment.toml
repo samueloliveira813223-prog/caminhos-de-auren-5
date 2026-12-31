@@ -1,0 +1,13 @@
+# Default: 8
+# Range: 1 ~ 16
+magnetRange = 8
+# Default: 64
+# Range: 1 ~ 256
+veinLimit = 64
+# Default: 128
+# Range: 1 ~ 512
+treeLimit = 128
+# Default: 400
+# Range: 20 ~ 1200
+portalLifetimeTicks = 400
+showHud = true

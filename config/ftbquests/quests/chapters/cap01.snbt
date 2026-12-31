@@ -1,0 +1,472 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap01"
+	group: "5AF32FE2E530D420"
+	icon: {
+		id: "minecraft:leather_boots"
+	}
+	id: "22EC842F4A92254C"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4798591E4C3D2514"]
+			icon: {
+				id: "minecraft:leather_boots"
+			}
+			id: "06331F7008FD3C36"
+			rewards: [
+				{
+					count: 4
+					id: "694011814606412A"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "25B1AEF661501A9E"
+					item: {
+						count: 1
+						id: "minecraft:apple"
+					}
+					type: "item"
+				}
+				{
+					id: "713F45A7EC70CD1E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				id: "29C4A6537349C5DE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06331F7008FD3C36"]
+			icon: {
+				id: "minecraft:dirt"
+			}
+			id: "35F8D25381D1DE6D"
+			rewards: [
+				{
+					count: 8
+					id: "3530FB10BDBF9A43"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "36A198B7DE8BC37A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "59B14F495C3FAFA9"
+					item: { count: 1, id: "minecraft:dirt" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "77EE48F8346DC0D1"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35F8D25381D1DE6D"]
+			icon: {
+				id: "minecraft:oak_planks"
+			}
+			id: "58AD88A22B7896F4"
+			rewards: [
+				{
+					count: 3
+					id: "291734CA61A26B0A"
+					item: {
+						count: 1
+						id: "minecraft:apple"
+					}
+					type: "item"
+				}
+				{
+					id: "18415BD0347A6EA2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "7C81A961BAD928F9"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:planks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "3607D557A1F84C88"
+					item: { count: 1, id: "minecraft:stick" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["58AD88A22B7896F4"]
+			icon: {
+				id: "minecraft:wooden_pickaxe"
+			}
+			id: "735403BDCF259DF3"
+			rewards: [
+				{
+					count: 16
+					id: "40C421210267A4E8"
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
+					type: "item"
+				}
+				{
+					id: "600BADF1D963FCD3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "05272F8A7549C257"
+				item: { count: 1, id: "minecraft:wooden_pickaxe" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["735403BDCF259DF3"]
+			icon: {
+				id: "minecraft:cobblestone"
+			}
+			id: "1D05E2A753A615B6"
+			rewards: [
+				{
+					count: 6
+					id: "3FCB97F7D53DBF02"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "4F7E887F7016D1A9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "30AB213F3218A2E4"
+				item: { count: 1, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D05E2A753A615B6"]
+			icon: {
+				id: "minecraft:stone_sword"
+			}
+			id: "3186E202F567C38B"
+			rewards: [
+				{
+					count: 4
+					id: "182B29B41C04C94F"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "2A297D01721E5870"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "0A0680F43F6365E6"
+					item: { count: 1, id: "minecraft:stone_sword" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "734C7FFEDA68D093"
+					item: { count: 1, id: "minecraft:stone_shovel" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3186E202F567C38B"]
+			icon: {
+				id: "minecraft:torch"
+			}
+			id: "38314DA50FCA9B14"
+			rewards: [
+				{
+					count: 8
+					id: "29DE4B5B68200370"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "18F4315AC0F0A870"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 24L
+				id: "46FA1B124FD54744"
+				item: { count: 1, id: "minecraft:torch" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.52d
+		}
+		{
+			dependencies: ["38314DA50FCA9B14"]
+			icon: {
+				id: "minecraft:oak_door"
+			}
+			id: "16B6F8FA5B29D85F"
+			rewards: [
+				{
+					count: 8
+					id: "545B21008D5230A2"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "28B389578E26A4FE"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					id: "12327C0256EE1109"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "21970AC265CCB6D1"
+					item: { count: 1, id: "minecraft:oak_door" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "72A05842C15E5BBC"
+					item: { count: 1, id: "minecraft:chest" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.52d
+		}
+		{
+			dependencies: ["16B6F8FA5B29D85F"]
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
+			id: "2D8FB60A2B99A181"
+			rewards: [
+				{
+					count: 12
+					id: "129D7ED8E18E69EF"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "1BA276ADFDACE38A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 3L
+				id: "1B14475DD014B2FD"
+				item: { count: 1, id: "minecraft:cooked_beef" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.52d
+		}
+		{
+			dependencies: ["2D8FB60A2B99A181"]
+			icon: {
+				id: "minecraft:white_bed"
+			}
+			id: "1B923E2E8E2DB280"
+			rewards: [
+				{
+					count: 4
+					id: "42C107F59D2B7537"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "748BF7669F0FCE3A"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "30DA30A2D2C6396F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				id: "7719693F090E17A7"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.52d
+		}
+		{
+			dependencies: ["1B923E2E8E2DB280"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "06F2D15E58AC8F0E"
+			rewards: [
+				{
+					count: 6
+					id: "10FCE0A0229EFF42"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "14FF0D5D5856900A"
+					item: {
+						count: 1
+						id: "minecraft:map"
+					}
+					type: "item"
+				}
+				{
+					id: "274288D0913ACFBE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "3CAB61ABCA20EDB7"
+				item: { count: 1, id: "minecraft:compass" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.52d
+		}
+		{
+			dependencies: ["06F2D15E58AC8F0E"]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "6F80FDE49AEFE387"
+			rewards: [
+				{
+					count: 8
+					id: "2842E90FAFB7707B"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "1E8E5B61FCF4A389"
+					table_id: 3204151540095431270L
+					type: "choice"
+				}
+				{
+					id: "7F724AFB4B9B20D0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "1B599911EFC410C6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.52d
+		}
+	]
+}

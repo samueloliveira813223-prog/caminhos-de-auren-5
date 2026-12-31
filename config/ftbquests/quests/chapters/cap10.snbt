@@ -1,0 +1,827 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap10"
+	group: "1C0F594E9FCCEEAD"
+	icon: {
+		id: "minecraft:wheat"
+	}
+	id: "04D8EC9A440A84C4"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "6EE2E0A71D03210D"
+			rewards: [
+				{
+					count: 32
+					id: "333758D9FA94CD5E"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "513578A4B46492DC"
+					item: {
+						count: 1
+						id: "minecraft:melon_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "4F3620C68935F7F6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "5600FBFD42B6A861"
+					item: { count: 1, id: "minecraft:wheat" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "5342889E33406C42"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "290C0156637C7B89"
+					item: { count: 1, id: "minecraft:potato" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.81d
+		}
+		{
+			dependencies: ["6EE2E0A71D03210D"]
+			icon: {
+				id: "excessive_utilities:watering_can"
+			}
+			id: "3A0988EFD1AA1032"
+			rewards: [
+				{
+					count: 32
+					id: "22F78228CEB1D06F"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "25074613E9C4B10E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "1845BE0213E20D8B"
+				item: { count: 1, id: "excessive_utilities:watering_can" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6EE2E0A71D03210D"]
+			icon: {
+				id: "minecraft:oak_fence"
+			}
+			id: "7D74312605E108DB"
+			rewards: [
+				{
+					count: 64
+					id: "3905F2F7F0CBC493"
+					item: {
+						count: 1
+						id: "minecraft:wheat"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "503B0845207AE276"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "249969A71AFBB6E9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "4FBAFD07600E2E1D"
+					item: { count: 1, id: "minecraft:oak_fence" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "7A986FF47306A529"
+					item: { count: 1, id: "minecraft:oak_fence_gate" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "1481200FA24A0B3A"
+					item: { count: 1, id: "minecraft:egg" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "2FA74F5A473EDDCB"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:wool)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "5D5302DB06442DF2"
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -3.52d
+		}
+		{
+			dependencies: ["6EE2E0A71D03210D"]
+			icon: {
+				id: "pamhc2foodcore:potitem"
+			}
+			id: "1F7E99F41CAB61C9"
+			rewards: [
+				{
+					count: 16
+					id: "74A2B594FDEFB198"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "34A8CE5175406119"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+				{
+					id: "2C1C3C8C7FBD49BE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "6B1721528C5C6DBE"
+					item: { count: 1, id: "pamhc2foodcore:potitem" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5784D3BEDC442A89"
+					item: { count: 1, id: "pamhc2foodcore:skilletitem" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7AAE99723F9692A0"
+					item: { count: 1, id: "pamhc2foodcore:cuttingboarditem" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1ED781F53F9C297B"
+					item: { count: 1, id: "pamhc2foodcore:mixingbowlitem" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.94d
+		}
+		{
+			dependencies: ["1F7E99F41CAB61C9"]
+			icon: {
+				id: "pamhc2foodcore:basichamburgeritem"
+			}
+			id: "63B76286B7C09849"
+			rewards: [
+				{
+					count: 4
+					id: "18AFE1E8C77AF7AC"
+					item: {
+						count: 1
+						id: "pamhc2foodextended:pepperonipizzaitem"
+					}
+					type: "item"
+				}
+				{
+					id: "59C7A410391375A8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "74F6D2E036D26CF1"
+					item: { count: 1, id: "pamhc2foodcore:basichamburgeritem" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "551B4D6B9DEBED54"
+					item: { count: 1, id: "pamhc2foodcore:applepieitem" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.77d
+		}
+		{
+			dependencies: ["63B76286B7C09849"]
+			icon: {
+				id: "pamhc2foodextended:beefwellingtonitem"
+			}
+			id: "49F57B0E453A00E8"
+			rewards: [
+				{
+					count: 4
+					id: "4C13D68043E18820"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "66B67B6CD6D9EE15"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+				{
+					id: "2FC129595CD32A15"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "61DF5E28CB9F439D"
+					item: { count: 1, id: "pamhc2foodextended:beefwellingtonitem" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7FAAC43D7DEB224C"
+					item: { count: 1, id: "pamhc2foodextended:supremepizzaitem" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5DB45AE1AC72D991"
+					item: { count: 1, id: "pamhc2foodcore:fruitsaladitem" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.06d
+		}
+		{
+			dependencies: ["7D74312605E108DB"]
+			icon: {
+				id: "storagedrawers:oak_full_drawers_1"
+			}
+			id: "5A816B066CAC5B26"
+			rewards: [
+				{
+					count: 4
+					id: "32EA19B0C9BB2BB9"
+					item: {
+						count: 1
+						id: "storagedrawers:oak_full_drawers_1"
+					}
+					type: "item"
+				}
+				{
+					id: "25B0E2AAD60EB3DC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "2AB11A1059046703"
+					item: { count: 1, id: "storagedrawers:oak_full_drawers_1" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0C4FBAE963377318"
+					item: { count: 1, id: "storagedrawers:controller" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -3.16d
+		}
+		{
+			dependencies: ["7D74312605E108DB"]
+			icon: {
+				id: "industrialforegoing:machine_frame_pity"
+			}
+			id: "1588218AAA8C8D36"
+			rewards: [
+				{
+					count: 16
+					id: "2F04E0F0EC7DA2E0"
+					item: {
+						count: 1
+						id: "industrialforegoing:fertilizer"
+					}
+					type: "item"
+				}
+				{
+					id: "215956ECA856A066"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "33A4FF585EBE54CC"
+					item: { count: 1, id: "industrialforegoing:machine_frame_pity" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "239F47EBF97CCBF1"
+					item: { count: 1, id: "industrialforegoing:plant_sower" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2C0BACC9F3A8806E"
+					item: { count: 1, id: "industrialforegoing:plant_gatherer" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -7.81d
+		}
+		{
+			dependencies: ["1588218AAA8C8D36"]
+			icon: {
+				id: "industrialforegoing:animal_rancher"
+			}
+			id: "38D45EE576F6C59C"
+			rewards: [
+				{
+					count: 64
+					id: "0AB736A3A8140279"
+					item: {
+						count: 1
+						id: "minecraft:wheat"
+					}
+					type: "item"
+				}
+				{
+					id: "2C7CA596E39E5DAE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "167FC1C3893CB9C7"
+					item: { count: 1, id: "industrialforegoing:animal_rancher" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "46F148BD95C364D1"
+					item: { count: 1, id: "industrialforegoing:animal_feeder" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "08881515645CC8B1"
+					item: { count: 1, id: "industrialforegoing:animal_baby_separator" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.9d
+		}
+		{
+			dependencies: ["38D45EE576F6C59C"]
+			icon: {
+				id: "industrialforegoing:mob_imprisonment_tool"
+			}
+			id: "098773AB20232CA9"
+			rewards: [
+				{
+					count: 4
+					id: "4BEE763EA5E0BBB9"
+					item: {
+						count: 1
+						id: "industrialforegoing:mob_imprisonment_tool"
+					}
+					type: "item"
+				}
+				{
+					id: "3B05513FFB8AFD71"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				consume_items: false
+				id: "14D94537F890C1D4"
+				item: { count: 1, id: "industrialforegoing:mob_imprisonment_tool" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.35d
+		}
+		{
+			dependencies: ["3A0988EFD1AA1032"]
+			icon: {
+				id: "agricraft:wooden_crop_sticks"
+			}
+			id: "3357DCBAAFC61E5D"
+			rewards: [
+				{
+					count: 16
+					id: "62104597263E7C4A"
+					item: {
+						count: 1
+						id: "agricraft:wooden_crop_sticks"
+					}
+					type: "item"
+				}
+				{
+					id: "2FC17E80FE6981B2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "6005F94A6DE44EF5"
+				item: { count: 1, id: "agricraft:wooden_crop_sticks" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.65d
+		}
+		{
+			dependencies: ["1588218AAA8C8D36"]
+			icon: {
+				id: "create:mechanical_harvester"
+			}
+			id: "64F2EEF4DAF9C171"
+			rewards: [
+				{
+					count: 32
+					id: "40D7E9B3F098C98A"
+					item: {
+						count: 1
+						id: "forestry:fertilizer"
+					}
+					type: "item"
+				}
+				{
+					id: "7AE07E7F18A1A419"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "0FC3187AEFF28714"
+					item: { count: 1, id: "create:mechanical_harvester" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "5F2FA31B917948CC"
+					item: { count: 1, id: "forestry:fertilizer" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -6.58d
+		}
+		{
+			icon: {
+				id: "pamhc2crops:shadedgarden"
+			}
+			id: "42DD83505DE114A1"
+			rewards: [
+				{
+					count: 24
+					id: "2C1539EEE948AEEB"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "289FA7C176B8F9BD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				id: "5AA43B8F03A39BF7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.32d
+		}
+		{
+			dependencies: ["1F7E99F41CAB61C9"]
+			icon: {
+				id: "pamhc2foodcore:cuttingboarditem"
+			}
+			id: "41357C321FF9689C"
+			rewards: [
+				{
+					count: 8
+					id: "267285F89BA8FD25"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2D6CA83DDA9E5787"
+					item: {
+						count: 1
+						id: "minecraft:potato"
+					}
+					type: "item"
+				}
+				{
+					id: "501BDACE736540F6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "0A4F2FD3B7D309C4"
+				item: { count: 1, id: "pamhc2foodcore:cuttingboarditem" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -0.19d
+		}
+		{
+			dependencies: ["1F7E99F41CAB61C9"]
+			icon: {
+				id: "pamhc2foodcore:doughitem"
+			}
+			id: "2343F339A244FE35"
+			rewards: [
+				{
+					count: 12
+					id: "572C8BEA66EE14C3"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "59496813C31DA4BE"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+				{
+					id: "11C81604C065C107"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "1577363ADD9E6028"
+				item: { count: 1, id: "pamhc2foodcore:doughitem" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.29d
+		}
+		{
+			dependencies: ["63B76286B7C09849"]
+			icon: {
+				id: "pamhc2foodcore:cheeseitem"
+			}
+			id: "7BDBCC762EE9EFBE"
+			rewards: [
+				{
+					id: "5115FFF69DAAC0EC"
+					item: {
+						count: 1
+						id: "minecraft:milk_bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "2F671FDAEF67B880"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 3L
+				id: "2DF39AF3F27FDCAE"
+				item: { count: 1, id: "pamhc2foodcore:cheeseitem" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.42d
+		}
+		{
+			dependencies: ["49F57B0E453A00E8"]
+			icon: {
+				id: "pamhc2foodextended:pancakesitem"
+			}
+			id: "662CDA3E1CFA6B8B"
+			rewards: [
+				{
+					count: 2
+					id: "550B69A8C5997267"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "5FEF6712FE7C3023"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "2E8F0105927FC25A"
+				item: { count: 1, id: "pamhc2foodextended:pancakesitem" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.87d
+		}
+		{
+			dependencies: ["7D74312605E108DB"]
+			icon: {
+				id: "minecraft:hay_block"
+			}
+			id: "1885E0D2D7151E83"
+			rewards: [
+				{
+					count: 2
+					id: "3AFE3051F448C5F6"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
+				}
+				{
+					id: "39A2B80F9C4FEBBB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "313835C5C1A36BD9"
+				item: { count: 1, id: "minecraft:hay_block" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.68d
+		}
+		{
+			dependencies: [
+				"5A816B066CAC5B26"
+				"098773AB20232CA9"
+				"3357DCBAAFC61E5D"
+				"42DD83505DE114A1"
+				"41357C321FF9689C"
+				"2343F339A244FE35"
+				"7BDBCC762EE9EFBE"
+				"662CDA3E1CFA6B8B"
+				"1885E0D2D7151E83"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "51C35DC04138D80D"
+			rewards: [
+				{
+					count: 8
+					id: "32F0B45F6F4AF8E1"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "7B1C21CF7F961F37"
+					table_id: 5179494769720242711L
+					type: "choice"
+				}
+				{
+					id: "3BF1212EBFC15269"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "3D57846E7679CAF8"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: -1.61d
+		}
+	]
+}

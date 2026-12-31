@@ -1,0 +1,8 @@
+name = "TC-Redstone-1.21.1-Neoforge-3.2.6.jar"
+filename = "TC-Redstone-1.21.1-Neoforge-3.2.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e58912506167a4e9e8689182c1d6a84199024aaf"
+url = "https://cdn.modrinth.com/data/rMlghquR/versions/3yfasze8/TC-Redstone-1.21.1-Neoforge-3.2.6.jar"

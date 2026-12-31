@@ -1,0 +1,8 @@
+name = "mcjtylib-1.21-9.0.24.jar"
+filename = "mcjtylib-1.21-9.0.24.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aa8e59be5710fad7b80567eb77dc0e40d81d5cb6"
+url = "https://edge.forgecdn.net/files/10644/549/mcjtylib-1.21-9.0.24.jar"

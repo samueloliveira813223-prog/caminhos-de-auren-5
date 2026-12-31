@@ -1,0 +1,8 @@
+name = "magicbees-neoforge-1.21.1-1.0.5.jar"
+filename = "magicbees-neoforge-1.21.1-1.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "553b9e34dc5a2120f361673f4a97bec82bb44735"
+url = "https://edge.forgecdn.net/files/9407/748/magicbees-neoforge-1.21.1-1.0.5.jar"

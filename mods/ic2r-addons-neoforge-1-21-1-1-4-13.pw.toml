@@ -1,0 +1,8 @@
+name = "ic2r-addons-neoforge-1.21.1-1.4.13.jar"
+filename = "ic2r-addons-neoforge-1.21.1-1.4.13.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "85135a04c762ae843da6e6edeaeee252f1bdf004"
+url = "https://github.com/Igoryok95/IC2R-Addons/releases/download/1.4.13/ic2r-addons-neoforge-1.21.1-1.4.13.jar"

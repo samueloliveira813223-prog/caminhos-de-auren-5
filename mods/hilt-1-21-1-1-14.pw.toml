@@ -1,0 +1,8 @@
+name = "Hilt-1.21.1-1.14.jar"
+filename = "Hilt-1.21.1-1.14.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d85800239aa3c6d42789d1d915274b0c9ebe8e47"
+url = "https://edge.forgecdn.net/files/8731/944/Hilt-1.21.1-1.14.jar"

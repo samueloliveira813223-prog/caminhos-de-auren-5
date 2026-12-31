@@ -1,0 +1,568 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap19"
+	group: "3F15C8E7191438BD"
+	icon: {
+		id: "erebus:gaeankeystone"
+	}
+	id: "4AF1313A155700BE"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0A4DC678075DF6A6"]
+			icon: {
+				id: "erebus:gaeankeystone"
+			}
+			id: "1A9D0C0670274E23"
+			rewards: [
+				{
+					count: 16
+					id: "60FDC94F15327DFA"
+					item: {
+						count: 1
+						id: "minecraft:oak_leaves"
+					}
+					type: "item"
+				}
+				{
+					id: "25F144987DC8764D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "50BC5BB1C8C70382"
+					item: { count: 1, id: "erebus:gaeankeystone" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "13EAD0D2FE8A6C8D"
+					item: { count: 1, id: "erebus:portalactivator" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -0.52d
+		}
+		{
+			dependencies: ["1A9D0C0670274E23"]
+			icon: {
+				id: "erebus:gaeankeystone"
+			}
+			id: "0F617E44E235BFE4"
+			rewards: [
+				{
+					count: 32
+					id: "5C6A3ABBFE73C18B"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "0BA2311C3541F25A"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "157399608C9B022A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				dimension: "erebus:erebus"
+				id: "38C4CF210FE07748"
+				type: "dimension"
+			}]
+			x: 2.0d
+			y: -0.52d
+		}
+		{
+			dependencies: ["0F617E44E235BFE4"]
+			icon: {
+				id: "erebus:spraycan"
+			}
+			id: "29B4C85F542B9CFA"
+			rewards: [
+				{
+					id: "679C949A79503CAF"
+					item: {
+						count: 1
+						id: "erebus:spraycan"
+					}
+					type: "item"
+				}
+				{
+					id: "332D1CC43EEAC502"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "74EA3CD3774D5D2A"
+				item: { count: 1, id: "erebus:spraycan" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.94d
+		}
+		{
+			dependencies: ["0F617E44E235BFE4"]
+			icon: {
+				id: "erebus:materials"
+			}
+			id: "169BB1F10D1A5CB1"
+			rewards: [
+				{
+					count: 8
+					id: "782B5A4236CC489C"
+					item: {
+						count: 1
+						id: "erebus:materials"
+					}
+					type: "item"
+				}
+				{
+					id: "4A07649D733EE541"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "4A4586D576ACBE1C"
+					item: { count: 1, id: "erebus:materials" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1197E0713AE3AD54"
+					item: { count: 1, id: "erebus:chestplateexo" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.19d
+		}
+		{
+			dependencies: ["0F617E44E235BFE4"]
+			icon: {
+				id: "erebus:jade"
+			}
+			id: "2B33F3D778C61AD4"
+			rewards: [
+				{
+					count: 4
+					id: "5E06CBB660E80EDC"
+					item: {
+						count: 1
+						id: "erebus:jade"
+					}
+					type: "item"
+				}
+				{
+					id: "0967416B48BE33FA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 6L
+					id: "03093730A5071556"
+					item: { count: 1, id: "erebus:jade" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "41E25615192CE023"
+					item: { count: 1, id: "erebus:pickaxejade" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.77d
+		}
+		{
+			dependencies: ["169BB1F10D1A5CB1"]
+			icon: {
+				id: "erebus:compoundgoggles"
+			}
+			id: "76CA6434099CCFFD"
+			rewards: [
+				{
+					count: 4
+					id: "69653A070F65CB6C"
+					item: {
+						count: 1
+						id: "erebus:bioluminescence"
+					}
+					type: "item"
+				}
+				{
+					id: "7BFA05D8080D664C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "338D19628CB23EEA"
+				item: { count: 1, id: "erebus:compoundgoggles" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.48d
+		}
+		{
+			dependencies: ["169BB1F10D1A5CB1"]
+			icon: {
+				id: "erebus:armorglider"
+			}
+			id: "30374F5F69A58794"
+			rewards: [
+				{
+					count: 4
+					id: "06840F6229ED60D8"
+					item: {
+						count: 1
+						id: "erebus:dragonfly_wing"
+					}
+					type: "item"
+				}
+				{
+					id: "6CCD13224ED29833"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "71BB470021F7ABB4"
+				item: { count: 1, id: "erebus:armorglider" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2B33F3D778C61AD4"]
+			icon: {
+				id: "erebus:altar_fragment"
+			}
+			id: "39B65CF0B843528E"
+			rewards: [
+				{
+					count: 8
+					id: "238F41BF64CD70CD"
+					item: {
+						count: 1
+						id: "erebus:altar_fragment"
+					}
+					type: "item"
+				}
+				{
+					id: "755D22AD44722F19"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "71DE68065A4CB50B"
+					item: { count: 1, id: "erebus:altar_fragment" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "128E75E5D0F534CA"
+					item: { count: 1, id: "erebus:altarbase" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.97d
+		}
+		{
+			dependencies: [
+				"76CA6434099CCFFD"
+				"2B33F3D778C61AD4"
+			]
+			icon: {
+				id: "erebus:tarantula_leg"
+			}
+			id: "08192C5E5C3DAD10"
+			rewards: [
+				{
+					count: 6
+					id: "7D67C2AC57273674"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "718B6F1C1814ECEF"
+					item: {
+						count: 1
+						id: "erebus:supernatural_velocity"
+					}
+					type: "item"
+				}
+				{
+					id: "76014337A831F0C8"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				entity: "erebus:tarantulaminiboss"
+				id: "6F49F52D36DAEA70"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: -0.13d
+		}
+		{
+			dependencies: ["08192C5E5C3DAD10"]
+			icon: {
+				id: "erebus:soul_crystal"
+			}
+			id: "1E2049F4D523F138"
+			rewards: [
+				{
+					id: "064A466F5860AB15"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1252DA79D32A33A1"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "490D14EF35620DC2"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				entity: "erebus:antlionboss"
+				id: "3353ACC35FC027CA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.0d
+			y: -0.13d
+		}
+		{
+			dependencies: ["0F617E44E235BFE4"]
+			icon: {
+				id: "erebus:umberstone"
+			}
+			id: "5B6538A93BB883C0"
+			rewards: [
+				{
+					count: 24
+					id: "55C5DAAA96A30F15"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "3EB03A995F269E65"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "6823DA9E9AE1A5E6"
+				item: { count: 1, id: "erebus:umberstone" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.29d
+		}
+		{
+			dependencies: ["169BB1F10D1A5CB1"]
+			icon: {
+				id: "erebus:materials"
+			}
+			id: "4AEF09044D09C200"
+			rewards: [
+				{
+					count: 12
+					id: "08965EAC5A4E85AF"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "5A93FA81AAE1919C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "3FC3142B05CDF3BC"
+				item: { count: 1, id: "erebus:materials" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.48d
+		}
+		{
+			dependencies: ["2B33F3D778C61AD4"]
+			icon: {
+				id: "erebus:amber"
+			}
+			id: "2520B86780B8BE1C"
+			rewards: [
+				{
+					count: 2
+					id: "230097E5163E3F06"
+					item: {
+						count: 1
+						id: "erebus:jade"
+					}
+					type: "item"
+				}
+				{
+					id: "5D729594579DE5C5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "0F9707D199834D6F"
+				item: { count: 1, id: "erebus:amber" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.45d
+		}
+		{
+			dependencies: ["2520B86780B8BE1C"]
+			icon: {
+				id: "erebus:jarohoney"
+			}
+			id: "42B028889B3D8823"
+			rewards: [
+				{
+					count: 2
+					id: "184F52FE9F26C042"
+					item: {
+						count: 1
+						id: "erebus:jade"
+					}
+					type: "item"
+				}
+				{
+					id: "58DE355B83DC8322"
+					type: "xp"
+					xp: 15
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "2CEDBE10A7AB1C37"
+				item: { count: 1, id: "erebus:jarohoney" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.9d
+		}
+		{
+			dependencies: [
+				"30374F5F69A58794"
+				"39B65CF0B843528E"
+				"1E2049F4D523F138"
+				"5B6538A93BB883C0"
+				"4AEF09044D09C200"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "5FC24FE8B5DC4551"
+			rewards: [
+				{
+					count: 8
+					id: "12A675E5CB464EF5"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "0210DE04C8D535C4"
+					table_id: 3407069467855126853L
+					type: "choice"
+				}
+				{
+					id: "206BBC5C8F63212D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "6B5D8B91207B8E6F"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: -0.13d
+		}
+	]
+}

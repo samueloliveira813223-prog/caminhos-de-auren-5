@@ -1,0 +1,8 @@
+name = "industrialforegoing-1.21-3.6.40.jar"
+filename = "industrialforegoing-1.21-3.6.40.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "09c02a1bbc87dfce2d3672049a41492dc83cf7b7"
+url = "https://cdn.modrinth.com/data/lWxpUd04/versions/6gPw1w5Z/industrialforegoing-1.21-3.6.40.jar"

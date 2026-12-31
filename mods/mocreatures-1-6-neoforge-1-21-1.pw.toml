@@ -1,0 +1,8 @@
+name = "mocreatures-1.6-neoforge-1.21.1.jar"
+filename = "mocreatures-1.6-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9d839a854024108b3452cdef79a436946fbaf3c6"
+url = "https://edge.forgecdn.net/files/9558/755/mocreatures-1.6-neoforge-1.21.1.jar"

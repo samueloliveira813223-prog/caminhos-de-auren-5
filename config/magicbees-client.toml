@@ -1,0 +1,4 @@
+#Render the contained bee in the Effect Jar.
+fancyJarRenderer = true
+#Use the legacy Effect Jar model when the modern renderer supports it.
+oldJarmodel = false

@@ -1,0 +1,640 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cap32"
+	group: "126840536B7F5957"
+	icon: {
+		id: "botania:lexicon"
+	}
+	id: "33B2465A013670C8"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "botania:lexicon"
+			}
+			id: "0F6E170908FE0B75"
+			rewards: [
+				{
+					count: 8
+					id: "597BA14D906C7B3F"
+					item: {
+						count: 1
+						id: "botania:fertilizer"
+					}
+					type: "item"
+				}
+				{
+					id: "1A0E0EBAA4835EDE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "38753006CC24A3BA"
+					item: { count: 1, id: "botania:white_petal" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2110C42D64294CEB"
+					item: { count: 1, id: "botania:lexicon" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0F6E170908FE0B75"]
+			icon: {
+				id: "botania:apothecary_default"
+			}
+			id: "2C2A6C224F545D7B"
+			rewards: [
+				{
+					count: 16
+					id: "05257B1E421FA084"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "2A4A42FA88AE0799"
+					item: {
+						count: 1
+						id: "minecraft:water_bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "62106A3DE2491DE7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "0E99B97CF0FB23E9"
+				item: { count: 1, id: "botania:apothecary_default" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C2A6C224F545D7B"]
+			icon: {
+				id: "botania:livingrock"
+			}
+			id: "1031C4F83927C3FC"
+			rewards: [
+				{
+					count: 8
+					id: "2E9FDE99265CCDB3"
+					item: {
+						count: 1
+						id: "botania:livingrock"
+					}
+					type: "item"
+				}
+				{
+					id: "10051CA2ADD73548"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "3FABC7AC7BA9D521"
+					item: { count: 1, id: "botania:livingrock" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "2126988DB4693025"
+					item: { count: 1, id: "botania:livingwood" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.74d
+		}
+		{
+			dependencies: ["1031C4F83927C3FC"]
+			icon: {
+				id: "botania:twig_wand"
+			}
+			id: "64CF465F904FF73D"
+			rewards: [
+				{
+					count: 32
+					id: "798D43A872DFB521"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "3F508AEF0B42B261"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					id: "4A90B8541D36C47A"
+					item: { count: 1, id: "botania:twig_wand" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6E0FFD1BA4D67A0B"
+					item: { count: 1, id: "botania:mana_spreader" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "279C0BE852D6161B"
+					item: { count: 1, id: "botania:mana_pool" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64CF465F904FF73D"]
+			icon: {
+				id: "botania:manasteel_ingot"
+			}
+			id: "12972F273CD84917"
+			rewards: [
+				{
+					count: 4
+					id: "14EB56CDE7465CF5"
+					item: {
+						count: 1
+						id: "botania:manasteel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "681F636AD7A8425F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "30ED8B84D69328EA"
+					item: { count: 1, id: "botania:manasteel_ingot" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3A29C3871EF6690B"
+					item: { count: 1, id: "botania:mana_diamond" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "77F8EF3F50E7373D"
+					item: { count: 1, id: "botania:mana_pearl" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12972F273CD84917"]
+			icon: {
+				id: "botania:runic_altar"
+			}
+			id: "16D3AC497206AAA3"
+			rewards: [
+				{
+					count: 16
+					id: "4733D13E1B332C63"
+					item: {
+						count: 1
+						id: "botania:livingrock"
+					}
+					type: "item"
+				}
+				{
+					id: "48BD61F8CD9C3058"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "540BEC8FB0D18DAF"
+					item: { count: 1, id: "botania:runic_altar" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "45DD3967D13FA2EA"
+					item: { count: 1, id: "botania:rune_water" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6ED4FBC04498968D"
+					item: { count: 1, id: "botania:rune_fire" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "46EFD8CAA69C81AE"
+					item: { count: 1, id: "botania:rune_earth" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0CC4E880BD69B14D"
+					item: { count: 1, id: "botania:rune_air" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["16D3AC497206AAA3"]
+			icon: {
+				id: "botania:terra_plate"
+			}
+			id: "6CABAA29BF22D363"
+			rewards: [
+				{
+					count: 2
+					id: "3D9D3099E57C8BF1"
+					item: {
+						count: 1
+						id: "botania:mana_diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "7FF778223346751C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "79740CE00B763FD7"
+					item: { count: 1, id: "botania:terra_plate" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "06CC0560C78B3947"
+					item: { count: 1, id: "botania:terrasteel_ingot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.48d
+		}
+		{
+			dependencies: ["6CABAA29BF22D363"]
+			icon: {
+				id: "botania:alfheim_portal"
+			}
+			id: "5ADCE0D82F8AE6AD"
+			rewards: [
+				{
+					count: 4
+					id: "769F22D6255CED84"
+					item: {
+						count: 1
+						id: "botania:elementium_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "0608C8F4E2807252"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [
+				{
+					consume_items: false
+					id: "0DCBAA1617C8EBA1"
+					item: { count: 1, id: "botania:alfheim_portal" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "6556A4E724A27098"
+					item: { count: 1, id: "botania:elementium_ingot" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 5.48d
+		}
+		{
+			dependencies: ["5ADCE0D82F8AE6AD"]
+			icon: {
+				id: "botania:life_essence"
+			}
+			id: "19F112889DCFE7D3"
+			rewards: [
+				{
+					id: "44E39B8F516C8A81"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "275D201E3971739E"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "59E1931D8C8A946D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			size: 1.03d
+			tasks: [{
+				entity: "botania:doppleganger"
+				id: "49B8FF734200F0A0"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 5.48d
+		}
+		{
+			icon: {
+				id: "botania:white_mystical_flower"
+			}
+			id: "60DBBCA27E0C71EB"
+			rewards: [
+				{
+					count: 24
+					id: "570A6585287AADD2"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "56A7457CC6F5A930"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				id: "4B54BA96DF90ADEE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["0F6E170908FE0B75"]
+			icon: {
+				id: "minecraft:bowl"
+			}
+			id: "70A88789FADA841A"
+			rewards: [
+				{
+					count: 4
+					id: "4E64906258E62DB4"
+					item: {
+						count: 1
+						id: "botania:white_petal"
+					}
+					type: "item"
+				}
+				{
+					id: "14C82580FA63F70E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "4FD636C9C6882042"
+				item: { count: 1, id: "minecraft:bowl" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["1031C4F83927C3FC"]
+			icon: {
+				id: "botania:livingrock"
+			}
+			id: "5AB83AB7A03219F3"
+			rewards: [
+				{
+					count: 16
+					id: "1EC99212CB24289D"
+					item: {
+						count: 1
+						id: "minecraft:stone"
+					}
+					type: "item"
+				}
+				{
+					id: "15DA24B18CF4D1C5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "7695A8020627170D"
+				item: { count: 1, id: "botania:livingrock" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["64CF465F904FF73D"]
+			icon: {
+				id: "botania:lens_normal"
+			}
+			id: "137752EE84ADF096"
+			rewards: [
+				{
+					count: 2
+					id: "12B2580038F89A9C"
+					item: {
+						count: 1
+						id: "botania:manasteel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "7FE0C5A319B58A66"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "59537BD35D098A48"
+				item: { count: 1, id: "botania:lens_normal" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.48d
+		}
+		{
+			dependencies: ["12972F273CD84917"]
+			icon: {
+				id: "botania:manasteel_pick"
+			}
+			id: "058DE445DA9B1CA4"
+			rewards: [
+				{
+					id: "2AE821F4D49D0184"
+					item: {
+						count: 1
+						id: "botania:mana_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "7B552F8AD171DC9B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "11EB10459F4F68A8"
+				item: { count: 1, id: "botania:manasteel_pick" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.48d
+		}
+		{
+			dependencies: ["12972F273CD84917"]
+			icon: {
+				id: "botania:mana_tablet"
+			}
+			id: "13EAD2108006A879"
+			rewards: [
+				{
+					id: "1B84221468793D8D"
+					item: {
+						count: 1
+						id: "botania:mana_diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "0AC5D559069C6ED3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 0.77d
+			tasks: [{
+				consume_items: false
+				id: "68E153C3D517BB45"
+				item: { count: 1, id: "botania:mana_tablet" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.97d
+		}
+		{
+			dependencies: [
+				"19F112889DCFE7D3"
+				"60DBBCA27E0C71EB"
+				"70A88789FADA841A"
+				"5AB83AB7A03219F3"
+				"137752EE84ADF096"
+				"058DE445DA9B1CA4"
+				"13EAD2108006A879"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "3DF48B7030731DBB"
+			rewards: [
+				{
+					count: 8
+					id: "55EEAAC39553CFF0"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "32737BAEE5917A87"
+					table_id: 475923059615293387L
+					type: "choice"
+				}
+				{
+					id: "19541B45DE459749"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.29d
+			tasks: [{
+				id: "3A599857EA1AEDF4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.48d
+		}
+	]
+}

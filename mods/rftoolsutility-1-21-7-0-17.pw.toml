@@ -1,0 +1,8 @@
+name = "rftoolsutility-1.21-7.0.17.jar"
+filename = "rftoolsutility-1.21-7.0.17.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e5f1a5c2bb68e5d8ef24bd37d5b5a76c32e23d70"
+url = "https://edge.forgecdn.net/files/10644/773/rftoolsutility-1.21-7.0.17.jar"

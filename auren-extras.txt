@@ -1,0 +1,3 @@
+# Pacotes oficiais de onde o instalador tira o que so existe dentro deles.
+pacote|6c38cbedf369567a0c31832c923133c0c94ca94d|https://edge.forgecdn.net/files/2731/544/FTBInfinity-3.1.0-1.7.10.zip
+tira|overrides/mods/ThaumicTinkerer-2.5-1.7.10-512.jar|mods/1.7.10/ThaumicTinkerer-2.5-1.7.10-512.jar

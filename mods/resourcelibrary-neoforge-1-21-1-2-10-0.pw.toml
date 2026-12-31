@@ -1,0 +1,8 @@
+name = "resourcelibrary-neoforge-1.21.1-2.10.0.jar"
+filename = "resourcelibrary-neoforge-1.21.1-2.10.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "209a42981e9751876e80159e929e6b5c6ed78c0f"
+url = "https://cdn.modrinth.com/data/XLhounCW/versions/5kt8wQJB/resourcelibrary-neoforge-1.21.1-2.10.0.jar"

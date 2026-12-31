@@ -1,0 +1,8 @@
+name = "legacyconnector-0.6.3.jar"
+filename = "legacyconnector-0.6.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3953c49e7268f94bb47d01587eb75a8bf030b615"
+url = "https://github.com/KyleBeep/Legacy-Connector/releases/download/v0.6.3/legacyconnector-0.6.3.jar"
