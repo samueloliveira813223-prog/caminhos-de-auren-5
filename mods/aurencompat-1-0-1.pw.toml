@@ -1,0 +1,8 @@
+name = "aurencompat-1.0.1.jar"
+filename = "aurencompat-1.0.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "a4ed23be508db55ea58b50dfdfdac9c5ff82828f"
+url = "https://github.com/samueloliveira813223-prog/caminhos-de-auren-5/releases/download/arquivos/aurencompat-1.0.1-a4ed23be.jar"

@@ -1961,6 +1961,11 @@ hash = "7208fb8535674367ef4ee8fa64eafe18726705c20bbc43b1529691ddb3bfe83c"
 metafile = true
 
 [[files]]
+file = "mods/aurencompat-1-0-1.pw.toml"
+hash = "86763aee4ac7e09ce6b45827ccd0aebbece9d49e49566dd74d1167b70f41d962"
+metafile = true
+
+[[files]]
 file = "mods/aurenfix-1-2.pw.toml"
 hash = "f7babb6808f5da0d274f646e27f0f1b08a09708cd84e1aca2652db44261f3ad5"
 metafile = true
@@ -2647,12 +2652,12 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/auren-ajustes.pw.toml"
-hash = "26dbe631b437d5129b9dd0be5acd6a8b2e62ba8234dc09dfbb97f2dd7da9c6d3"
+hash = "4e6aa36195a11c2317129b58e4121349558d74a563afc9307ba07adedc035886"
 metafile = true
 
 [[files]]
 file = "resourcepacks/auren-em-portugues.pw.toml"
-hash = "070dde7db3d8eb741cf1f95df64b3517291bcf4f93df3d8892027dd8886df489"
+hash = "fd6874b04f735795bf3f8963f68b16caf57b296979c5e379c3059cf99e074145"
 metafile = true
 
 [[files]]
