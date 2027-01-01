@@ -1,11 +1,11 @@
 name = "Caminhos de Auren 5"
-version = "5.0.4"
+version = "5.0.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "308d860baee67094ee7487f58f2e52ace116458e7d7781e5d0ccef08bb5c43d6"
+hash = "4f9d11ba6180088c7fb723ff2e04450d8823774f6c620201c509149a9f4f80a9"
 
 [versions]
 neoforge = "21.1.269"
