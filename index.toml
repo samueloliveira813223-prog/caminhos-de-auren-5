@@ -1956,6 +1956,11 @@ hash = "397070e05ff6dbb33f58e874dff80ff6e4c4fd4eaab73f1bb2f139f5b89cc28e"
 metafile = true
 
 [[files]]
+file = "mods/aurengato-1-0-0.pw.toml"
+hash = "7208fb8535674367ef4ee8fa64eafe18726705c20bbc43b1529691ddb3bfe83c"
+metafile = true
+
+[[files]]
 file = "mods/aurenfix-1-2.pw.toml"
 hash = "f7babb6808f5da0d274f646e27f0f1b08a09708cd84e1aca2652db44261f3ad5"
 metafile = true

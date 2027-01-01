@@ -1,0 +1,8 @@
+name = "aurengato-1.0.0.jar"
+filename = "aurengato-1.0.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "d8e267d0e63dea293dae792a8411c683eb946791"
+url = "https://github.com/samueloliveira813223-prog/caminhos-de-auren-5/releases/download/arquivos/aurengato-1.0.0-d8e267d0.jar"
