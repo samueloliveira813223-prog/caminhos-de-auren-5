@@ -1957,7 +1957,7 @@ metafile = true
 
 [[files]]
 file = "mods/aurenfix-1-2.pw.toml"
-hash = "89375cb951c2ca8b6e02c5d14466d9f0ecf61f9331cb214f0363a1aa6ebb2850"
+hash = "f7babb6808f5da0d274f646e27f0f1b08a09708cd84e1aca2652db44261f3ad5"
 metafile = true
 
 [[files]]

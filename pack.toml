@@ -5,7 +5,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5789516379e5d70373c50369225d68e89e89d72fe44e40ef31e75a994fca0ece"
+hash = "3180a58957189e306e935b39c6c5baffb62d3638a9f9b1a82a66ed3aba839853"
 
 [versions]
 neoforge = "21.1.269"
