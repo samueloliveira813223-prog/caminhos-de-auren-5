@@ -976,7 +976,7 @@
 	],
 	"quest.4201E5D6B02C7EAE.title": "Alta Tensão",
 	"quest.4201E5D6B02C7EAE.quest_desc": [
-		"Mais energia, mais cuidado com os fios: máquina fraca ligada direto no MFE explode. Ponha um transformador no meio.",
+		"Confira a saída do MFE e a capacidade dos cabos. Use um transformador para adequar a tensão.",
 		"",
 		"&aDepois:&r Bloco Brilhante."
 	],
@@ -3254,7 +3254,7 @@
 		"Proteja as máquinas de tensões elétricas incompatíveis.",
 		" &6•&r Fabrique 1 &eTransformador LV&r e 1 &eTransformador MV&r.",
 		" &6•&r Use os transformadores para adequar a tensão à máquina: LV até 32 EU, MV até 128 EU e HV até 512 EU.",
-		"&c&lDesafio:&r&c Máquinas podem explodir se receberem tensão superior à suportada.&r",
+		"&c&lDesafio:&r&c Confira o limite dos cabos antes de aumentar a tensão.&r",
 		"&2&lDica:&r&2 A face com três pontos corresponde ao lado de alta tensão.&r",
 		"",
 		"&aDepois:&r CESU."
@@ -3264,7 +3264,7 @@
 		"Amplie a reserva elétrica da oficina para média tensão.",
 		" &6•&r Fabrique 1 &eCESU&r.",
 		" &6•&r Conecte a caixa de energia à rede usando a transformação de tensão adequada.",
-		"&c&lDesafio:&r&c Máquinas simples podem explodir se ligadas diretamente.&r",
+		"&c&lDesafio:&r&c Escolha cabos e transformadores adequados à saída.&r",
 		"&2&lDica:&r&2 Use um Transformador LV entre o CESU e as máquinas de baixa tensão.&r",
 		"",
 		"&aDepois:&r Circuito Avançado, Liga Avançada, Placa de Carbono."

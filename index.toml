@@ -954,11 +954,11 @@ hash = "e34943b425fe4458f72771b82bb38d6f2e63d3c33c4d4cfea323445fc78fc57a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d096674b9ce33c0091bb57c055b0a660fdff891e92b662021eaeead704a87f10"
+hash = "a37011a2aaea161751d7089e511e3a37b9727fb13cc2af150410f7d4d95ccc88"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "d096674b9ce33c0091bb57c055b0a660fdff891e92b662021eaeead704a87f10"
+hash = "a37011a2aaea161751d7089e511e3a37b9727fb13cc2af150410f7d4d95ccc88"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/escolha_002ec7999b73c5c4.snbt"
@@ -1186,8 +1186,7 @@ preserve = true
 
 [[files]]
 file = "config/ic2-common.toml"
-hash = "26cdf57a73abf3bf97a23e248c7bd320ea29bdb7831b03c06020f89281d22835"
-preserve = true
+hash = "7edf12f1785f9726508919dd1982a9759989157d101f6f85b1f6a4b37af239b6"
 
 [[files]]
 file = "config/ic2r_addons-buildcraft.toml"
@@ -2028,7 +2027,7 @@ metafile = true
 
 [[files]]
 file = "mods/caminhos-de-auren-5-0-0.pw.toml"
-hash = "fd5a9d3bf04f51417e493557a97dea3bb3bcb6db862cd72dd073daec90d0c64d"
+hash = "e7f7494a8c636600e837b617c6b6ef64a8e50e287bba342162c2804b2f3a4bad"
 metafile = true
 
 [[files]]
@@ -2643,7 +2642,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/auren-ajustes.pw.toml"
-hash = "84ad9bb55e0db9300f6f97e8cb2542c9ce2d6a7b1021aa82d2844468b95af818"
+hash = "26dbe631b437d5129b9dd0be5acd6a8b2e62ba8234dc09dfbb97f2dd7da9c6d3"
 metafile = true
 
 [[files]]
